@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+_generate_notebooks_and_readmes.py
+_generate_title_cards.py
+video_title_cards/
+SUBMISSION_KIT.md

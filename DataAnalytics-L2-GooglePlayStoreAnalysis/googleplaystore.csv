@@ -1,0 +1,1226 @@
+App,Category,Rating,Reviews,Size,Installs,Type,Price,Content Rating
+Education App 1,EDUCATION,4.7,4762,42.9M,"50,000,000+",Free,$0,Teen
+Game App 2,GAME,4.6,9718,38.3M,"5,000,000+",Free,$0,Everyone
+Finance App 3,FINANCE,4.4,47445,21.4M,"50,000+",Free,$0,Everyone 10+
+Education App 4,EDUCATION,4.6,326916,28.7M,"1,000,000+",Free,$0,Mature 17+
+Family App 5,FAMILY,4.5,644,48.9M,"100,000+",Free,$0,Everyone
+Tools App 6,TOOLS,3.5,4651,32.5M,"1,000,000+",Free,$0,Everyone
+Health And Fitness App 7,HEALTH_AND_FITNESS,,170,23.3M,"500,000+",Free,$0,Teen
+Productivity App 8,PRODUCTIVITY,4.1,106,63.2M,"100,000+",Free,$0,Teen
+Health And Fitness App 9,HEALTH_AND_FITNESS,4.7,22065,Varies with device,"100,000+",Free,$0,Everyone
+Social App 10,SOCIAL,3.8,1484,31.4M,"500,000+",Free,$0,Teen
+Health And Fitness App 11,HEALTH_AND_FITNESS,,295,Varies with device,"10,000+",Free,$0,Everyone
+Game App 12,GAME,4.4,1496,30.3M,"100,000+",Free,$0,Everyone
+Tools App 13,TOOLS,3.5,1645,11.0M,"1,000,000+",Free,$0,Mature 17+
+Education App 14,EDUCATION,3.9,21261,19.2M,"10,000,000+",Free,$0,Everyone
+Family App 15,FAMILY,3.9,5934,8.1M,"1,000,000+",Free,$0,Everyone
+Finance App 16,FINANCE,3.6,21030,Varies with device,"100,000+",Free,$0,Everyone
+Game App 17,GAME,3.9,13819,11.6M,"50,000+",Free,$0,Everyone
+Photography App 18,PHOTOGRAPHY,4.3,8692,39.9M,"100,000+",Free,$0,Everyone
+Productivity App 19,PRODUCTIVITY,3.8,34151,16.6M,"1,000+",Free,$0,Everyone 10+
+Game App 20,GAME,3.4,149141,15.8M,"500,000+",Free,$0,Teen
+Game App 21,GAME,3.8,21180,13.4M,"5,000,000+",Paid,$1.99,Everyone
+Photography App 22,PHOTOGRAPHY,4.1,1400,21.6M,"10,000+",Free,$0,Everyone
+Photography App 23,PHOTOGRAPHY,4.3,5771,20.4M,"50,000+",Paid,$4.99,Everyone
+Tools App 24,TOOLS,4.7,116651,25.2M,"50,000+",Free,$0,Teen
+Game App 25,GAME,4.9,1589,10.2M,"1,000,000+",Free,$0,Everyone
+Game App 26,GAME,4.8,3286,23.7M,"10,000+",Free,$0,Everyone
+Finance App 27,FINANCE,3.9,1317,42.1M,"10,000+",Free,$0,Everyone
+Productivity App 28,PRODUCTIVITY,4.8,6058,19.9M,"1,000+",Free,$0,Everyone
+Game App 29,GAME,4.3,1991,98.0M,"10,000,000+",Free,$0,Everyone
+Education App 30,EDUCATION,,2587,13.3M,"10,000+",Free,$0,Everyone
+Shopping App 31,SHOPPING,,167,12.0M,"5,000,000+",Free,$0,Everyone
+Family App 32,FAMILY,5.0,7459,98.0M,"500,000+",Free,$0,Teen
+Family App 33,FAMILY,4.5,202,30.1M,"10,000+",Free,$0,Everyone
+Game App 34,GAME,4.0,7621,30.9M,"100,000+",Free,$0,Everyone
+Shopping App 35,SHOPPING,4.3,8186,20.7M,"500,000+",Free,$0,Everyone
+Tools App 36,TOOLS,3.5,93,Varies with device,"10,000,000+",Free,$0,Teen
+Shopping App 37,SHOPPING,4.3,2144,23.0M,"10,000+",Paid,$4.99,Everyone
+Social App 38,SOCIAL,4.1,91,25.1M,"10,000+",Free,$0,Everyone
+Family App 39,FAMILY,4.6,1803,17.6M,"1,000,000+",Free,$0,Everyone 10+
+Shopping App 40,SHOPPING,4.7,20718,30.2M,"500,000+",Free,$0,Everyone
+Health And Fitness App 41,HEALTH_AND_FITNESS,4.8,4221,9.7M,"5,000,000+",Free,$0,Everyone
+Game App 42,GAME,4.5,1226,7.4M,"10,000,000+",Free,$0,Everyone
+Education App 43,EDUCATION,3.9,7010,22.7M,"10,000+",Free,$0,Everyone
+Finance App 44,FINANCE,4.2,47,23.3M,"100,000+",Free,$0,Everyone 10+
+Game App 45,GAME,4.9,20108,28.7M,"1,000,000+",Free,$0,Everyone
+Shopping App 46,SHOPPING,4.3,8144,12.1M,"10,000+",Free,$0,Everyone 10+
+Tools App 47,TOOLS,4.7,21444,13.2M,"1,000,000+",Free,$0,Everyone
+Photography App 48,PHOTOGRAPHY,4.6,54,32.7M,"500,000+",Free,$0,Everyone
+Health And Fitness App 49,HEALTH_AND_FITNESS,4.9,686,7.2M,"100,000+",Free,$0,Everyone
+Shopping App 50,SHOPPING,3.6,9553,4.4M,"50,000+",Free,$0,Everyone
+Photography App 51,PHOTOGRAPHY,4.3,828,37.8M,"1,000+",Free,$0,Everyone
+Education App 52,EDUCATION,4.2,20785,Varies with device,"1,000+",Free,$0,Everyone
+Social App 53,SOCIAL,3.1,5515,13.8M,"10,000,000+",Free,$0,Everyone
+Social App 54,SOCIAL,3.9,1044,57.3M,"5,000,000+",Free,$0,Everyone
+Family App 55,FAMILY,,409,74.0M,"1,000+",Free,$0,Everyone
+Shopping App 56,SHOPPING,4.6,921,14.5M,"50,000,000+",Free,$0,Teen
+Health And Fitness App 57,HEALTH_AND_FITNESS,4.5,34240,56.0M,"500,000+",Free,$0,Everyone
+Photography App 58,PHOTOGRAPHY,4.1,4212,28.3M,"10,000+",Free,$0,Everyone
+Family App 59,FAMILY,4.3,129,21.8M,"100,000+",Free,$0,Everyone
+Family App 60,FAMILY,4.1,7556,86.1M,"500,000+",Free,$0,Everyone
+Health And Fitness App 61,HEALTH_AND_FITNESS,4.6,3689,17.5M,"100,000+",Free,$0,Everyone
+Productivity App 62,PRODUCTIVITY,4.2,708,33.3M,"100,000+",Free,$0,Everyone
+Social App 63,SOCIAL,4.5,1995,35.4M,"1,000+",Free,$0,Everyone
+Game App 64,GAME,3.4,63838,17.6M,"5,000,000+",Free,$0,Everyone
+Finance App 65,FINANCE,,1124,15.2M,"1,000,000+",Free,$0,Everyone
+Health And Fitness App 66,HEALTH_AND_FITNESS,4.4,14816,20.9M,"100,000+",Free,$0,Everyone
+Social App 67,SOCIAL,3.8,1437,56.5M,"100,000+",Paid,$2.99,Everyone
+Education App 68,EDUCATION,5.0,9413,17.2M,"10,000,000+",Free,$0,Everyone
+Family App 69,FAMILY,4.7,642,4.2M,"50,000+",Free,$0,Everyone
+Health And Fitness App 70,HEALTH_AND_FITNESS,4.3,14641,25.6M,"100,000+",Free,$0,Teen
+Productivity App 71,PRODUCTIVITY,5.0,416,20.9M,"500,000+",Free,$0,Everyone
+Productivity App 72,PRODUCTIVITY,3.8,729,21.1M,"500,000+",Free,$0,Everyone
+Family App 73,FAMILY,3.9,3156,32.6M,"500,000+",Free,$0,Everyone
+Health And Fitness App 74,HEALTH_AND_FITNESS,3.7,7810,56.6M,"1,000,000+",Free,$0,Everyone
+Photography App 75,PHOTOGRAPHY,3.7,627,36.6M,"100,000+",Free,$0,Everyone
+Photography App 76,PHOTOGRAPHY,5.0,1220,Varies with device,"1,000,000+",Paid,$1.99,Mature 17+
+Productivity App 77,PRODUCTIVITY,3.9,11343,54.2M,"1,000,000+",Paid,$1.99,Teen
+Game App 78,GAME,4.4,9295,10.8M,"1,000,000+",Free,$0,Teen
+Education App 79,EDUCATION,4.5,3894,14.4M,"5,000,000+",Free,$0,Everyone
+Health And Fitness App 80,HEALTH_AND_FITNESS,4.1,22,16.6M,"10,000+",Free,$0,Everyone
+Social App 81,SOCIAL,3.3,351,17.9M,"5,000,000+",Free,$0,Everyone
+Tools App 82,TOOLS,4.4,2702,93.4M,"100,000+",Free,$0,Everyone
+Photography App 83,PHOTOGRAPHY,3.4,2525,24.9M,"100,000+",Free,$0,Everyone
+Game App 84,GAME,4.3,1844,12.1M,"50,000+",Free,$0,Everyone 10+
+Education App 85,EDUCATION,4.2,10020,21.0M,"50,000+",Free,$0,Everyone
+Education App 86,EDUCATION,4.5,7582,13.5M,"50,000+",Free,$0,Teen
+Family App 87,FAMILY,4.4,50444,19.7M,"100,000+",Free,$0,Everyone
+Social App 88,SOCIAL,4.0,1492,38.6M,"500,000+",Paid,$4.99,Everyone
+Tools App 89,TOOLS,3.0,481,Varies with device,"50,000+",Free,$0,Everyone
+Productivity App 90,PRODUCTIVITY,4.1,468,10.8M,"1,000+",Free,$0,Everyone
+Family App 91,FAMILY,4.5,3549,22.0M,"5,000,000+",Free,$0,Everyone
+Productivity App 92,PRODUCTIVITY,4.5,38903,17.4M,"50,000+",Free,$0,Everyone
+Productivity App 93,PRODUCTIVITY,4.9,346,27.1M,"1,000+",Free,$0,Everyone
+Game App 94,GAME,4.1,19825,Varies with device,"10,000+",Free,$0,Everyone
+Health And Fitness App 95,HEALTH_AND_FITNESS,4.9,25713,10.9M,"1,000+",Free,$0,Everyone
+Game App 96,GAME,3.8,268978,22.4M,"100,000+",Free,$0,Mature 17+
+Tools App 97,TOOLS,4.4,13825,34.7M,"10,000+",Free,$0,Everyone
+Game App 98,GAME,3.4,124469,23.5M,"1,000,000+",Free,$0,Everyone
+Family App 99,FAMILY,4.2,4133,25.6M,"10,000+",Paid,$2.99,Mature 17+
+Game App 100,GAME,5.0,3995,41.5M,"5,000,000+",Free,$0,Everyone
+Health And Fitness App 101,HEALTH_AND_FITNESS,4.0,85,9.3M,"500,000+",Free,$0,Everyone
+Finance App 102,FINANCE,4.5,7507,22.8M,"100,000+",Free,$0,Everyone
+Education App 103,EDUCATION,4.3,2381,9.3M,"100,000+",Free,$0,Teen
+Productivity App 104,PRODUCTIVITY,3.9,6462,27.6M,"1,000,000+",Free,$0,Mature 17+
+Game App 105,GAME,3.7,3885,5.0M,"5,000,000+",Free,$0,Everyone
+Education App 106,EDUCATION,4.5,749,66.2M,"10,000,000+",Free,$0,Teen
+Game App 107,GAME,5.0,144748,17.5M,"100,000+",Free,$0,Teen
+Tools App 108,TOOLS,5.0,1703,40.3M,"500,000+",Free,$0,Everyone
+Family App 109,FAMILY,4.3,62,22.4M,"1,000,000+",Free,$0,Everyone 10+
+Family App 110,FAMILY,4.2,217,23.5M,"10,000+",Free,$0,Everyone
+Productivity App 111,PRODUCTIVITY,,68,11.0M,"500,000+",Free,$0,Everyone
+Family App 112,FAMILY,4.2,353,21.8M,"50,000,000+",Free,$0,Everyone 10+
+Game App 113,GAME,4.8,633,16.4M,"5,000,000+",Free,$0,Everyone
+Game App 114,GAME,4.1,9953,46.3M,"1,000,000+",Free,$0,Everyone
+Tools App 115,TOOLS,4.0,2267,67.5M,"10,000+",Free,$0,Everyone
+Family App 116,FAMILY,3.9,28956,29.3M,"50,000+",Free,$0,Teen
+Shopping App 117,SHOPPING,4.4,589,57.7M,"10,000+",Free,$0,Teen
+Education App 118,EDUCATION,5.0,4268,19.7M,"100,000+",Free,$0,Everyone
+Photography App 119,PHOTOGRAPHY,4.9,3027,27.6M,"10,000+",Free,$0,Everyone
+Game App 120,GAME,4.4,7370,51.4M,"100,000+",Paid,$1.99,Mature 17+
+Social App 121,SOCIAL,3.4,816,30.5M,"50,000+",Free,$0,Everyone
+Social App 122,SOCIAL,4.2,443,29.5M,"10,000,000+",Free,$0,Everyone
+Game App 123,GAME,3.9,2913,42.4M,"10,000+",Paid,$1.99,Everyone
+Shopping App 124,SHOPPING,3.7,9246,48.1M,"500,000+",Free,$0,Everyone 10+
+Tools App 125,TOOLS,4.4,7296,Varies with device,"100,000+",Free,$0,Teen
+Photography App 126,PHOTOGRAPHY,4.0,57589,40.8M,"100,000+",Free,$0,Everyone
+Finance App 127,FINANCE,4.1,787,24.3M,"500,000+",Free,$0,Everyone
+Tools App 128,TOOLS,4.2,8067,35.5M,"500,000+",Free,$0,Everyone
+Family App 129,FAMILY,3.5,2048,10.7M,"10,000+",Free,$0,Everyone
+Family App 130,FAMILY,4.3,1693,29.6M,"1,000,000+",Free,$0,Everyone
+Family App 131,FAMILY,4.7,10085,51.0M,"1,000,000+",Free,$0,Everyone
+Shopping App 132,SHOPPING,3.9,28146,39.0M,"50,000+",Free,$0,Everyone
+Health And Fitness App 133,HEALTH_AND_FITNESS,4.0,9125,15.2M,"5,000,000+",Free,$0,Teen
+Education App 134,EDUCATION,5.0,8633,8.5M,"500,000+",Free,$0,Everyone
+Finance App 135,FINANCE,4.7,3208,16.1M,"10,000+",Free,$0,Everyone
+Social App 136,SOCIAL,4.2,128,19.3M,"100,000+",Free,$0,Everyone
+Game App 137,GAME,5.0,2650,14.7M,"1,000+",Free,$0,Teen
+Family App 138,FAMILY,3.6,1041,7.5M,"100,000+",Paid,$3.99,Everyone
+Health And Fitness App 139,HEALTH_AND_FITNESS,4.1,28132,52.4M,"1,000,000+",Free,$0,Everyone
+Productivity App 140,PRODUCTIVITY,4.5,211,31.9M,"1,000,000+",Free,$0,Teen
+Tools App 141,TOOLS,4.7,4510,18.4M,"5,000,000+",Free,$0,Teen
+Game App 142,GAME,4.4,753,Varies with device,"1,000+",Free,$0,Teen
+Game App 143,GAME,5.0,556,20.7M,"5,000,000+",Free,$0,Everyone
+Social App 144,SOCIAL,4.1,3021,54.7M,"1,000,000+",Free,$0,Teen
+Productivity App 145,PRODUCTIVITY,3.3,9832,15.2M,"10,000+",Free,$0,Everyone
+Game App 146,GAME,4.3,15762,43.5M,"500,000+",Free,$0,Everyone
+Shopping App 147,SHOPPING,3.6,153,9.7M,"50,000+",Paid,$6.99,Everyone
+Finance App 148,FINANCE,4.9,66,Varies with device,"500,000+",Free,$0,Everyone
+Tools App 149,TOOLS,3.3,8748,13.0M,"50,000+",Free,$0,Everyone
+Finance App 150,FINANCE,4.3,7842,22.0M,"5,000,000+",Free,$0,Everyone
+Shopping App 151,SHOPPING,4.7,223466,Varies with device,"10,000+",Free,$0,Everyone
+Health And Fitness App 152,HEALTH_AND_FITNESS,3.9,2936,8.8M,"10,000+",Free,$0,Teen
+Family App 153,FAMILY,3.8,1303,98.0M,"500,000+",Free,$0,Teen
+Shopping App 154,SHOPPING,3.6,58829,6.2M,"10,000+",Free,$0,Teen
+Social App 155,SOCIAL,4.6,1084,11.8M,"50,000+",Free,$0,Everyone
+Social App 156,SOCIAL,3.7,4366,9.7M,"50,000,000+",Free,$0,Everyone
+Finance App 157,FINANCE,4.3,444,34.2M,"5,000,000+",Free,$0,Everyone
+Tools App 158,TOOLS,4.1,137,16.6M,"100,000+",Free,$0,Everyone
+Finance App 159,FINANCE,4.2,3357,13.4M,"50,000+",Free,$0,Everyone
+Game App 160,GAME,4.2,2856,38.7M,"1,000,000+",Free,$0,Teen
+Shopping App 161,SHOPPING,4.5,7969,65.1M,"100,000+",Free,$0,Everyone
+Game App 162,GAME,4.9,38,Varies with device,"1,000,000+",Free,$0,Everyone
+Productivity App 163,PRODUCTIVITY,4.3,20554,8.8M,"100,000+",Free,$0,Everyone
+Game App 164,GAME,3.2,907,26.6M,"10,000,000+",Free,$0,Everyone
+Finance App 165,FINANCE,3.1,19,34.1M,"500,000+",Free,$0,Everyone
+Tools App 166,TOOLS,3.9,8504,9.7M,"5,000,000+",Free,$0,Everyone
+Shopping App 167,SHOPPING,4.4,1121,7.8M,"10,000+",Free,$0,Everyone
+Finance App 168,FINANCE,4.5,17296,27.3M,"10,000+",Free,$0,Everyone
+Game App 169,GAME,4.4,1080101,81.6M,"500,000+",Paid,$1.99,Everyone
+Tools App 170,TOOLS,4.2,7232,15.4M,"10,000,000+",Free,$0,Everyone
+Family App 171,FAMILY,4.5,202238,9.0M,"1,000+",Paid,$0.99,Everyone
+Productivity App 172,PRODUCTIVITY,4.1,22252,17.0M,"10,000,000+",Paid,$2.99,Everyone
+Family App 173,FAMILY,4.8,8520,43.5M,"50,000,000+",Paid,$0.99,Everyone 10+
+Game App 174,GAME,4.5,47794,25.1M,"50,000,000+",Free,$0,Everyone
+Productivity App 175,PRODUCTIVITY,3.4,7379,23.7M,"1,000+",Free,$0,Everyone
+Photography App 176,PHOTOGRAPHY,4.0,12907,30.7M,"50,000,000+",Free,$0,Everyone
+Photography App 177,PHOTOGRAPHY,4.1,15659,19.2M,"10,000+",Paid,$1.99,Everyone 10+
+Productivity App 178,PRODUCTIVITY,4.4,51429,16.6M,"5,000,000+",Free,$0,Everyone
+Game App 179,GAME,4.6,2345,43.8M,"1,000,000+",Free,$0,Everyone
+Family App 180,FAMILY,3.8,17423,39.5M,"1,000,000+",Free,$0,Everyone 10+
+Family App 181,FAMILY,3.5,7,26.2M,"100,000+",Free,$0,Everyone
+Productivity App 182,PRODUCTIVITY,4.4,6694,8.4M,"500,000+",Free,$0,Mature 17+
+Productivity App 183,PRODUCTIVITY,4.1,79306,31.7M,"1,000,000+",Paid,$2.99,Everyone
+Social App 184,SOCIAL,5.0,606,28.5M,"10,000,000+",Free,$0,Everyone
+Social App 185,SOCIAL,3.6,4582,8.6M,"1,000,000+",Free,$0,Everyone
+Health And Fitness App 186,HEALTH_AND_FITNESS,4.3,1602,19.8M,"10,000,000+",Free,$0,Everyone
+Family App 187,FAMILY,4.3,23015,28.0M,"10,000+",Free,$0,Everyone
+Game App 188,GAME,3.9,1732,21.8M,"1,000,000+",Free,$0,Everyone
+Education App 189,EDUCATION,4.7,58853,9.7M,"50,000+",Free,$0,Everyone
+Productivity App 190,PRODUCTIVITY,3.3,4199,21.5M,"50,000+",Free,$0,Everyone
+Family App 191,FAMILY,3.4,1878,25.7M,"100,000+",Free,$0,Teen
+Photography App 192,PHOTOGRAPHY,4.1,45111,19.5M,"100,000+",Free,$0,Everyone
+Productivity App 193,PRODUCTIVITY,4.4,247307,27.6M,"5,000,000+",Free,$0,Everyone
+Social App 194,SOCIAL,3.8,5988,64.2M,"50,000+",Free,$0,Everyone
+Finance App 195,FINANCE,3.7,795,32.6M,"10,000+",Paid,$1.99,Everyone 10+
+Tools App 196,TOOLS,3.8,2680,13.3M,"1,000,000+",Free,$0,Everyone 10+
+Game App 197,GAME,3.7,5117,11.5M,"10,000,000+",Free,$0,Everyone
+Tools App 198,TOOLS,4.0,256,28.2M,"5,000,000+",Free,$0,Everyone
+Finance App 199,FINANCE,4.6,2833,19.9M,"10,000+",Paid,$0.99,Teen
+Tools App 200,TOOLS,3.6,2527,16.1M,"5,000,000+",Free,$0,Everyone
+Photography App 201,PHOTOGRAPHY,4.3,3244,26.2M,"1,000,000+",Free,$0,Everyone
+Productivity App 202,PRODUCTIVITY,4.1,2305,57.4M,"1,000,000+",Free,$0,Teen
+Family App 203,FAMILY,,1655996,23.5M,"100,000+",Free,$0,Teen
+Tools App 204,TOOLS,4.3,5453,22.9M,"10,000+",Free,$0,Teen
+Social App 205,SOCIAL,,4946,47.2M,"500,000+",Free,$0,Everyone
+Education App 206,EDUCATION,4.8,10471,22.3M,"1,000,000+",Paid,$3.99,Teen
+Family App 207,FAMILY,3.5,2501,23.0M,"500,000+",Free,$0,Teen
+Shopping App 208,SHOPPING,4.4,8232,16.9M,"10,000+",Free,$0,Mature 17+
+Education App 209,EDUCATION,3.9,843,20.7M,"50,000,000+",Paid,$14.99,Everyone
+Shopping App 210,SHOPPING,3.9,9367,20.9M,"5,000,000+",Free,$0,Teen
+Family App 211,FAMILY,4.4,422,Varies with device,"10,000+",Free,$0,Everyone
+Productivity App 212,PRODUCTIVITY,4.5,22775,Varies with device,"100,000+",Free,$0,Everyone
+Education App 213,EDUCATION,3.7,1369,15.3M,"100,000+",Free,$0,Everyone
+Family App 214,FAMILY,,5986,15.7M,"1,000,000+",Free,$0,Everyone
+Tools App 215,TOOLS,4.5,13989,19.8M,"50,000+",Free,$0,Everyone
+Photography App 216,PHOTOGRAPHY,4.0,193,33.9M,"10,000+",Paid,$9.99,Everyone
+Photography App 217,PHOTOGRAPHY,4.2,3939,11.5M,"1,000,000+",Free,$0,Teen
+Health And Fitness App 218,HEALTH_AND_FITNESS,3.7,2445,15.5M,"100,000+",Free,$0,Teen
+Family App 219,FAMILY,4.9,715,31.6M,"1,000,000+",Free,$0,Everyone
+Education App 220,EDUCATION,4.8,1110,12.9M,"50,000+",Free,$0,Everyone
+Finance App 221,FINANCE,5.0,711,10.8M,"1,000,000+",Free,$0,Everyone
+Game App 222,GAME,4.1,1329209,9.5M,"100,000+",Free,$0,Everyone
+Social App 223,SOCIAL,4.2,6792,9.0M,"500,000+",Free,$0,Everyone
+Productivity App 224,PRODUCTIVITY,4.9,461,39.1M,"100,000+",Free,$0,Everyone
+Productivity App 225,PRODUCTIVITY,4.3,6470,45.2M,"1,000+",Paid,$2.99,Teen
+Education App 226,EDUCATION,4.2,3349,20.0M,"10,000+",Free,$0,Everyone
+Health And Fitness App 227,HEALTH_AND_FITNESS,4.4,3957,5.8M,"100,000+",Free,$0,Teen
+Photography App 228,PHOTOGRAPHY,4.3,14693,22.1M,"500,000+",Free,$0,Mature 17+
+Productivity App 229,PRODUCTIVITY,3.3,574,38.0M,"100,000+",Free,$0,Everyone
+Tools App 230,TOOLS,,8696,37.5M,"50,000+",Paid,$14.99,Everyone
+Productivity App 231,PRODUCTIVITY,4.1,3725,62.5M,"50,000+",Free,$0,Everyone
+Social App 232,SOCIAL,,14601,22.7M,"1,000+",Free,$0,Everyone
+Health And Fitness App 233,HEALTH_AND_FITNESS,4.7,32593,31.0M,"1,000+",Free,$0,Everyone
+Finance App 234,FINANCE,3.6,5065,59.7M,"5,000,000+",Free,$0,Everyone
+Shopping App 235,SHOPPING,4.3,296,40.9M,"1,000,000+",Free,$0,Everyone 10+
+Productivity App 236,PRODUCTIVITY,5.0,72144,60.2M,"1,000+",Free,$0,Everyone
+Game App 237,GAME,4.3,11384,10.5M,"1,000,000+",Free,$0,Everyone
+Productivity App 238,PRODUCTIVITY,3.2,9427,18.4M,"100,000+",Free,$0,Everyone
+Social App 239,SOCIAL,4.5,3897,20.3M,"10,000,000+",Paid,$0.99,Teen
+Photography App 240,PHOTOGRAPHY,4.4,6,32.7M,"500,000+",Paid,$14.99,Everyone
+Finance App 241,FINANCE,3.4,38983,10.3M,"5,000,000+",Free,$0,Everyone
+Family App 242,FAMILY,4.6,594,37.1M,"100,000+",Paid,$3.99,Everyone
+Family App 243,FAMILY,4.2,250,9.8M,"500,000+",Free,$0,Everyone
+Health And Fitness App 244,HEALTH_AND_FITNESS,3.5,243293,13.1M,"1,000+",Paid,$0.99,Teen
+Family App 245,FAMILY,3.9,291,25.8M,"100,000+",Free,$0,Everyone
+Game App 246,GAME,4.1,6006,18.8M,"1,000+",Paid,$2.99,Everyone
+Tools App 247,TOOLS,3.9,218,Varies with device,"500,000+",Free,$0,Everyone
+Game App 248,GAME,4.9,3886,31.3M,"1,000,000+",Free,$0,Everyone
+Finance App 249,FINANCE,4.1,8271,13.0M,"10,000+",Free,$0,Everyone 10+
+Game App 250,GAME,4.2,1194,29.2M,"500,000+",Free,$0,Mature 17+
+Game App 251,GAME,4.4,2987,26.5M,"50,000,000+",Free,$0,Everyone
+Social App 252,SOCIAL,3.6,5087,77.0M,"10,000+",Free,$0,Everyone
+Game App 253,GAME,4.4,3144,22.4M,"50,000+",Free,$0,Teen
+Tools App 254,TOOLS,2.9,1291,25.6M,"50,000,000+",Free,$0,Everyone
+Game App 255,GAME,4.5,6759,16.1M,"500,000+",Free,$0,Everyone
+Tools App 256,TOOLS,3.7,10359,8.5M,"500,000+",Free,$0,Everyone 10+
+Tools App 257,TOOLS,3.5,4076,50.0M,"1,000,000+",Free,$0,Teen
+Photography App 258,PHOTOGRAPHY,3.9,6457,10.3M,"50,000+",Free,$0,Everyone
+Productivity App 259,PRODUCTIVITY,4.6,1774,21.7M,"50,000+",Free,$0,Everyone
+Family App 260,FAMILY,4.2,39,9.0M,"100,000+",Free,$0,Everyone
+Game App 261,GAME,3.7,2980,24.8M,"10,000,000+",Free,$0,Everyone
+Family App 262,FAMILY,4.3,4441,34.5M,"100,000+",Free,$0,Teen
+Family App 263,FAMILY,4.9,18415,26.6M,"500,000+",Paid,$0.99,Teen
+Social App 264,SOCIAL,3.7,10324,12.7M,"100,000+",Free,$0,Everyone
+Family App 265,FAMILY,4.1,18441,23.2M,"5,000,000+",Free,$0,Everyone
+Productivity App 266,PRODUCTIVITY,4.2,1212,21.8M,"50,000+",Free,$0,Everyone
+Social App 267,SOCIAL,5.0,1740,17.0M,"5,000,000+",Free,$0,Everyone
+Game App 268,GAME,,8332,20.8M,"10,000+",Free,$0,Everyone
+Game App 269,GAME,4.6,16918,17.2M,"50,000+",Free,$0,Everyone
+Photography App 270,PHOTOGRAPHY,4.3,1217,12.6M,"100,000+",Paid,$0.99,Everyone
+Photography App 271,PHOTOGRAPHY,4.8,1337835,34.6M,"10,000+",Free,$0,Everyone 10+
+Photography App 272,PHOTOGRAPHY,3.8,7358,10.4M,"10,000+",Free,$0,Everyone
+Health And Fitness App 273,HEALTH_AND_FITNESS,4.6,72,17.1M,"500,000+",Free,$0,Everyone 10+
+Education App 274,EDUCATION,4.3,16727,16.0M,"100,000+",Free,$0,Everyone
+Tools App 275,TOOLS,4.1,2317,6.1M,"500,000+",Free,$0,Everyone
+Productivity App 276,PRODUCTIVITY,4.2,1396,33.9M,"100,000+",Free,$0,Teen
+Game App 277,GAME,4.6,590,44.1M,"10,000+",Free,$0,Everyone
+Education App 278,EDUCATION,4.1,4361,7.8M,"500,000+",Free,$0,Teen
+Shopping App 279,SHOPPING,4.3,10083,33.3M,"500,000+",Free,$0,Everyone
+Family App 280,FAMILY,3.8,547,10.7M,"1,000,000+",Free,$0,Everyone
+Photography App 281,PHOTOGRAPHY,3.6,131,42.9M,"1,000+",Free,$0,Everyone
+Game App 282,GAME,3.7,31918,20.9M,"100,000+",Free,$0,Everyone
+Productivity App 283,PRODUCTIVITY,4.7,4866,32.6M,"1,000+",Free,$0,Everyone
+Tools App 284,TOOLS,4.3,8728,19.1M,"10,000,000+",Free,$0,Everyone
+Tools App 285,TOOLS,4.1,1155,2.6M,"10,000+",Free,$0,Everyone
+Finance App 286,FINANCE,4.5,15752,26.9M,"1,000,000+",Free,$0,Everyone
+Finance App 287,FINANCE,4.3,42040,49.4M,"50,000+",Free,$0,Everyone
+Shopping App 288,SHOPPING,4.0,11,Varies with device,"5,000,000+",Free,$0,Everyone
+Tools App 289,TOOLS,4.9,20649,22.4M,"10,000+",Free,$0,Everyone
+Productivity App 290,PRODUCTIVITY,4.4,2063,18.1M,"100,000+",Paid,$3.99,Everyone
+Family App 291,FAMILY,4.2,79767,4.2M,"5,000,000+",Free,$0,Everyone
+Health And Fitness App 292,HEALTH_AND_FITNESS,3.7,4349,Varies with device,"1,000+",Free,$0,Mature 17+
+Game App 293,GAME,4.6,2450,62.5M,"50,000+",Free,$0,Everyone
+Photography App 294,PHOTOGRAPHY,3.9,13431,63.5M,"500,000+",Free,$0,Teen
+Shopping App 295,SHOPPING,3.2,98696,24.7M,"50,000+",Free,$0,Everyone
+Photography App 296,PHOTOGRAPHY,4.4,1612,98.0M,"10,000+",Free,$0,Everyone
+Photography App 297,PHOTOGRAPHY,4.1,21,20.5M,"10,000,000+",Free,$0,Everyone
+Health And Fitness App 298,HEALTH_AND_FITNESS,4.3,1229,18.3M,"500,000+",Free,$0,Everyone
+Photography App 299,PHOTOGRAPHY,4.5,16035,48.7M,"50,000,000+",Free,$0,Everyone
+Productivity App 300,PRODUCTIVITY,3.7,12534,16.3M,"500,000+",Free,$0,Everyone
+Education App 301,EDUCATION,4.0,1729,12.1M,"50,000+",Free,$0,Teen
+Health And Fitness App 302,HEALTH_AND_FITNESS,5.0,62893,6.7M,"5,000,000+",Free,$0,Everyone
+Family App 303,FAMILY,3.2,1458,6.0M,"100,000+",Free,$0,Everyone
+Family App 304,FAMILY,3.9,31505,21.9M,"10,000+",Free,$0,Teen
+Tools App 305,TOOLS,3.6,2772,11.2M,"1,000+",Free,$0,Teen
+Productivity App 306,PRODUCTIVITY,4.5,1391,39.4M,"1,000+",Free,$0,Everyone 10+
+Social App 307,SOCIAL,4.0,4394,32.4M,"100,000+",Free,$0,Everyone
+Tools App 308,TOOLS,3.2,299,9.2M,"10,000+",Free,$0,Everyone
+Family App 309,FAMILY,4.8,1465,35.3M,"10,000,000+",Free,$0,Everyone 10+
+Shopping App 310,SHOPPING,4.2,2022,5.4M,"1,000,000+",Free,$0,Everyone 10+
+Finance App 311,FINANCE,4.0,21605,20.7M,"100,000+",Free,$0,Everyone
+Family App 312,FAMILY,4.2,734,39.3M,"50,000+",Free,$0,Everyone
+Productivity App 313,PRODUCTIVITY,3.2,6140,15.1M,"1,000+",Free,$0,Everyone
+Game App 314,GAME,4.6,1910,64.4M,"500,000+",Free,$0,Everyone
+Game App 315,GAME,4.6,74279,24.2M,"1,000,000+",Free,$0,Everyone
+Finance App 316,FINANCE,4.9,15260,19.1M,"1,000+",Free,$0,Everyone
+Tools App 317,TOOLS,3.8,4942,49.6M,"1,000,000+",Free,$0,Everyone
+Game App 318,GAME,3.8,9981,7.1M,"10,000,000+",Free,$0,Everyone
+Health And Fitness App 319,HEALTH_AND_FITNESS,4.3,95,15.8M,"500,000+",Free,$0,Everyone
+Tools App 320,TOOLS,3.1,21228,29.1M,"100,000+",Paid,$4.99,Teen
+Social App 321,SOCIAL,4.8,5557,72.1M,"500,000+",Paid,$6.99,Everyone
+Tools App 322,TOOLS,,3122,34.7M,"5,000,000+",Free,$0,Everyone
+Tools App 323,TOOLS,4.6,3033,58.0M,"1,000,000+",Free,$0,Everyone
+Shopping App 324,SHOPPING,4.2,632,59.6M,"500,000+",Free,$0,Mature 17+
+Tools App 325,TOOLS,3.3,65,12.5M,"100,000+",Free,$0,Everyone
+Family App 326,FAMILY,4.2,452,25.6M,"100,000+",Free,$0,Everyone 10+
+Game App 327,GAME,3.4,73,39.5M,"100,000+",Free,$0,Everyone
+Productivity App 328,PRODUCTIVITY,3.9,91899,70.8M,"1,000,000+",Free,$0,Everyone
+Finance App 329,FINANCE,4.7,4399,62.0M,"50,000+",Free,$0,Everyone 10+
+Tools App 330,TOOLS,4.6,14691,Varies with device,"100,000+",Free,$0,Everyone
+Productivity App 331,PRODUCTIVITY,3.8,114090,11.4M,"5,000,000+",Free,$0,Everyone
+Health And Fitness App 332,HEALTH_AND_FITNESS,3.5,1063,54.6M,"100,000+",Paid,$1.99,Everyone
+Finance App 333,FINANCE,4.3,181,11.0M,"10,000+",Free,$0,Teen
+Game App 334,GAME,4.1,74276,21.9M,"100,000+",Free,$0,Everyone
+Productivity App 335,PRODUCTIVITY,4.4,9446,66.4M,"10,000+",Free,$0,Everyone
+Education App 336,EDUCATION,4.0,2200,7.8M,"100,000+",Free,$0,Everyone
+Education App 337,EDUCATION,3.9,27014,21.2M,"5,000,000+",Free,$0,Everyone
+Productivity App 338,PRODUCTIVITY,3.8,43954,40.4M,"1,000+",Free,$0,Everyone
+Health And Fitness App 339,HEALTH_AND_FITNESS,3.1,16054,27.4M,"5,000,000+",Free,$0,Teen
+Tools App 340,TOOLS,4.1,372,24.1M,"10,000+",Free,$0,Everyone
+Tools App 341,TOOLS,4.1,2550,14.7M,"10,000,000+",Free,$0,Teen
+Game App 342,GAME,3.6,1562,74.4M,"500,000+",Free,$0,Everyone
+Education App 343,EDUCATION,4.0,30976,34.9M,"50,000+",Paid,$2.99,Everyone
+Family App 344,FAMILY,4.1,121,Varies with device,"1,000+",Free,$0,Everyone
+Finance App 345,FINANCE,4.3,846,28.0M,"1,000+",Free,$0,Mature 17+
+Education App 346,EDUCATION,4.1,20619,13.7M,"10,000+",Free,$0,Everyone
+Social App 347,SOCIAL,4.1,11700,19.8M,"100,000+",Free,$0,Teen
+Tools App 348,TOOLS,4.7,8168,14.0M,"10,000+",Free,$0,Teen
+Tools App 349,TOOLS,3.8,699,16.2M,"1,000,000+",Free,$0,Everyone
+Tools App 350,TOOLS,3.8,942,32.9M,"50,000+",Free,$0,Everyone
+Game App 351,GAME,3.8,65,Varies with device,"500,000+",Free,$0,Everyone
+Family App 352,FAMILY,3.9,3696,17.2M,"100,000+",Free,$0,Everyone
+Game App 353,GAME,4.5,15056,40.1M,"1,000+",Free,$0,Everyone
+Game App 354,GAME,5.0,532,85.4M,"50,000,000+",Free,$0,Mature 17+
+Family App 355,FAMILY,4.4,44905,20.6M,"10,000+",Free,$0,Everyone
+Health And Fitness App 356,HEALTH_AND_FITNESS,4.7,988,13.9M,"10,000+",Paid,$0.99,Everyone
+Productivity App 357,PRODUCTIVITY,4.8,99537,Varies with device,"1,000,000+",Free,$0,Everyone
+Game App 358,GAME,3.8,2246795,7.9M,"500,000+",Free,$0,Everyone
+Finance App 359,FINANCE,4.7,877,23.2M,"100,000+",Free,$0,Everyone
+Family App 360,FAMILY,3.2,8370,8.8M,"10,000+",Free,$0,Everyone
+Family App 361,FAMILY,4.7,4902,22.2M,"1,000,000+",Free,$0,Everyone 10+
+Productivity App 362,PRODUCTIVITY,4.4,904,20.8M,"10,000,000+",Free,$0,Mature 17+
+Game App 363,GAME,4.2,189,12.1M,"50,000+",Free,$0,Everyone
+Productivity App 364,PRODUCTIVITY,4.2,11408,49.4M,"1,000,000+",Free,$0,Everyone
+Education App 365,EDUCATION,3.3,170246,28.5M,"500,000+",Free,$0,Everyone
+Game App 366,GAME,4.3,24027,9.1M,"5,000,000+",Free,$0,Everyone
+Finance App 367,FINANCE,3.9,33470,13.2M,"10,000+",Free,$0,Everyone
+Family App 368,FAMILY,4.8,51887,16.8M,"10,000+",Free,$0,Teen
+Family App 369,FAMILY,4.9,312,29.8M,"10,000,000+",Paid,$4.99,Everyone
+Family App 370,FAMILY,3.1,4623,5.0M,"50,000+",Free,$0,Everyone
+Social App 371,SOCIAL,4.2,126,27.5M,"50,000+",Free,$0,Mature 17+
+Health And Fitness App 372,HEALTH_AND_FITNESS,4.3,1067,45.6M,"100,000+",Free,$0,Teen
+Tools App 373,TOOLS,3.4,455565,12.8M,"10,000,000+",Free,$0,Teen
+Game App 374,GAME,4.3,5665,8.8M,"500,000+",Free,$0,Everyone
+Family App 375,FAMILY,4.5,1313,69.4M,"100,000+",Free,$0,Everyone
+Family App 376,FAMILY,4.6,226130,17.6M,"1,000,000+",Free,$0,Teen
+Shopping App 377,SHOPPING,3.3,516856,46.6M,"10,000+",Free,$0,Everyone
+Education App 378,EDUCATION,4.8,8063,14.9M,"100,000+",Free,$0,Teen
+Shopping App 379,SHOPPING,3.6,2545,Varies with device,"10,000+",Free,$0,Everyone
+Game App 380,GAME,3.8,275,26.9M,"500,000+",Paid,$0.99,Everyone
+Family App 381,FAMILY,4.2,2835,12.4M,"100,000+",Paid,$1.99,Everyone
+Health And Fitness App 382,HEALTH_AND_FITNESS,4.2,72364,31.2M,"50,000+",Free,$0,Everyone
+Family App 383,FAMILY,4.2,1344,16.2M,"100,000+",Free,$0,Everyone
+Game App 384,GAME,4.3,3672,Varies with device,"1,000,000+",Free,$0,Everyone
+Game App 385,GAME,4.6,52156,25.7M,"1,000,000+",Paid,$0.99,Everyone
+Game App 386,GAME,3.6,5895,46.2M,"50,000+",Free,$0,Everyone
+Shopping App 387,SHOPPING,3.7,49027,11.8M,"1,000,000+",Free,$0,Everyone
+Game App 388,GAME,5.0,249650,10.0M,"500,000+",Free,$0,Mature 17+
+Health And Fitness App 389,HEALTH_AND_FITNESS,4.7,17899,Varies with device,"100,000+",Free,$0,Everyone
+Productivity App 390,PRODUCTIVITY,4.3,6656,52.0M,"5,000,000+",Free,$0,Everyone
+Family App 391,FAMILY,,15430,9.3M,"100,000+",Free,$0,Everyone
+Game App 392,GAME,4.4,892,13.4M,"10,000,000+",Paid,$4.99,Everyone
+Game App 393,GAME,3.7,229030,53.8M,"1,000,000+",Free,$0,Everyone
+Education App 394,EDUCATION,4.2,21052,26.5M,"50,000+",Free,$0,Teen
+Health And Fitness App 395,HEALTH_AND_FITNESS,4.5,1015,11.7M,"500,000+",Free,$0,Everyone
+Game App 396,GAME,,11673,13.6M,"10,000,000+",Free,$0,Everyone
+Family App 397,FAMILY,3.9,15461,11.7M,"100,000+",Paid,$2.99,Teen
+Shopping App 398,SHOPPING,3.4,8087,40.6M,"100,000+",Free,$0,Teen
+Game App 399,GAME,4.5,797,36.0M,"1,000,000+",Free,$0,Everyone
+Family App 400,FAMILY,3.8,33622,23.6M,"10,000+",Free,$0,Everyone
+Health And Fitness App 401,HEALTH_AND_FITNESS,4.2,37028,14.9M,"100,000+",Free,$0,Everyone
+Health And Fitness App 402,HEALTH_AND_FITNESS,4.5,3199,45.4M,"500,000+",Free,$0,Everyone
+Game App 403,GAME,4.4,29847,8.8M,"100,000+",Free,$0,Mature 17+
+Education App 404,EDUCATION,3.5,3191,26.5M,"50,000+",Free,$0,Mature 17+
+Education App 405,EDUCATION,3.7,22617,16.2M,"1,000+",Free,$0,Everyone 10+
+Finance App 406,FINANCE,4.4,607,41.9M,"10,000+",Free,$0,Everyone
+Game App 407,GAME,4.4,5378,12.3M,"5,000,000+",Free,$0,Teen
+Productivity App 408,PRODUCTIVITY,4.6,115039,Varies with device,"50,000+",Free,$0,Everyone
+Productivity App 409,PRODUCTIVITY,4.3,11,68.6M,"10,000+",Paid,$1.99,Everyone
+Health And Fitness App 410,HEALTH_AND_FITNESS,4.8,65,17.7M,"1,000+",Free,$0,Everyone
+Family App 411,FAMILY,3.9,1129,16.8M,"500,000+",Free,$0,Everyone
+Tools App 412,TOOLS,3.4,2307,47.1M,"1,000,000+",Free,$0,Everyone
+Tools App 413,TOOLS,4.3,5005,30.3M,"100,000+",Paid,$0.99,Everyone 10+
+Productivity App 414,PRODUCTIVITY,5.0,437,31.9M,"10,000+",Paid,$1.99,Everyone
+Photography App 415,PHOTOGRAPHY,4.1,2592,24.5M,"50,000,000+",Free,$0,Teen
+Shopping App 416,SHOPPING,3.5,24617,17.8M,"1,000+",Free,$0,Everyone
+Shopping App 417,SHOPPING,3.9,69,18.5M,"100,000+",Free,$0,Everyone
+Game App 418,GAME,4.1,1752,31.2M,"500,000+",Free,$0,Everyone
+Social App 419,SOCIAL,3.5,11299,18.9M,"10,000+",Free,$0,Everyone
+Shopping App 420,SHOPPING,3.8,51312,17.4M,"50,000+",Paid,$4.99,Everyone
+Family App 421,FAMILY,4.2,10096,4.6M,"10,000+",Free,$0,Everyone
+Shopping App 422,SHOPPING,4.3,163,24.2M,"5,000,000+",Free,$0,Everyone
+Game App 423,GAME,4.5,5850,18.3M,"10,000,000+",Free,$0,Teen
+Productivity App 424,PRODUCTIVITY,4.2,140,29.9M,"1,000,000+",Free,$0,Everyone
+Family App 425,FAMILY,3.7,2108,33.4M,"100,000+",Paid,$1.99,Teen
+Shopping App 426,SHOPPING,3.9,16159,46.4M,"500,000+",Paid,$2.99,Teen
+Health And Fitness App 427,HEALTH_AND_FITNESS,4.6,4777,21.6M,"500,000+",Free,$0,Teen
+Education App 428,EDUCATION,4.4,3702,43.0M,"500,000+",Free,$0,Everyone
+Education App 429,EDUCATION,5.0,187584,28.9M,"50,000+",Free,$0,Everyone
+Photography App 430,PHOTOGRAPHY,4.2,4493,9.1M,"100,000+",Paid,$9.99,Everyone
+Shopping App 431,SHOPPING,4.2,1824,23.2M,"10,000+",Free,$0,Teen
+Productivity App 432,PRODUCTIVITY,4.2,16557,7.3M,"1,000,000+",Free,$0,Everyone
+Finance App 433,FINANCE,3.6,187,18.9M,"5,000,000+",Free,$0,Everyone
+Productivity App 434,PRODUCTIVITY,5.0,26015,57.6M,"5,000,000+",Free,$0,Everyone
+Productivity App 435,PRODUCTIVITY,4.4,2280,8.9M,"500,000+",Free,$0,Everyone
+Productivity App 436,PRODUCTIVITY,4.6,16968,55.5M,"100,000+",Paid,$0.99,Everyone
+Education App 437,EDUCATION,3.8,75034,11.4M,"100,000+",Free,$0,Everyone
+Education App 438,EDUCATION,4.2,13839,33.7M,"1,000,000+",Free,$0,Teen
+Tools App 439,TOOLS,4.0,10641,30.4M,"50,000+",Free,$0,Everyone
+Game App 440,GAME,4.1,3209,28.5M,"50,000+",Paid,$6.99,Everyone
+Family App 441,FAMILY,4.1,8167,7.3M,"10,000+",Paid,$0.99,Everyone
+Finance App 442,FINANCE,4.0,220,55.4M,"50,000+",Paid,$2.99,Everyone
+Family App 443,FAMILY,3.8,8514,25.1M,"5,000,000+",Free,$0,Everyone
+Family App 444,FAMILY,4.7,302,13.0M,"500,000+",Free,$0,Teen
+Family App 445,FAMILY,4.1,642,Varies with device,"1,000,000+",Free,$0,Everyone
+Education App 446,EDUCATION,4.3,298,58.4M,"50,000+",Free,$0,Everyone
+Family App 447,FAMILY,4.6,1014,28.6M,"5,000,000+",Free,$0,Everyone
+Shopping App 448,SHOPPING,3.6,3198,34.9M,"10,000+",Paid,$3.99,Everyone
+Tools App 449,TOOLS,4.1,61659,12.7M,"5,000,000+",Free,$0,Everyone
+Family App 450,FAMILY,5.0,68308,16.5M,"100,000+",Free,$0,Everyone
+Tools App 451,TOOLS,4.1,18990,39.0M,"10,000+",Paid,$2.99,Teen
+Tools App 452,TOOLS,3.8,74,16.0M,"5,000,000+",Free,$0,Everyone
+Health And Fitness App 453,HEALTH_AND_FITNESS,4.5,569,18.4M,"100,000+",Free,$0,Teen
+Education App 454,EDUCATION,,44367,52.4M,"1,000,000+",Paid,$4.99,Everyone
+Health And Fitness App 455,HEALTH_AND_FITNESS,3.8,215,18.5M,"1,000,000+",Free,$0,Everyone
+Health And Fitness App 456,HEALTH_AND_FITNESS,4.1,1594,18.3M,"500,000+",Free,$0,Mature 17+
+Family App 457,FAMILY,4.3,7560,40.3M,"10,000+",Free,$0,Everyone
+Game App 458,GAME,4.2,7051,22.4M,"10,000+",Free,$0,Everyone
+Productivity App 459,PRODUCTIVITY,3.7,11004,6.6M,"50,000+",Free,$0,Everyone
+Photography App 460,PHOTOGRAPHY,5.0,4304,Varies with device,"1,000,000+",Free,$0,Everyone
+Health And Fitness App 461,HEALTH_AND_FITNESS,4.1,8934,10.6M,"1,000,000+",Free,$0,Everyone
+Health And Fitness App 462,HEALTH_AND_FITNESS,4.3,693,5.7M,"5,000,000+",Free,$0,Everyone
+Productivity App 463,PRODUCTIVITY,4.2,10904,11.9M,"10,000+",Paid,$14.99,Everyone
+Game App 464,GAME,4.1,2673,18.3M,"100,000+",Free,$0,Everyone
+Family App 465,FAMILY,4.5,4011,30.3M,"500,000+",Free,$0,Everyone 10+
+Social App 466,SOCIAL,,6583,58.6M,"100,000+",Free,$0,Everyone
+Family App 467,FAMILY,5.0,1306,17.1M,"100,000+",Free,$0,Everyone
+Finance App 468,FINANCE,3.3,1301937,13.1M,"100,000+",Free,$0,Everyone
+Productivity App 469,PRODUCTIVITY,3.9,2505,Varies with device,"1,000,000+",Free,$0,Everyone
+Health And Fitness App 470,HEALTH_AND_FITNESS,4.3,1432,9.1M,"10,000+",Free,$0,Everyone
+Family App 471,FAMILY,4.2,25536,50.3M,"1,000,000+",Free,$0,Everyone
+Game App 472,GAME,4.4,542,32.5M,"10,000,000+",Free,$0,Everyone
+Family App 473,FAMILY,4.4,168088,6.1M,"10,000+",Free,$0,Mature 17+
+Tools App 474,TOOLS,4.9,1657,15.7M,"1,000,000+",Free,$0,Everyone
+Productivity App 475,PRODUCTIVITY,3.5,1862,10.6M,"50,000+",Paid,$0.99,Everyone
+Productivity App 476,PRODUCTIVITY,4.6,2958,3.5M,"100,000+",Free,$0,Everyone
+Game App 477,GAME,4.0,782,18.7M,"500,000+",Free,$0,Teen
+Finance App 478,FINANCE,3.9,2339,43.4M,"100,000+",Free,$0,Everyone
+Productivity App 479,PRODUCTIVITY,4.3,328154,26.2M,"5,000,000+",Free,$0,Everyone 10+
+Family App 480,FAMILY,4.3,2550,33.3M,"10,000,000+",Free,$0,Everyone
+Productivity App 481,PRODUCTIVITY,5.0,1147342,23.6M,"500,000+",Free,$0,Everyone
+Game App 482,GAME,3.9,71,8.6M,"5,000,000+",Free,$0,Everyone
+Shopping App 483,SHOPPING,4.4,114661,9.5M,"1,000,000+",Free,$0,Everyone
+Photography App 484,PHOTOGRAPHY,4.3,1300,32.9M,"1,000,000+",Paid,$0.99,Everyone
+Game App 485,GAME,4.0,6784,10.1M,"10,000,000+",Free,$0,Everyone
+Family App 486,FAMILY,4.8,1527,13.1M,"100,000+",Free,$0,Everyone
+Tools App 487,TOOLS,3.4,126,4.3M,"10,000+",Free,$0,Mature 17+
+Photography App 488,PHOTOGRAPHY,4.5,121,35.3M,"1,000+",Paid,$1.99,Everyone
+Family App 489,FAMILY,3.7,1340,7.8M,"50,000+",Free,$0,Everyone
+Productivity App 490,PRODUCTIVITY,4.1,7175,14.1M,"10,000+",Free,$0,Everyone
+Finance App 491,FINANCE,4.1,179,41.3M,"1,000,000+",Free,$0,Everyone
+Family App 492,FAMILY,4.7,9763,29.3M,"100,000+",Paid,$4.99,Everyone
+Tools App 493,TOOLS,3.9,3273,12.3M,"5,000,000+",Free,$0,Teen
+Tools App 494,TOOLS,4.0,1546,13.3M,"50,000+",Free,$0,Everyone
+Tools App 495,TOOLS,3.7,56954,44.2M,"100,000+",Free,$0,Teen
+Family App 496,FAMILY,,414,11.1M,"10,000+",Paid,$1.99,Everyone
+Education App 497,EDUCATION,5.0,2136,13.9M,"100,000+",Free,$0,Everyone
+Game App 498,GAME,4.1,986,17.3M,"10,000+",Free,$0,Everyone
+Family App 499,FAMILY,3.8,854,27.1M,"100,000+",Free,$0,Everyone
+Game App 500,GAME,4.1,23859,14.1M,"10,000+",Free,$0,Everyone
+Health And Fitness App 501,HEALTH_AND_FITNESS,4.2,42159,17.8M,"100,000+",Free,$0,Everyone 10+
+Game App 502,GAME,5.0,27774,25.0M,"50,000+",Free,$0,Teen
+Productivity App 503,PRODUCTIVITY,4.4,480,8.6M,"50,000+",Free,$0,Everyone 10+
+Social App 504,SOCIAL,3.6,795,16.1M,"100,000+",Paid,$1.99,Everyone 10+
+Education App 505,EDUCATION,4.0,3408,19.7M,"1,000+",Free,$0,Teen
+Health And Fitness App 506,HEALTH_AND_FITNESS,4.3,23570,Varies with device,"100,000+",Free,$0,Everyone
+Game App 507,GAME,4.5,22431,28.9M,"100,000+",Free,$0,Everyone
+Finance App 508,FINANCE,4.2,5329,46.7M,"10,000+",Free,$0,Everyone
+Shopping App 509,SHOPPING,4.2,2600,Varies with device,"100,000+",Free,$0,Everyone
+Photography App 510,PHOTOGRAPHY,3.0,37276,15.9M,"100,000+",Free,$0,Mature 17+
+Health And Fitness App 511,HEALTH_AND_FITNESS,4.3,17760,12.5M,"10,000,000+",Paid,$3.99,Everyone
+Game App 512,GAME,3.7,20276,32.7M,"100,000+",Free,$0,Everyone
+Productivity App 513,PRODUCTIVITY,4.3,18565,12.9M,"10,000+",Free,$0,Everyone
+Finance App 514,FINANCE,4.1,11486,32.8M,"100,000+",Free,$0,Everyone
+Tools App 515,TOOLS,4.5,16958,13.5M,"500,000+",Free,$0,Mature 17+
+Health And Fitness App 516,HEALTH_AND_FITNESS,4.3,467,45.0M,"10,000+",Free,$0,Everyone
+Game App 517,GAME,4.2,5560,Varies with device,"1,000,000+",Free,$0,Everyone
+Game App 518,GAME,5.0,76,27.1M,"5,000,000+",Free,$0,Everyone
+Education App 519,EDUCATION,3.6,625,16.8M,"1,000,000+",Free,$0,Everyone
+Family App 520,FAMILY,4.8,223,Varies with device,"100,000+",Free,$0,Everyone
+Photography App 521,PHOTOGRAPHY,3.7,33832,10.8M,"100,000+",Paid,$1.99,Teen
+Education App 522,EDUCATION,4.0,7382,10.5M,"1,000+",Paid,$2.99,Teen
+Family App 523,FAMILY,4.2,8160,8.2M,"10,000+",Free,$0,Everyone
+Shopping App 524,SHOPPING,5.0,442,44.8M,"1,000+",Free,$0,Everyone
+Social App 525,SOCIAL,3.5,55,5.3M,"1,000,000+",Free,$0,Everyone
+Photography App 526,PHOTOGRAPHY,4.1,1769,22.3M,"50,000+",Free,$0,Everyone
+Productivity App 527,PRODUCTIVITY,,9922,20.4M,"10,000,000+",Free,$0,Teen
+Tools App 528,TOOLS,4.3,8773,Varies with device,"10,000+",Free,$0,Everyone
+Education App 529,EDUCATION,4.8,70003,50.1M,"1,000+",Free,$0,Teen
+Game App 530,GAME,4.3,612,21.0M,"10,000+",Free,$0,Everyone
+Photography App 531,PHOTOGRAPHY,4.2,79053,25.8M,"10,000+",Free,$0,Everyone
+Game App 532,GAME,3.8,86975,44.1M,"1,000,000+",Paid,$3.99,Everyone
+Health And Fitness App 533,HEALTH_AND_FITNESS,3.9,679,40.7M,"10,000+",Paid,$4.99,Everyone
+Game App 534,GAME,3.6,8323,10.4M,"1,000,000+",Free,$0,Everyone 10+
+Game App 535,GAME,4.0,19448,11.3M,"5,000,000+",Free,$0,Everyone
+Game App 536,GAME,3.9,1439,13.8M,"100,000+",Free,$0,Everyone
+Tools App 537,TOOLS,4.1,123364,30.4M,"1,000,000+",Free,$0,Everyone
+Family App 538,FAMILY,3.9,6280,14.6M,"5,000,000+",Free,$0,Everyone
+Game App 539,GAME,,6102,22.8M,"100,000+",Free,$0,Everyone
+Productivity App 540,PRODUCTIVITY,4.0,4493,11.4M,"500,000+",Free,$0,Everyone
+Game App 541,GAME,4.0,88,46.1M,"5,000,000+",Free,$0,Everyone
+Finance App 542,FINANCE,4.5,1354,33.3M,"1,000+",Free,$0,Teen
+Shopping App 543,SHOPPING,4.7,7729,21.0M,"100,000+",Free,$0,Teen
+Photography App 544,PHOTOGRAPHY,4.4,168,19.3M,"10,000+",Free,$0,Everyone
+Social App 545,SOCIAL,4.0,7419,16.2M,"10,000+",Free,$0,Everyone
+Health And Fitness App 546,HEALTH_AND_FITNESS,4.6,139,19.6M,"1,000+",Paid,$1.99,Everyone
+Productivity App 547,PRODUCTIVITY,4.6,1350,4.7M,"500,000+",Free,$0,Everyone
+Shopping App 548,SHOPPING,4.4,2008,13.7M,"100,000+",Free,$0,Teen
+Photography App 549,PHOTOGRAPHY,4.3,317,54.4M,"100,000+",Free,$0,Teen
+Game App 550,GAME,,862,9.1M,"100,000+",Free,$0,Everyone
+Education App 551,EDUCATION,4.1,73094,26.3M,"10,000+",Free,$0,Everyone
+Tools App 552,TOOLS,4.0,7869,12.1M,"100,000+",Free,$0,Teen
+Education App 553,EDUCATION,3.7,5210,13.6M,"100,000+",Free,$0,Everyone
+Health And Fitness App 554,HEALTH_AND_FITNESS,4.3,5320,7.0M,"5,000,000+",Free,$0,Everyone
+Game App 555,GAME,4.6,39,8.3M,"50,000+",Free,$0,Everyone
+Education App 556,EDUCATION,3.9,3692,Varies with device,"500,000+",Free,$0,Teen
+Education App 557,EDUCATION,4.5,2074,33.5M,"50,000+",Free,$0,Teen
+Game App 558,GAME,4.2,11280,47.5M,"500,000+",Free,$0,Teen
+Game App 559,GAME,3.8,23443,27.3M,"1,000+",Free,$0,Everyone
+Health And Fitness App 560,HEALTH_AND_FITNESS,4.1,3334,37.7M,"1,000,000+",Free,$0,Everyone 10+
+Health And Fitness App 561,HEALTH_AND_FITNESS,5.0,146539,10.6M,"10,000+",Paid,$1.99,Everyone
+Family App 562,FAMILY,4.3,6032,8.5M,"50,000,000+",Free,$0,Everyone
+Family App 563,FAMILY,3.6,17571,38.8M,"5,000,000+",Free,$0,Everyone
+Productivity App 564,PRODUCTIVITY,4.1,4410,19.7M,"100,000+",Free,$0,Everyone
+Photography App 565,PHOTOGRAPHY,4.1,396,6.6M,"5,000,000+",Free,$0,Everyone
+Family App 566,FAMILY,4.7,829,9.7M,"500,000+",Free,$0,Everyone
+Health And Fitness App 567,HEALTH_AND_FITNESS,5.0,533,Varies with device,"100,000+",Free,$0,Everyone
+Photography App 568,PHOTOGRAPHY,4.3,3806,6.1M,"1,000,000+",Paid,$0.99,Everyone
+Tools App 569,TOOLS,4.1,857,12.5M,"10,000+",Free,$0,Everyone 10+
+Productivity App 570,PRODUCTIVITY,4.4,14082,30.7M,"50,000+",Free,$0,Everyone
+Game App 571,GAME,4.4,14023,24.1M,"10,000+",Free,$0,Teen
+Photography App 572,PHOTOGRAPHY,4.2,7001,70.1M,"50,000+",Free,$0,Everyone
+Social App 573,SOCIAL,3.8,1734,4.0M,"5,000,000+",Free,$0,Everyone
+Tools App 574,TOOLS,3.9,101,30.8M,"100,000+",Free,$0,Everyone
+Game App 575,GAME,4.9,7812,26.3M,"50,000+",Free,$0,Everyone
+Finance App 576,FINANCE,4.6,3250,83.4M,"100,000+",Paid,$2.99,Everyone
+Finance App 577,FINANCE,3.6,4469,55.0M,"1,000,000+",Free,$0,Everyone
+Tools App 578,TOOLS,3.8,1127717,70.9M,"10,000,000+",Free,$0,Everyone
+Game App 579,GAME,4.2,1171,40.1M,"1,000,000+",Free,$0,Everyone
+Game App 580,GAME,3.4,7028,7.4M,"10,000+",Free,$0,Everyone
+Productivity App 581,PRODUCTIVITY,3.9,3498,64.3M,"10,000,000+",Paid,$2.99,Everyone
+Shopping App 582,SHOPPING,3.9,29230,25.0M,"500,000+",Free,$0,Everyone
+Health And Fitness App 583,HEALTH_AND_FITNESS,4.3,500,Varies with device,"1,000+",Free,$0,Everyone
+Family App 584,FAMILY,3.9,19341,98.0M,"500,000+",Free,$0,Teen
+Family App 585,FAMILY,4.2,6493,16.2M,"1,000+",Free,$0,Everyone 10+
+Family App 586,FAMILY,3.8,983,10.3M,"1,000,000+",Free,$0,Everyone
+Game App 587,GAME,,37236,7.8M,"500,000+",Free,$0,Everyone
+Productivity App 588,PRODUCTIVITY,4.1,35107,28.6M,"1,000+",Free,$0,Everyone
+Finance App 589,FINANCE,3.2,8836,26.8M,"1,000,000+",Free,$0,Everyone
+Game App 590,GAME,4.4,1069,15.0M,"50,000+",Free,$0,Teen
+Family App 591,FAMILY,4.3,3272,24.7M,"10,000+",Free,$0,Everyone
+Family App 592,FAMILY,4.1,2623,10.6M,"500,000+",Free,$0,Teen
+Family App 593,FAMILY,4.0,20087,22.1M,"10,000,000+",Free,$0,Everyone
+Game App 594,GAME,4.2,17707,21.0M,"1,000,000+",Free,$0,Everyone
+Family App 595,FAMILY,4.6,154568,26.4M,"50,000+",Free,$0,Everyone
+Productivity App 596,PRODUCTIVITY,3.8,6852,15.1M,"100,000+",Free,$0,Everyone
+Finance App 597,FINANCE,3.6,5541,46.6M,"1,000,000+",Free,$0,Mature 17+
+Family App 598,FAMILY,4.5,234,18.8M,"100,000+",Free,$0,Everyone
+Shopping App 599,SHOPPING,4.8,138,12.2M,"5,000,000+",Free,$0,Everyone
+Shopping App 600,SHOPPING,4.5,2974,6.6M,"100,000+",Free,$0,Everyone 10+
+Family App 601,FAMILY,4.6,8589,16.2M,"100,000+",Free,$0,Everyone
+Shopping App 602,SHOPPING,4.0,1103,8.8M,"1,000,000+",Free,$0,Teen
+Health And Fitness App 603,HEALTH_AND_FITNESS,4.3,189063,21.6M,"100,000+",Free,$0,Everyone
+Family App 604,FAMILY,4.0,17889,13.9M,"100,000+",Free,$0,Everyone
+Education App 605,EDUCATION,4.9,371,5.9M,"10,000+",Free,$0,Everyone
+Family App 606,FAMILY,3.3,5397,10.9M,"10,000+",Free,$0,Everyone
+Family App 607,FAMILY,4.2,773,40.8M,"1,000+",Free,$0,Everyone
+Game App 608,GAME,5.0,167,6.5M,"100,000+",Free,$0,Teen
+Shopping App 609,SHOPPING,4.5,4366,35.4M,"50,000+",Paid,$1.99,Everyone
+Shopping App 610,SHOPPING,4.2,293,9.7M,"50,000+",Free,$0,Everyone
+Game App 611,GAME,,6445,32.0M,"500,000+",Free,$0,Everyone
+Game App 612,GAME,4.0,43330,26.0M,"100,000+",Free,$0,Everyone
+Family App 613,FAMILY,3.8,50809,12.2M,"100,000+",Free,$0,Everyone
+Shopping App 614,SHOPPING,4.2,49278,22.6M,"500,000+",Free,$0,Everyone
+Finance App 615,FINANCE,4.0,370,Varies with device,"100,000+",Free,$0,Everyone
+Shopping App 616,SHOPPING,4.2,20716,27.0M,"10,000+",Free,$0,Everyone
+Family App 617,FAMILY,4.7,15300,27.8M,"10,000+",Paid,$1.99,Everyone
+Game App 618,GAME,4.0,15824,13.9M,"500,000+",Free,$0,Everyone
+Game App 619,GAME,4.1,66744,13.1M,"500,000+",Free,$0,Everyone
+Productivity App 620,PRODUCTIVITY,4.7,38503,12.4M,"50,000,000+",Free,$0,Everyone
+Game App 621,GAME,4.5,6214,11.8M,"100,000+",Free,$0,Everyone 10+
+Tools App 622,TOOLS,3.9,2504,10.2M,"100,000+",Free,$0,Everyone
+Tools App 623,TOOLS,3.8,815,24.6M,"5,000,000+",Paid,$2.99,Everyone
+Game App 624,GAME,5.0,6495,8.1M,"50,000+",Free,$0,Teen
+Game App 625,GAME,4.2,34986,15.0M,"10,000,000+",Free,$0,Teen
+Game App 626,GAME,,8953,18.5M,"100,000+",Free,$0,Everyone
+Tools App 627,TOOLS,4.2,252,12.5M,"10,000+",Free,$0,Everyone
+Shopping App 628,SHOPPING,4.4,298,16.6M,"5,000,000+",Free,$0,Everyone
+Family App 629,FAMILY,3.7,2547,16.5M,"5,000,000+",Paid,$1.99,Everyone
+Game App 630,GAME,4.6,165,Varies with device,"50,000+",Free,$0,Everyone
+Family App 631,FAMILY,4.2,41,12.5M,"1,000,000+",Paid,$9.99,Teen
+Game App 632,GAME,3.7,4970,22.2M,"1,000+",Free,$0,Everyone
+Family App 633,FAMILY,4.2,3913,18.3M,"100,000+",Free,$0,Everyone
+Game App 634,GAME,4.1,23645,18.1M,"500,000+",Free,$0,Everyone
+Game App 635,GAME,4.2,3952,84.7M,"50,000+",Free,$0,Everyone
+Family App 636,FAMILY,3.9,2289,11.1M,"1,000+",Free,$0,Everyone 10+
+Game App 637,GAME,3.9,9972,8.1M,"10,000,000+",Free,$0,Everyone
+Tools App 638,TOOLS,3.9,425,47.1M,"500,000+",Free,$0,Everyone
+Productivity App 639,PRODUCTIVITY,4.1,1639,22.8M,"10,000+",Free,$0,Everyone 10+
+Tools App 640,TOOLS,3.9,12450,22.4M,"10,000+",Free,$0,Everyone
+Game App 641,GAME,4.5,3059,25.0M,"500,000+",Free,$0,Everyone
+Game App 642,GAME,4.8,3733,26.7M,"1,000,000+",Free,$0,Teen
+Finance App 643,FINANCE,3.9,9746,29.6M,"500,000+",Free,$0,Teen
+Tools App 644,TOOLS,4.5,737,6.8M,"100,000+",Free,$0,Teen
+Social App 645,SOCIAL,4.2,578,22.9M,"1,000,000+",Free,$0,Everyone
+Photography App 646,PHOTOGRAPHY,3.2,5277,21.4M,"10,000+",Free,$0,Everyone
+Family App 647,FAMILY,3.7,3001,45.2M,"500,000+",Free,$0,Everyone
+Photography App 648,PHOTOGRAPHY,4.1,899,97.6M,"500,000+",Free,$0,Everyone
+Game App 649,GAME,5.0,3628,10.4M,"100,000+",Free,$0,Everyone
+Tools App 650,TOOLS,4.3,26046,27.9M,"50,000+",Free,$0,Everyone
+Shopping App 651,SHOPPING,4.1,300,26.5M,"10,000,000+",Free,$0,Everyone
+Education App 652,EDUCATION,3.9,17231,16.8M,"1,000,000+",Free,$0,Everyone
+Social App 653,SOCIAL,3.9,12877,12.8M,"500,000+",Free,$0,Everyone
+Education App 654,EDUCATION,4.5,2042,45.0M,"1,000,000+",Free,$0,Everyone
+Shopping App 655,SHOPPING,4.0,570,92.9M,"500,000+",Paid,$2.99,Everyone
+Shopping App 656,SHOPPING,3.9,4890,38.6M,"50,000+",Paid,$9.99,Mature 17+
+Game App 657,GAME,4.3,131929,12.0M,"1,000,000+",Free,$0,Teen
+Family App 658,FAMILY,4.4,10924,9.3M,"1,000,000+",Free,$0,Everyone
+Productivity App 659,PRODUCTIVITY,4.2,748,7.7M,"100,000+",Paid,$2.99,Everyone
+Family App 660,FAMILY,4.5,1354,14.0M,"100,000+",Free,$0,Everyone
+Education App 661,EDUCATION,4.5,8075,11.1M,"50,000+",Free,$0,Everyone
+Family App 662,FAMILY,5.0,595818,31.1M,"10,000+",Free,$0,Everyone
+Productivity App 663,PRODUCTIVITY,4.2,665,34.3M,"10,000,000+",Free,$0,Everyone 10+
+Finance App 664,FINANCE,4.9,16275,24.4M,"1,000,000+",Free,$0,Teen
+Family App 665,FAMILY,4.2,63,47.0M,"1,000,000+",Paid,$0.99,Everyone
+Social App 666,SOCIAL,3.9,254597,Varies with device,"500,000+",Free,$0,Everyone
+Photography App 667,PHOTOGRAPHY,4.4,36870,29.3M,"1,000+",Free,$0,Everyone
+Game App 668,GAME,4.3,4696,49.0M,"10,000+",Free,$0,Everyone
+Health And Fitness App 669,HEALTH_AND_FITNESS,3.8,1111,60.6M,"10,000+",Free,$0,Everyone
+Finance App 670,FINANCE,4.0,1478,40.8M,"5,000,000+",Paid,$0.99,Teen
+Game App 671,GAME,5.0,1147,17.7M,"10,000+",Free,$0,Teen
+Family App 672,FAMILY,4.3,23967,21.2M,"100,000+",Paid,$1.99,Everyone
+Shopping App 673,SHOPPING,4.1,896,18.6M,"500,000+",Free,$0,Everyone
+Productivity App 674,PRODUCTIVITY,4.7,2076,9.2M,"10,000+",Free,$0,Everyone
+Tools App 675,TOOLS,3.8,9123,12.4M,"10,000,000+",Free,$0,Everyone
+Photography App 676,PHOTOGRAPHY,3.4,226,51.0M,"50,000+",Free,$0,Teen
+Family App 677,FAMILY,3.5,18623,22.7M,"100,000+",Free,$0,Everyone
+Finance App 678,FINANCE,4.7,2114,7.0M,"100,000+",Free,$0,Everyone
+Tools App 679,TOOLS,4.0,864,21.6M,"50,000+",Free,$0,Everyone
+Shopping App 680,SHOPPING,3.5,507,27.7M,"50,000+",Free,$0,Everyone
+Family App 681,FAMILY,4.3,16786,31.1M,"5,000,000+",Free,$0,Everyone
+Photography App 682,PHOTOGRAPHY,3.5,2393,21.7M,"100,000+",Free,$0,Everyone
+Education App 683,EDUCATION,4.6,24061,6.1M,"100,000+",Paid,$2.99,Everyone
+Game App 684,GAME,4.1,80926,11.2M,"500,000+",Free,$0,Everyone
+Game App 685,GAME,4.4,571,Varies with device,"500,000+",Paid,$9.99,Everyone
+Game App 686,GAME,4.5,19845,15.3M,"10,000+",Free,$0,Teen
+Finance App 687,FINANCE,3.6,2355,13.4M,"500,000+",Free,$0,Everyone
+Education App 688,EDUCATION,4.1,1292,33.5M,"10,000+",Free,$0,Everyone
+Game App 689,GAME,4.2,5215,Varies with device,"500,000+",Free,$0,Teen
+Education App 690,EDUCATION,3.7,4261,14.4M,"10,000+",Free,$0,Everyone
+Finance App 691,FINANCE,4.4,2599,34.8M,"1,000,000+",Free,$0,Teen
+Tools App 692,TOOLS,3.9,3323,21.6M,"1,000,000+",Free,$0,Everyone 10+
+Health And Fitness App 693,HEALTH_AND_FITNESS,3.9,4809,4.7M,"100,000+",Free,$0,Everyone 10+
+Game App 694,GAME,,7396,71.5M,"100,000+",Free,$0,Everyone
+Tools App 695,TOOLS,,6106,14.3M,"5,000,000+",Free,$0,Everyone
+Productivity App 696,PRODUCTIVITY,4.9,717,98.0M,"5,000,000+",Free,$0,Teen
+Game App 697,GAME,4.1,136,25.5M,"10,000,000+",Free,$0,Everyone
+Finance App 698,FINANCE,4.2,8215,15.9M,"10,000+",Free,$0,Teen
+Photography App 699,PHOTOGRAPHY,4.0,2456,24.8M,"1,000+",Free,$0,Teen
+Shopping App 700,SHOPPING,4.6,2452,29.2M,"50,000+",Free,$0,Everyone
+Shopping App 701,SHOPPING,5.0,3026,56.8M,"10,000,000+",Free,$0,Everyone
+Health And Fitness App 702,HEALTH_AND_FITNESS,4.5,867,30.8M,"10,000+",Free,$0,Mature 17+
+Photography App 703,PHOTOGRAPHY,4.2,746749,20.7M,"10,000+",Free,$0,Everyone
+Productivity App 704,PRODUCTIVITY,4.0,28220,52.5M,"1,000,000+",Free,$0,Everyone
+Tools App 705,TOOLS,3.2,3575,64.3M,"1,000,000+",Free,$0,Everyone
+Productivity App 706,PRODUCTIVITY,4.4,15567,33.4M,"1,000,000+",Free,$0,Mature 17+
+Photography App 707,PHOTOGRAPHY,3.5,8317,12.3M,"5,000,000+",Free,$0,Teen
+Productivity App 708,PRODUCTIVITY,4.0,3697,19.7M,"1,000,000+",Free,$0,Everyone
+Shopping App 709,SHOPPING,4.1,7093,27.1M,"1,000,000+",Free,$0,Everyone
+Education App 710,EDUCATION,4.1,1827,29.1M,"100,000+",Free,$0,Everyone
+Education App 711,EDUCATION,4.5,1640,40.2M,"50,000+",Free,$0,Everyone
+Social App 712,SOCIAL,4.9,163351,58.0M,"1,000,000+",Free,$0,Everyone
+Social App 713,SOCIAL,4.5,1007,98.0M,"100,000+",Free,$0,Teen
+Productivity App 714,PRODUCTIVITY,4.5,30543,22.5M,"50,000+",Free,$0,Everyone
+Shopping App 715,SHOPPING,2.8,2193,29.0M,"5,000,000+",Paid,$0.99,Everyone
+Game App 716,GAME,4.4,2892742,24.7M,"50,000+",Free,$0,Everyone
+Health And Fitness App 717,HEALTH_AND_FITNESS,4.1,3896,49.6M,"1,000,000+",Free,$0,Everyone
+Health And Fitness App 718,HEALTH_AND_FITNESS,3.5,39439,30.5M,"100,000+",Free,$0,Everyone
+Education App 719,EDUCATION,4.6,155,32.0M,"10,000,000+",Free,$0,Everyone
+Family App 720,FAMILY,4.3,6008,48.5M,"500,000+",Free,$0,Teen
+Game App 721,GAME,2.7,208454,98.0M,"1,000+",Free,$0,Everyone
+Game App 722,GAME,4.9,12441,20.6M,"500,000+",Free,$0,Everyone
+Photography App 723,PHOTOGRAPHY,4.3,1034,24.1M,"500,000+",Free,$0,Teen
+Shopping App 724,SHOPPING,4.0,536,21.3M,"50,000+",Free,$0,Everyone
+Social App 725,SOCIAL,4.2,8293,16.3M,"50,000+",Free,$0,Everyone
+Family App 726,FAMILY,3.9,15869,29.6M,"5,000,000+",Free,$0,Everyone
+Game App 727,GAME,3.8,193600,Varies with device,"500,000+",Free,$0,Everyone
+Tools App 728,TOOLS,4.4,9143,16.6M,"500,000+",Free,$0,Everyone
+Health And Fitness App 729,HEALTH_AND_FITNESS,4.4,27645,19.2M,"50,000+",Free,$0,Everyone
+Education App 730,EDUCATION,3.9,2521,25.7M,"1,000+",Free,$0,Mature 17+
+Photography App 731,PHOTOGRAPHY,4.2,3555,8.2M,"500,000+",Free,$0,Everyone
+Social App 732,SOCIAL,4.6,30307,Varies with device,"100,000+",Free,$0,Everyone
+Game App 733,GAME,3.8,39633,18.3M,"100,000+",Free,$0,Teen
+Shopping App 734,SHOPPING,3.7,1990,31.1M,"100,000+",Free,$0,Teen
+Education App 735,EDUCATION,4.4,247,Varies with device,"500,000+",Free,$0,Everyone
+Game App 736,GAME,4.8,3271,49.9M,"5,000,000+",Free,$0,Teen
+Social App 737,SOCIAL,4.4,20749,88.4M,"10,000+",Free,$0,Everyone
+Game App 738,GAME,4.7,122436,22.6M,"50,000+",Free,$0,Everyone
+Productivity App 739,PRODUCTIVITY,4.1,2200,19.8M,"10,000+",Free,$0,Everyone
+Tools App 740,TOOLS,4.7,2637,Varies with device,"1,000+",Free,$0,Everyone
+Social App 741,SOCIAL,4.4,1079650,18.1M,"50,000+",Paid,$3.99,Everyone
+Family App 742,FAMILY,4.2,11056,Varies with device,"1,000+",Free,$0,Teen
+Productivity App 743,PRODUCTIVITY,3.5,6095,9.8M,"10,000+",Free,$0,Everyone
+Game App 744,GAME,4.5,21397,3.2M,"50,000+",Free,$0,Everyone
+Game App 745,GAME,3.2,8921,36.1M,"1,000+",Free,$0,Everyone
+Game App 746,GAME,4.6,191,8.1M,"100,000+",Free,$0,Mature 17+
+Game App 747,GAME,4.7,89790,12.7M,"50,000+",Free,$0,Everyone
+Education App 748,EDUCATION,4.3,1112,Varies with device,"1,000+",Free,$0,Everyone
+Tools App 749,TOOLS,4.7,12009,19.2M,"10,000+",Free,$0,Everyone
+Education App 750,EDUCATION,4.1,1883,5.0M,"10,000+",Free,$0,Everyone
+Family App 751,FAMILY,,3255,25.6M,"500,000+",Free,$0,Everyone
+Shopping App 752,SHOPPING,4.4,8630,11.0M,"50,000+",Free,$0,Everyone
+Productivity App 753,PRODUCTIVITY,4.2,152,12.1M,"500,000+",Free,$0,Everyone
+Shopping App 754,SHOPPING,3.4,10374,20.0M,"50,000,000+",Free,$0,Everyone
+Tools App 755,TOOLS,3.1,8255,28.3M,"100,000+",Free,$0,Everyone
+Productivity App 756,PRODUCTIVITY,4.4,3197,12.6M,"1,000,000+",Free,$0,Everyone
+Finance App 757,FINANCE,4.0,2611,41.0M,"1,000+",Free,$0,Teen
+Game App 758,GAME,5.0,14093,20.7M,"100,000+",Free,$0,Everyone
+Health And Fitness App 759,HEALTH_AND_FITNESS,4.8,10383,15.4M,"1,000+",Free,$0,Everyone
+Game App 760,GAME,4.5,221,9.9M,"100,000+",Free,$0,Everyone
+Game App 761,GAME,3.0,173,93.6M,"100,000+",Free,$0,Everyone 10+
+Productivity App 762,PRODUCTIVITY,3.7,16221,10.5M,"100,000+",Free,$0,Teen
+Finance App 763,FINANCE,3.5,30814,17.6M,"10,000+",Free,$0,Everyone 10+
+Photography App 764,PHOTOGRAPHY,4.2,141330,17.7M,"100,000+",Free,$0,Everyone 10+
+Shopping App 765,SHOPPING,5.0,2321,55.3M,"5,000,000+",Free,$0,Everyone
+Health And Fitness App 766,HEALTH_AND_FITNESS,5.0,1454,8.9M,"1,000+",Free,$0,Everyone
+Family App 767,FAMILY,4.1,10210,18.2M,"10,000+",Free,$0,Teen
+Game App 768,GAME,4.1,17080,25.0M,"5,000,000+",Free,$0,Everyone
+Photography App 769,PHOTOGRAPHY,4.1,224181,61.2M,"10,000,000+",Free,$0,Everyone
+Social App 770,SOCIAL,4.0,946,13.8M,"10,000+",Free,$0,Everyone
+Game App 771,GAME,5.0,414,96.1M,"10,000+",Free,$0,Everyone 10+
+Game App 772,GAME,4.2,14862,15.9M,"100,000+",Free,$0,Everyone
+Tools App 773,TOOLS,4.6,132364,6.1M,"5,000,000+",Free,$0,Everyone
+Family App 774,FAMILY,3.9,3930,22.7M,"1,000,000+",Free,$0,Everyone
+Family App 775,FAMILY,4.7,133278,8.0M,"5,000,000+",Free,$0,Everyone
+Health And Fitness App 776,HEALTH_AND_FITNESS,4.3,11657,16.1M,"100,000+",Paid,$3.99,Everyone
+Family App 777,FAMILY,4.9,3189,12.4M,"100,000+",Paid,$2.99,Teen
+Tools App 778,TOOLS,4.5,978,14.4M,"5,000,000+",Free,$0,Mature 17+
+Health And Fitness App 779,HEALTH_AND_FITNESS,4.7,24307,18.1M,"50,000+",Free,$0,Everyone
+Shopping App 780,SHOPPING,4.2,3418,37.8M,"50,000+",Free,$0,Mature 17+
+Family App 781,FAMILY,4.2,2620,40.7M,"500,000+",Free,$0,Teen
+Game App 782,GAME,3.7,1315,15.3M,"1,000+",Free,$0,Everyone
+Education App 783,EDUCATION,4.1,16457,Varies with device,"1,000,000+",Paid,$0.99,Everyone 10+
+Productivity App 784,PRODUCTIVITY,4.6,461,9.9M,"1,000,000+",Free,$0,Everyone
+Health And Fitness App 785,HEALTH_AND_FITNESS,4.1,39179,23.0M,"100,000+",Free,$0,Everyone
+Tools App 786,TOOLS,3.1,2835,32.3M,"100,000+",Free,$0,Everyone
+Social App 787,SOCIAL,3.2,322,32.9M,"1,000,000+",Free,$0,Everyone
+Health And Fitness App 788,HEALTH_AND_FITNESS,3.9,82529,23.4M,"50,000+",Free,$0,Everyone
+Health And Fitness App 789,HEALTH_AND_FITNESS,3.5,1122,9.2M,"1,000,000+",Free,$0,Everyone
+Education App 790,EDUCATION,3.9,297977,44.4M,"1,000,000+",Free,$0,Teen
+Tools App 791,TOOLS,3.4,6784,33.0M,"1,000+",Free,$0,Everyone
+Family App 792,FAMILY,4.2,204,15.3M,"1,000,000+",Free,$0,Teen
+Family App 793,FAMILY,4.3,30705,98.0M,"500,000+",Free,$0,Everyone
+Social App 794,SOCIAL,4.1,8075,6.4M,"500,000+",Free,$0,Everyone
+Finance App 795,FINANCE,3.9,459,12.3M,"1,000+",Free,$0,Everyone
+Education App 796,EDUCATION,4.6,281485,22.3M,"100,000+",Free,$0,Everyone
+Family App 797,FAMILY,4.6,34850,Varies with device,"10,000+",Free,$0,Mature 17+
+Family App 798,FAMILY,4.2,441,15.4M,"50,000,000+",Free,$0,Everyone
+Tools App 799,TOOLS,5.0,4919,16.2M,"1,000,000+",Free,$0,Everyone
+Shopping App 800,SHOPPING,4.2,311,Varies with device,"100,000+",Free,$0,Everyone
+Shopping App 801,SHOPPING,3.5,192,15.2M,"100,000+",Free,$0,Everyone
+Shopping App 802,SHOPPING,4.1,16572,50.3M,"10,000,000+",Free,$0,Everyone
+Finance App 803,FINANCE,3.4,2158,19.6M,"100,000+",Free,$0,Everyone
+Tools App 804,TOOLS,4.5,127,23.4M,"10,000,000+",Free,$0,Everyone
+Education App 805,EDUCATION,5.0,13,Varies with device,"10,000,000+",Free,$0,Everyone
+Family App 806,FAMILY,4.6,49438,10.0M,"50,000+",Free,$0,Everyone
+Game App 807,GAME,4.1,24133,65.2M,"10,000+",Free,$0,Everyone
+Shopping App 808,SHOPPING,4.5,3904,25.0M,"50,000+",Free,$0,Everyone
+Photography App 809,PHOTOGRAPHY,4.0,1852,61.8M,"50,000+",Free,$0,Everyone
+Game App 810,GAME,4.3,54532,26.7M,"500,000+",Free,$0,Everyone
+Health And Fitness App 811,HEALTH_AND_FITNESS,4.4,844458,9.3M,"50,000+",Free,$0,Everyone
+Social App 812,SOCIAL,4.3,3293,11.0M,"50,000+",Free,$0,Everyone
+Game App 813,GAME,4.1,14625,14.0M,"50,000,000+",Free,$0,Everyone
+Productivity App 814,PRODUCTIVITY,3.9,365,13.0M,"100,000+",Free,$0,Teen
+Game App 815,GAME,4.2,50379,40.8M,"100,000+",Free,$0,Teen
+Tools App 816,TOOLS,,934,43.9M,"10,000+",Free,$0,Everyone 10+
+Game App 817,GAME,4.4,327,20.2M,"5,000,000+",Free,$0,Everyone
+Photography App 818,PHOTOGRAPHY,,36630,Varies with device,"5,000,000+",Paid,$2.99,Everyone
+Family App 819,FAMILY,3.1,98708,18.1M,"10,000+",Free,$0,Mature 17+
+Game App 820,GAME,3.7,14253,18.8M,"500,000+",Free,$0,Everyone
+Social App 821,SOCIAL,,488,21.7M,"1,000,000+",Free,$0,Everyone
+Tools App 822,TOOLS,4.0,2216,14.0M,"100,000+",Free,$0,Everyone
+Family App 823,FAMILY,3.4,12596,30.7M,"5,000,000+",Free,$0,Everyone
+Photography App 824,PHOTOGRAPHY,,326,13.5M,"500,000+",Free,$0,Everyone
+Game App 825,GAME,3.4,1424,7.2M,"100,000+",Free,$0,Everyone
+Family App 826,FAMILY,4.0,3941,40.1M,"1,000,000+",Free,$0,Everyone
+Family App 827,FAMILY,4.7,2693,14.5M,"50,000+",Free,$0,Teen
+Productivity App 828,PRODUCTIVITY,4.1,216,34.8M,"100,000+",Free,$0,Everyone
+Tools App 829,TOOLS,3.8,4163,3.9M,"100,000+",Free,$0,Everyone
+Game App 830,GAME,4.2,369,48.1M,"1,000,000+",Free,$0,Everyone
+Family App 831,FAMILY,3.9,1185,20.5M,"1,000,000+",Free,$0,Everyone
+Game App 832,GAME,4.0,1852,8.7M,"5,000,000+",Free,$0,Everyone
+Photography App 833,PHOTOGRAPHY,4.4,1047,18.8M,"50,000+",Free,$0,Everyone
+Family App 834,FAMILY,3.8,627,6.9M,"500,000+",Free,$0,Everyone
+Game App 835,GAME,4.0,226482,19.1M,"500,000+",Free,$0,Everyone
+Finance App 836,FINANCE,3.7,2874,18.4M,"1,000+",Free,$0,Mature 17+
+Shopping App 837,SHOPPING,3.7,2728,7.0M,"500,000+",Free,$0,Everyone
+Family App 838,FAMILY,3.5,97,8.4M,"10,000+",Paid,$14.99,Everyone
+Family App 839,FAMILY,5.0,13490,18.7M,"10,000+",Free,$0,Everyone
+Tools App 840,TOOLS,3.8,139183,17.7M,"1,000,000+",Free,$0,Everyone
+Tools App 841,TOOLS,4.0,84934,15.8M,"500,000+",Free,$0,Everyone
+Health And Fitness App 842,HEALTH_AND_FITNESS,4.0,6149,11.1M,"100,000+",Free,$0,Everyone
+Health And Fitness App 843,HEALTH_AND_FITNESS,4.9,28,14.7M,"10,000+",Free,$0,Everyone 10+
+Game App 844,GAME,3.4,205,42.2M,"1,000,000+",Free,$0,Everyone
+Social App 845,SOCIAL,4.7,80319,14.6M,"1,000,000+",Free,$0,Everyone
+Education App 846,EDUCATION,4.3,14580,32.1M,"50,000+",Free,$0,Teen
+Social App 847,SOCIAL,,10165,12.7M,"50,000+",Free,$0,Everyone
+Photography App 848,PHOTOGRAPHY,4.9,66362,41.2M,"500,000+",Free,$0,Everyone 10+
+Finance App 849,FINANCE,,281890,76.5M,"100,000+",Free,$0,Everyone
+Education App 850,EDUCATION,4.8,95748,12.9M,"500,000+",Free,$0,Everyone
+Health And Fitness App 851,HEALTH_AND_FITNESS,5.0,937,17.2M,"100,000+",Free,$0,Everyone
+Game App 852,GAME,4.0,1270,28.5M,"100,000+",Free,$0,Everyone
+Finance App 853,FINANCE,3.3,2811,64.3M,"500,000+",Free,$0,Teen
+Family App 854,FAMILY,4.7,7586,13.0M,"50,000+",Free,$0,Everyone
+Health And Fitness App 855,HEALTH_AND_FITNESS,4.5,4824,Varies with device,"10,000+",Free,$0,Everyone 10+
+Productivity App 856,PRODUCTIVITY,5.0,57,46.6M,"5,000,000+",Free,$0,Teen
+Shopping App 857,SHOPPING,4.1,8427,25.6M,"1,000,000+",Free,$0,Everyone
+Productivity App 858,PRODUCTIVITY,4.8,17325,20.6M,"50,000+",Free,$0,Everyone
+Game App 859,GAME,4.1,48220,3.4M,"50,000+",Free,$0,Everyone
+Productivity App 860,PRODUCTIVITY,4.2,439,9.0M,"1,000+",Free,$0,Everyone
+Game App 861,GAME,4.2,1983,9.0M,"5,000,000+",Free,$0,Everyone
+Family App 862,FAMILY,4.5,41501,8.1M,"100,000+",Free,$0,Everyone
+Family App 863,FAMILY,3.8,101,15.8M,"100,000+",Paid,$1.99,Everyone
+Finance App 864,FINANCE,3.9,3373,24.9M,"1,000+",Free,$0,Teen
+Education App 865,EDUCATION,4.8,1646,20.8M,"50,000+",Paid,$1.99,Teen
+Productivity App 866,PRODUCTIVITY,,628,57.4M,"1,000,000+",Free,$0,Teen
+Family App 867,FAMILY,4.2,15345,98.0M,"10,000+",Free,$0,Everyone
+Finance App 868,FINANCE,3.9,69446,16.6M,"100,000+",Free,$0,Everyone
+Game App 869,GAME,4.2,742,11.2M,"50,000+",Free,$0,Everyone
+Finance App 870,FINANCE,4.1,792,25.4M,"500,000+",Free,$0,Teen
+Shopping App 871,SHOPPING,3.8,4847,5.4M,"100,000+",Free,$0,Everyone 10+
+Shopping App 872,SHOPPING,4.8,26834,38.0M,"5,000,000+",Free,$0,Everyone
+Health And Fitness App 873,HEALTH_AND_FITNESS,4.2,25,34.3M,"10,000+",Free,$0,Everyone
+Game App 874,GAME,4.9,559327,27.4M,"5,000,000+",Free,$0,Everyone
+Education App 875,EDUCATION,3.8,11813,18.1M,"50,000,000+",Free,$0,Teen
+Education App 876,EDUCATION,5.0,370,15.0M,"500,000+",Free,$0,Everyone
+Social App 877,SOCIAL,3.7,3912,15.3M,"1,000+",Paid,$1.99,Everyone
+Education App 878,EDUCATION,3.9,561,23.4M,"50,000,000+",Free,$0,Everyone
+Family App 879,FAMILY,4.5,2517,7.2M,"100,000+",Free,$0,Everyone
+Game App 880,GAME,4.0,10150,24.7M,"100,000+",Free,$0,Everyone 10+
+Game App 881,GAME,3.9,54768,Varies with device,"50,000,000+",Paid,$3.99,Everyone
+Finance App 882,FINANCE,4.0,1386,72.0M,"1,000,000+",Free,$0,Everyone
+Social App 883,SOCIAL,4.7,39,9.0M,"10,000+",Free,$0,Everyone
+Productivity App 884,PRODUCTIVITY,4.5,10829,Varies with device,"50,000+",Free,$0,Mature 17+
+Family App 885,FAMILY,4.6,84174,6.3M,"1,000,000+",Free,$0,Everyone
+Productivity App 886,PRODUCTIVITY,4.5,25990,18.6M,"5,000,000+",Free,$0,Mature 17+
+Shopping App 887,SHOPPING,4.3,43502,43.5M,"100,000+",Free,$0,Everyone
+Productivity App 888,PRODUCTIVITY,3.8,2741,28.1M,"1,000+",Free,$0,Teen
+Finance App 889,FINANCE,3.7,404,14.2M,"500,000+",Free,$0,Everyone
+Shopping App 890,SHOPPING,4.8,8082,8.9M,"100,000+",Paid,$0.99,Everyone
+Education App 891,EDUCATION,4.8,7510,19.5M,"10,000,000+",Free,$0,Teen
+Game App 892,GAME,4.6,2861,50.2M,"5,000,000+",Free,$0,Everyone
+Photography App 893,PHOTOGRAPHY,3.6,7616,34.0M,"100,000+",Free,$0,Teen
+Productivity App 894,PRODUCTIVITY,3.8,4967,12.9M,"10,000+",Free,$0,Everyone
+Family App 895,FAMILY,5.0,8814,12.9M,"5,000,000+",Free,$0,Everyone
+Family App 896,FAMILY,4.6,11961,19.2M,"1,000,000+",Free,$0,Mature 17+
+Tools App 897,TOOLS,4.3,21720,51.8M,"100,000+",Free,$0,Everyone
+Shopping App 898,SHOPPING,3.6,7399,20.8M,"100,000+",Free,$0,Teen
+Game App 899,GAME,4.3,3072,8.5M,"50,000+",Free,$0,Everyone
+Game App 900,GAME,4.4,2441,20.6M,"10,000+",Paid,$2.99,Everyone
+Productivity App 901,PRODUCTIVITY,4.3,542,33.9M,"10,000+",Free,$0,Teen
+Shopping App 902,SHOPPING,3.8,2452,13.6M,"100,000+",Paid,$1.99,Everyone
+Photography App 903,PHOTOGRAPHY,4.5,657,32.3M,"10,000,000+",Free,$0,Everyone
+Education App 904,EDUCATION,4.4,1521,18.0M,"50,000+",Free,$0,Everyone
+Education App 905,EDUCATION,4.2,4727,20.9M,"50,000,000+",Free,$0,Everyone
+Family App 906,FAMILY,4.1,11302,Varies with device,"10,000,000+",Free,$0,Everyone
+Family App 907,FAMILY,,42533,10.1M,"500,000+",Free,$0,Everyone
+Shopping App 908,SHOPPING,4.1,26,47.9M,"50,000+",Free,$0,Teen
+Family App 909,FAMILY,4.6,479,15.6M,"500,000+",Paid,$0.99,Everyone
+Game App 910,GAME,5.0,4242,13.4M,"10,000,000+",Free,$0,Teen
+Education App 911,EDUCATION,4.6,1026,29.8M,"100,000+",Free,$0,Everyone
+Family App 912,FAMILY,4.5,430,35.5M,"100,000+",Free,$0,Teen
+Game App 913,GAME,3.9,50161,Varies with device,"10,000,000+",Free,$0,Everyone
+Family App 914,FAMILY,4.0,151594,65.2M,"1,000,000+",Free,$0,Everyone
+Tools App 915,TOOLS,3.7,4035,26.8M,"10,000,000+",Free,$0,Everyone 10+
+Finance App 916,FINANCE,3.8,1448,15.1M,"1,000+",Free,$0,Everyone
+Photography App 917,PHOTOGRAPHY,3.9,3788,18.2M,"50,000+",Paid,$4.99,Everyone
+Game App 918,GAME,3.7,16,19.7M,"100,000+",Free,$0,Mature 17+
+Social App 919,SOCIAL,4.8,412,58.6M,"1,000+",Free,$0,Everyone
+Productivity App 920,PRODUCTIVITY,4.0,128418,Varies with device,"1,000+",Free,$0,Everyone
+Game App 921,GAME,3.6,11708,35.4M,"100,000+",Free,$0,Everyone
+Game App 922,GAME,4.4,42,34.3M,"100,000+",Free,$0,Everyone
+Family App 923,FAMILY,4.0,1550,8.7M,"50,000+",Paid,$1.99,Everyone
+Game App 924,GAME,4.2,14193,16.3M,"10,000+",Free,$0,Everyone 10+
+Family App 925,FAMILY,3.8,71,19.2M,"50,000+",Free,$0,Everyone
+Family App 926,FAMILY,4.2,15713,16.4M,"500,000+",Paid,$0.99,Everyone
+Tools App 927,TOOLS,3.5,217,Varies with device,"1,000+",Free,$0,Everyone
+Social App 928,SOCIAL,4.6,93804,13.0M,"10,000+",Free,$0,Everyone
+Tools App 929,TOOLS,3.9,6038,5.9M,"500,000+",Free,$0,Everyone
+Health And Fitness App 930,HEALTH_AND_FITNESS,4.8,750,6.5M,"100,000+",Free,$0,Everyone 10+
+Photography App 931,PHOTOGRAPHY,4.1,174,32.6M,"1,000,000+",Free,$0,Everyone
+Tools App 932,TOOLS,4.5,17691,13.4M,"1,000,000+",Free,$0,Everyone
+Education App 933,EDUCATION,4.4,1494,Varies with device,"10,000,000+",Free,$0,Everyone
+Social App 934,SOCIAL,4.7,3700,25.7M,"10,000+",Free,$0,Everyone
+Photography App 935,PHOTOGRAPHY,3.5,1088,17.7M,"50,000+",Free,$0,Everyone
+Family App 936,FAMILY,4.1,128,46.3M,"1,000,000+",Free,$0,Everyone
+Game App 937,GAME,4.3,964,38.6M,"10,000+",Free,$0,Everyone
+Photography App 938,PHOTOGRAPHY,3.7,27396,25.2M,"1,000,000+",Free,$0,Everyone
+Productivity App 939,PRODUCTIVITY,4.4,2571,30.7M,"100,000+",Paid,$0.99,Mature 17+
+Shopping App 940,SHOPPING,3.7,1238,63.8M,"1,000+",Paid,$14.99,Everyone
+Health And Fitness App 941,HEALTH_AND_FITNESS,4.1,76,21.4M,"10,000+",Free,$0,Everyone
+Family App 942,FAMILY,4.6,27363,9.5M,"100,000+",Free,$0,Everyone
+Tools App 943,TOOLS,4.2,9004,7.8M,"500,000+",Free,$0,Teen
+Tools App 944,TOOLS,,1871,29.8M,"5,000,000+",Free,$0,Everyone
+Family App 945,FAMILY,4.4,236,30.5M,"100,000+",Free,$0,Everyone
+Finance App 946,FINANCE,3.9,6819,14.7M,"50,000+",Free,$0,Everyone
+Education App 947,EDUCATION,4.5,17703,35.9M,"100,000+",Free,$0,Everyone 10+
+Education App 948,EDUCATION,4.1,667,29.2M,"1,000,000+",Free,$0,Everyone
+Shopping App 949,SHOPPING,3.9,15,26.7M,"1,000+",Free,$0,Everyone
+Tools App 950,TOOLS,4.0,3493,Varies with device,"1,000,000+",Paid,$1.99,Mature 17+
+Health And Fitness App 951,HEALTH_AND_FITNESS,3.5,472,48.5M,"1,000,000+",Free,$0,Everyone
+Shopping App 952,SHOPPING,4.7,236,24.1M,"100,000+",Free,$0,Everyone
+Photography App 953,PHOTOGRAPHY,4.6,3587,26.5M,"1,000,000+",Free,$0,Everyone
+Tools App 954,TOOLS,3.5,1555,80.9M,"100,000+",Free,$0,Everyone
+Social App 955,SOCIAL,3.9,65110,56.2M,"1,000,000+",Free,$0,Everyone 10+
+Game App 956,GAME,4.3,105,12.4M,"100,000+",Free,$0,Everyone
+Health And Fitness App 957,HEALTH_AND_FITNESS,4.2,158229,15.8M,"50,000+",Paid,$2.99,Everyone
+Social App 958,SOCIAL,,9480,40.5M,"1,000,000+",Free,$0,Everyone
+Finance App 959,FINANCE,4.0,3493,5.9M,"50,000+",Free,$0,Everyone
+Game App 960,GAME,3.7,694,16.6M,"50,000+",Free,$0,Everyone
+Finance App 961,FINANCE,3.8,25459,47.1M,"1,000,000+",Free,$0,Everyone
+Social App 962,SOCIAL,4.7,3167010,14.5M,"100,000+",Free,$0,Everyone
+Game App 963,GAME,4.0,2832,Varies with device,"1,000+",Free,$0,Everyone
+Finance App 964,FINANCE,4.2,6114,31.6M,"10,000,000+",Free,$0,Everyone
+Family App 965,FAMILY,4.6,1291,43.1M,"10,000+",Free,$0,Everyone
+Productivity App 966,PRODUCTIVITY,4.1,316,23.7M,"500,000+",Paid,$0.99,Everyone 10+
+Family App 967,FAMILY,4.7,320,62.5M,"10,000,000+",Free,$0,Everyone
+Social App 968,SOCIAL,3.6,47,8.9M,"100,000+",Free,$0,Everyone 10+
+Photography App 969,PHOTOGRAPHY,4.5,492,10.4M,"100,000+",Paid,$0.99,Everyone
+Social App 970,SOCIAL,4.7,1035,Varies with device,"1,000,000+",Free,$0,Everyone
+Game App 971,GAME,3.1,238,18.9M,"10,000+",Free,$0,Everyone
+Game App 972,GAME,4.8,7002,25.3M,"50,000+",Free,$0,Everyone
+Family App 973,FAMILY,3.3,9958,Varies with device,"5,000,000+",Paid,$3.99,Everyone
+Family App 974,FAMILY,3.5,1170,26.4M,"1,000,000+",Free,$0,Everyone
+Social App 975,SOCIAL,3.7,7540,Varies with device,"500,000+",Free,$0,Everyone
+Game App 976,GAME,4.1,12753,10.2M,"10,000,000+",Free,$0,Everyone
+Shopping App 977,SHOPPING,4.1,1083,16.7M,"10,000,000+",Paid,$14.99,Teen
+Finance App 978,FINANCE,3.7,202,32.9M,"10,000+",Paid,$0.99,Everyone
+Photography App 979,PHOTOGRAPHY,4.4,512,Varies with device,"1,000,000+",Free,$0,Everyone
+Social App 980,SOCIAL,3.0,67841,35.0M,"500,000+",Free,$0,Everyone
+Family App 981,FAMILY,4.9,2440,10.6M,"10,000+",Free,$0,Everyone 10+
+Tools App 982,TOOLS,5.0,300,27.0M,"10,000,000+",Free,$0,Everyone
+Tools App 983,TOOLS,3.9,748,22.4M,"100,000+",Free,$0,Everyone
+Social App 984,SOCIAL,4.4,49756,7.8M,"10,000,000+",Free,$0,Everyone
+Photography App 985,PHOTOGRAPHY,3.9,31507,25.0M,"10,000,000+",Free,$0,Everyone 10+
+Finance App 986,FINANCE,3.9,698,9.4M,"500,000+",Free,$0,Everyone
+Education App 987,EDUCATION,4.3,1534,15.0M,"50,000,000+",Paid,$0.99,Everyone
+Family App 988,FAMILY,3.9,322,Varies with device,"50,000+",Free,$0,Mature 17+
+Family App 989,FAMILY,3.6,1615,34.3M,"1,000,000+",Free,$0,Everyone
+Productivity App 990,PRODUCTIVITY,3.6,1205,38.8M,"50,000,000+",Free,$0,Teen
+Game App 991,GAME,3.9,340,37.3M,"10,000+",Free,$0,Everyone
+Health And Fitness App 992,HEALTH_AND_FITNESS,4.3,887,6.8M,"500,000+",Free,$0,Everyone
+Photography App 993,PHOTOGRAPHY,4.2,1737,48.5M,"50,000+",Free,$0,Everyone
+Tools App 994,TOOLS,3.2,24008,74.8M,"50,000+",Free,$0,Everyone
+Finance App 995,FINANCE,,3015,28.3M,"5,000,000+",Free,$0,Everyone
+Finance App 996,FINANCE,4.0,1527,8.1M,"50,000+",Free,$0,Everyone
+Finance App 997,FINANCE,4.0,2715,27.7M,"10,000+",Free,$0,Everyone
+Finance App 998,FINANCE,3.4,512,93.4M,"50,000+",Paid,$3.99,Everyone
+Finance App 999,FINANCE,4.8,14520,23.4M,"1,000,000+",Free,$0,Everyone
+Tools App 1000,TOOLS,,3697,31.3M,"5,000,000+",Paid,$3.99,Everyone
+Productivity App 1001,PRODUCTIVITY,4.2,4883,21.2M,"1,000+",Free,$0,Everyone 10+
+Tools App 1002,TOOLS,3.4,227,14.7M,"5,000,000+",Free,$0,Everyone 10+
+Shopping App 1003,SHOPPING,4.8,72,52.0M,"1,000+",Free,$0,Everyone
+Finance App 1004,FINANCE,3.3,277,29.5M,"500,000+",Free,$0,Everyone
+Photography App 1005,PHOTOGRAPHY,4.7,167,66.1M,"5,000,000+",Free,$0,Everyone
+Social App 1006,SOCIAL,4.5,4803,43.0M,"50,000+",Free,$0,Everyone
+Game App 1007,GAME,4.6,6509,7.1M,"500,000+",Paid,$3.99,Everyone
+Shopping App 1008,SHOPPING,4.5,8,Varies with device,"10,000,000+",Free,$0,Everyone
+Photography App 1009,PHOTOGRAPHY,4.4,1876,41.2M,"1,000+",Free,$0,Everyone
+Education App 1010,EDUCATION,5.0,5466,58.3M,"50,000+",Free,$0,Everyone
+Tools App 1011,TOOLS,4.2,13787,14.2M,"10,000,000+",Free,$0,Everyone
+Education App 1012,EDUCATION,3.7,3215,25.5M,"1,000,000+",Free,$0,Everyone
+Tools App 1013,TOOLS,3.7,2408,11.1M,"500,000+",Free,$0,Everyone
+Game App 1014,GAME,4.4,31900,16.7M,"50,000+",Free,$0,Everyone 10+
+Productivity App 1015,PRODUCTIVITY,3.6,3520,14.2M,"50,000+",Free,$0,Everyone
+Health And Fitness App 1016,HEALTH_AND_FITNESS,3.8,16254,56.6M,"10,000+",Free,$0,Everyone
+Tools App 1017,TOOLS,,1361,15.5M,"10,000+",Paid,$6.99,Everyone 10+
+Shopping App 1018,SHOPPING,4.5,685,26.5M,"1,000+",Free,$0,Teen
+Family App 1019,FAMILY,4.8,2342,40.5M,"10,000+",Free,$0,Everyone
+Finance App 1020,FINANCE,4.3,86747,10.6M,"100,000+",Free,$0,Everyone
+Finance App 1021,FINANCE,4.5,2182,9.0M,"500,000+",Free,$0,Everyone
+Game App 1022,GAME,3.9,2424,47.8M,"1,000,000+",Paid,$6.99,Everyone
+Shopping App 1023,SHOPPING,4.1,16049,14.8M,"100,000+",Free,$0,Mature 17+
+Game App 1024,GAME,3.7,803,8.6M,"100,000+",Free,$0,Everyone
+Health And Fitness App 1025,HEALTH_AND_FITNESS,3.8,172213,13.8M,"100,000+",Free,$0,Everyone
+Game App 1026,GAME,4.4,385,20.3M,"500,000+",Free,$0,Everyone
+Health And Fitness App 1027,HEALTH_AND_FITNESS,5.0,967,32.9M,"100,000+",Free,$0,Teen
+Photography App 1028,PHOTOGRAPHY,4.2,651,28.7M,"5,000,000+",Free,$0,Teen
+Family App 1029,FAMILY,4.2,2647,11.7M,"100,000+",Free,$0,Everyone
+Game App 1030,GAME,4.4,10966,10.3M,"10,000+",Free,$0,Teen
+Health And Fitness App 1031,HEALTH_AND_FITNESS,4.8,886,16.5M,"10,000,000+",Paid,$1.99,Everyone
+Game App 1032,GAME,,5925,19.8M,"1,000,000+",Paid,$3.99,Everyone
+Education App 1033,EDUCATION,3.9,1533,29.3M,"1,000+",Free,$0,Everyone
+Game App 1034,GAME,3.7,2565,55.5M,"50,000,000+",Free,$0,Everyone
+Photography App 1035,PHOTOGRAPHY,4.5,139,13.2M,"500,000+",Paid,$3.99,Everyone
+Productivity App 1036,PRODUCTIVITY,4.2,1774,26.6M,"100,000+",Free,$0,Everyone
+Game App 1037,GAME,5.0,452,34.1M,"50,000+",Free,$0,Everyone
+Game App 1038,GAME,4.4,16670,19.1M,"10,000,000+",Free,$0,Teen
+Health And Fitness App 1039,HEALTH_AND_FITNESS,4.1,1513,30.8M,"500,000+",Free,$0,Everyone
+Shopping App 1040,SHOPPING,4.2,37617,18.4M,"10,000+",Free,$0,Everyone
+Family App 1041,FAMILY,3.6,1255,31.9M,"50,000+",Free,$0,Everyone
+Photography App 1042,PHOTOGRAPHY,4.6,9968,12.6M,"100,000+",Free,$0,Everyone
+Tools App 1043,TOOLS,4.0,11410,6.1M,"1,000,000+",Paid,$1.99,Everyone
+Game App 1044,GAME,4.6,112270,9.7M,"10,000+",Free,$0,Everyone
+Family App 1045,FAMILY,4.2,3409,7.5M,"50,000+",Free,$0,Teen
+Finance App 1046,FINANCE,4.5,181,7.2M,"1,000,000+",Free,$0,Teen
+Game App 1047,GAME,3.6,37,13.1M,"50,000+",Free,$0,Teen
+Family App 1048,FAMILY,3.8,5997,18.0M,"1,000,000+",Free,$0,Everyone
+Photography App 1049,PHOTOGRAPHY,4.3,4757,11.2M,"1,000+",Free,$0,Everyone
+Game App 1050,GAME,3.4,59,Varies with device,"5,000,000+",Free,$0,Everyone
+Tools App 1051,TOOLS,4.0,9337,Varies with device,"5,000,000+",Free,$0,Everyone
+Education App 1052,EDUCATION,4.2,888,9.9M,"100,000+",Free,$0,Everyone
+Photography App 1053,PHOTOGRAPHY,4.0,13725,50.0M,"50,000+",Free,$0,Everyone
+Education App 1054,EDUCATION,3.6,15514,45.0M,"500,000+",Free,$0,Everyone
+Education App 1055,EDUCATION,4.8,6665,19.6M,"1,000+",Paid,$2.99,Everyone 10+
+Tools App 1056,TOOLS,4.0,135830,Varies with device,"500,000+",Free,$0,Everyone
+Family App 1057,FAMILY,3.9,17559,19.7M,"50,000,000+",Free,$0,Everyone
+Family App 1058,FAMILY,3.8,16130,56.6M,"500,000+",Free,$0,Everyone 10+
+Photography App 1059,PHOTOGRAPHY,3.6,418,90.6M,"100,000+",Free,$0,Everyone
+Family App 1060,FAMILY,4.5,1187,14.9M,"500,000+",Free,$0,Everyone
+Finance App 1061,FINANCE,4.3,11827,12.8M,"10,000+",Paid,$0.99,Teen
+Health And Fitness App 1062,HEALTH_AND_FITNESS,5.0,266281,25.6M,"1,000,000+",Free,$0,Everyone
+Game App 1063,GAME,4.2,53222,25.4M,"100,000+",Free,$0,Everyone
+Game App 1064,GAME,3.4,15400,26.9M,"10,000+",Free,$0,Everyone
+Finance App 1065,FINANCE,5.0,5655,62.9M,"10,000+",Free,$0,Everyone
+Tools App 1066,TOOLS,4.1,1865,18.1M,"1,000+",Free,$0,Everyone
+Game App 1067,GAME,3.9,3666,42.5M,"1,000,000+",Free,$0,Everyone
+Shopping App 1068,SHOPPING,,3256,16.3M,"100,000+",Paid,$1.99,Everyone
+Education App 1069,EDUCATION,4.6,4494,37.0M,"500,000+",Free,$0,Everyone
+Game App 1070,GAME,4.7,2106,27.5M,"5,000,000+",Free,$0,Everyone
+Education App 1071,EDUCATION,4.1,5621,98.0M,"10,000+",Free,$0,Everyone
+Tools App 1072,TOOLS,4.7,2773,10.8M,"500,000+",Free,$0,Everyone
+Social App 1073,SOCIAL,4.3,3889,9.5M,"500,000+",Paid,$2.99,Everyone
+Game App 1074,GAME,,8777,5.6M,"500,000+",Free,$0,Everyone 10+
+Family App 1075,FAMILY,5.0,297,6.3M,"50,000+",Free,$0,Teen
+Social App 1076,SOCIAL,3.9,645,36.4M,"100,000+",Free,$0,Everyone
+Tools App 1077,TOOLS,4.0,2003,22.5M,"1,000,000+",Free,$0,Everyone
+Education App 1078,EDUCATION,4.9,1762,10.3M,"10,000,000+",Paid,$6.99,Everyone
+Shopping App 1079,SHOPPING,4.0,2754,17.1M,"100,000+",Free,$0,Everyone
+Shopping App 1080,SHOPPING,4.7,360,55.5M,"10,000,000+",Free,$0,Everyone
+Game App 1081,GAME,4.1,755,59.2M,"1,000,000+",Free,$0,Everyone
+Game App 1082,GAME,4.3,23124,35.3M,"500,000+",Free,$0,Everyone
+Social App 1083,SOCIAL,4.1,2070,20.3M,"100,000+",Paid,$1.99,Teen
+Photography App 1084,PHOTOGRAPHY,3.6,136,9.6M,"5,000,000+",Free,$0,Everyone
+Productivity App 1085,PRODUCTIVITY,4.3,15,25.3M,"100,000+",Free,$0,Teen
+Game App 1086,GAME,4.2,86390,37.5M,"100,000+",Free,$0,Everyone 10+
+Health And Fitness App 1087,HEALTH_AND_FITNESS,3.1,5019,17.7M,"1,000,000+",Free,$0,Teen
+Health And Fitness App 1088,HEALTH_AND_FITNESS,5.0,1664,26.1M,"10,000+",Free,$0,Everyone
+Game App 1089,GAME,4.1,42183,16.2M,"10,000,000+",Free,$0,Everyone
+Social App 1090,SOCIAL,3.6,1028,9.5M,"500,000+",Free,$0,Everyone
+Family App 1091,FAMILY,4.0,43160,15.3M,"100,000+",Free,$0,Everyone
+Tools App 1092,TOOLS,3.8,156,60.0M,"100,000+",Free,$0,Everyone
+Family App 1093,FAMILY,4.6,7106,36.3M,"10,000+",Free,$0,Everyone
+Photography App 1094,PHOTOGRAPHY,4.6,587,27.0M,"1,000,000+",Free,$0,Everyone
+Education App 1095,EDUCATION,,236,30.0M,"50,000+",Free,$0,Everyone
+Tools App 1096,TOOLS,4.2,3623,21.7M,"50,000+",Free,$0,Everyone
+Finance App 1097,FINANCE,3.8,854,23.1M,"10,000,000+",Free,$0,Teen
+Tools App 1098,TOOLS,3.7,4800,59.4M,"1,000+",Free,$0,Everyone
+Health And Fitness App 1099,HEALTH_AND_FITNESS,4.8,96,19.3M,"500,000+",Free,$0,Everyone
+Photography App 1100,PHOTOGRAPHY,4.3,12,21.2M,"10,000+",Free,$0,Everyone
+Photography App 1101,PHOTOGRAPHY,5.0,88588,8.5M,"5,000,000+",Free,$0,Everyone
+Game App 1102,GAME,4.8,1748,51.8M,"1,000,000+",Free,$0,Everyone
+Health And Fitness App 1103,HEALTH_AND_FITNESS,4.9,7608,71.2M,"100,000+",Paid,$1.99,Teen
+Family App 1104,FAMILY,4.4,261,76.0M,"1,000,000+",Paid,$9.99,Everyone
+Game App 1105,GAME,4.4,335,18.3M,"100,000+",Free,$0,Everyone 10+
+Finance App 1106,FINANCE,4.4,73542,6.9M,"100,000+",Free,$0,Everyone
+Game App 1107,GAME,4.0,413,7.7M,"10,000+",Free,$0,Everyone 10+
+Education App 1108,EDUCATION,4.8,79873,19.9M,"1,000+",Free,$0,Teen
+Shopping App 1109,SHOPPING,4.0,26353,85.9M,"50,000+",Free,$0,Everyone
+Tools App 1110,TOOLS,4.3,3458,17.0M,"1,000,000+",Free,$0,Teen
+Health And Fitness App 1111,HEALTH_AND_FITNESS,4.1,11551,61.1M,"10,000+",Free,$0,Everyone
+Game App 1112,GAME,3.6,3133,16.0M,"500,000+",Free,$0,Everyone
+Family App 1113,FAMILY,5.0,1081,19.8M,"50,000,000+",Free,$0,Everyone
+Productivity App 1114,PRODUCTIVITY,4.5,55823,33.4M,"100,000+",Free,$0,Everyone
+Photography App 1115,PHOTOGRAPHY,3.5,5421,8.2M,"5,000,000+",Free,$0,Everyone
+Finance App 1116,FINANCE,3.2,10715,38.3M,"50,000+",Free,$0,Everyone 10+
+Family App 1117,FAMILY,4.4,13193,19.1M,"1,000,000+",Free,$0,Everyone
+Game App 1118,GAME,,854,22.2M,"10,000+",Free,$0,Everyone 10+
+Family App 1119,FAMILY,4.1,62182,68.7M,"100,000+",Free,$0,Everyone
+Tools App 1120,TOOLS,4.0,144228,48.7M,"10,000,000+",Free,$0,Everyone
+Family App 1121,FAMILY,4.7,22281,55.1M,"500,000+",Free,$0,Everyone
+Finance App 1122,FINANCE,3.8,2351,45.9M,"500,000+",Free,$0,Everyone
+Shopping App 1123,SHOPPING,4.7,339,Varies with device,"100,000+",Paid,$2.99,Everyone
+Photography App 1124,PHOTOGRAPHY,3.7,5628,10.1M,"1,000,000+",Free,$0,Everyone
+Family App 1125,FAMILY,4.3,53954,4.9M,"500,000+",Free,$0,Everyone
+Productivity App 1126,PRODUCTIVITY,3.7,72705,37.2M,"1,000+",Free,$0,Everyone
+Tools App 1127,TOOLS,3.3,347,60.7M,"10,000+",Free,$0,Everyone
+Education App 1128,EDUCATION,4.6,95340,14.2M,"50,000+",Paid,$14.99,Everyone
+Game App 1129,GAME,4.9,974,19.3M,"100,000+",Free,$0,Teen
+Finance App 1130,FINANCE,4.2,797,49.7M,"1,000,000+",Paid,$0.99,Everyone
+Productivity App 1131,PRODUCTIVITY,4.2,18124,98.0M,"100,000+",Free,$0,Everyone
+Social App 1132,SOCIAL,3.8,322,15.0M,"5,000,000+",Free,$0,Everyone
+Shopping App 1133,SHOPPING,4.6,239,98.0M,"1,000,000+",Free,$0,Everyone
+Education App 1134,EDUCATION,4.6,2833,16.1M,"1,000+",Free,$0,Everyone 10+
+Health And Fitness App 1135,HEALTH_AND_FITNESS,4.5,24341,Varies with device,"50,000+",Free,$0,Everyone 10+
+Photography App 1136,PHOTOGRAPHY,4.6,1085,3.5M,"5,000,000+",Free,$0,Everyone
+Game App 1137,GAME,4.0,2009,13.8M,"10,000+",Free,$0,Everyone
+Photography App 1138,PHOTOGRAPHY,3.9,288,14.7M,"50,000+",Free,$0,Everyone
+Productivity App 1139,PRODUCTIVITY,,1424,8.5M,"10,000+",Free,$0,Everyone
+Finance App 1140,FINANCE,3.7,10745,24.8M,"1,000,000+",Free,$0,Teen
+Family App 1141,FAMILY,4.4,25848,39.7M,"100,000+",Free,$0,Everyone
+Finance App 1142,FINANCE,4.2,57,21.1M,"500,000+",Free,$0,Everyone
+Finance App 1143,FINANCE,4.2,26926,Varies with device,"5,000,000+",Free,$0,Everyone
+Finance App 1144,FINANCE,4.3,2930,Varies with device,"1,000,000+",Free,$0,Everyone
+Education App 1145,EDUCATION,4.8,12726,6.3M,"500,000+",Free,$0,Everyone
+Tools App 1146,TOOLS,4.2,8845,23.7M,"1,000,000+",Free,$0,Teen
+Education App 1147,EDUCATION,4.1,48536,54.4M,"10,000+",Paid,$0.99,Everyone
+Family App 1148,FAMILY,3.8,394,17.1M,"10,000,000+",Free,$0,Everyone
+Shopping App 1149,SHOPPING,5.0,1690,26.1M,"5,000,000+",Free,$0,Everyone
+Education App 1150,EDUCATION,4.8,11987,66.6M,"500,000+",Free,$0,Everyone
+Productivity App 1151,PRODUCTIVITY,4.0,72,5.6M,"10,000+",Free,$0,Everyone
+Tools App 1152,TOOLS,5.0,1901,10.6M,"1,000,000+",Free,$0,Mature 17+
+Game App 1153,GAME,3.8,3306,49.5M,"1,000,000+",Free,$0,Everyone
+Health And Fitness App 1154,HEALTH_AND_FITNESS,3.7,4987,96.1M,"100,000+",Free,$0,Everyone
+Family App 1155,FAMILY,4.3,283,11.7M,"10,000,000+",Free,$0,Everyone
+Education App 1156,EDUCATION,4.5,9755,24.2M,"50,000+",Free,$0,Everyone
+Social App 1157,SOCIAL,4.1,70,25.0M,"10,000+",Free,$0,Mature 17+
+Shopping App 1158,SHOPPING,4.1,47180,19.9M,"10,000+",Free,$0,Everyone
+Finance App 1159,FINANCE,3.6,123,Varies with device,"10,000+",Free,$0,Mature 17+
+Finance App 1160,FINANCE,4.7,51,8.3M,"50,000+",Free,$0,Everyone
+Education App 1161,EDUCATION,4.3,1869,19.4M,"10,000,000+",Free,$0,Everyone 10+
+Shopping App 1162,SHOPPING,3.4,11022,19.7M,"10,000+",Free,$0,Everyone
+Health And Fitness App 1163,HEALTH_AND_FITNESS,4.3,861,10.8M,"500,000+",Free,$0,Everyone
+Education App 1164,EDUCATION,3.8,527,28.4M,"1,000,000+",Free,$0,Everyone 10+
+Shopping App 1165,SHOPPING,4.4,2773,21.2M,"500,000+",Free,$0,Everyone
+Game App 1166,GAME,4.2,17008,12.7M,"50,000+",Free,$0,Everyone
+Photography App 1167,PHOTOGRAPHY,4.5,186,4.1M,"10,000+",Free,$0,Everyone
+Photography App 1168,PHOTOGRAPHY,4.4,655,6.0M,"500,000+",Paid,$2.99,Everyone
+Game App 1169,GAME,4.2,348,12.0M,"1,000+",Paid,$0.99,Everyone
+Productivity App 1170,PRODUCTIVITY,4.0,2030,Varies with device,"500,000+",Free,$0,Everyone
+Family App 1171,FAMILY,4.0,1859,24.6M,"500,000+",Free,$0,Everyone
+Game App 1172,GAME,4.0,47,14.9M,"1,000+",Free,$0,Everyone
+Family App 1173,FAMILY,3.9,2107,54.3M,"100,000+",Free,$0,Everyone
+Education App 1174,EDUCATION,4.0,294,19.6M,"100,000+",Free,$0,Everyone
+Education App 1175,EDUCATION,4.4,848,41.6M,"100,000+",Free,$0,Everyone 10+
+Productivity App 1176,PRODUCTIVITY,5.0,4795,7.6M,"1,000,000+",Free,$0,Everyone
+Game App 1177,GAME,4.2,14377,12.3M,"10,000+",Free,$0,Everyone 10+
+Education App 1178,EDUCATION,3.6,8678,64.3M,"10,000,000+",Free,$0,Teen
+Photography App 1179,PHOTOGRAPHY,3.7,33790,Varies with device,"500,000+",Free,$0,Everyone
+Family App 1180,FAMILY,4.1,252213,18.9M,"5,000,000+",Free,$0,Everyone
+Productivity App 1181,PRODUCTIVITY,3.6,465,12.0M,"10,000+",Free,$0,Everyone
+Game App 1182,GAME,4.6,330,25.8M,"5,000,000+",Paid,$1.99,Teen
+Photography App 1183,PHOTOGRAPHY,3.8,9572,15.0M,"10,000,000+",Paid,$9.99,Everyone
+Game App 1184,GAME,4.8,1750,35.5M,"500,000+",Free,$0,Everyone 10+
+Family App 1185,FAMILY,4.3,2462,75.1M,"10,000+",Free,$0,Everyone
+Family App 1186,FAMILY,4.5,887,10.7M,"100,000+",Free,$0,Everyone
+Family App 1187,FAMILY,5.0,3329,38.3M,"50,000+",Free,$0,Teen
+Shopping App 1188,SHOPPING,3.8,16830,11.3M,"5,000,000+",Free,$0,Everyone
+Productivity App 1189,PRODUCTIVITY,3.4,34535,Varies with device,"1,000,000+",Free,$0,Everyone
+Tools App 1190,TOOLS,3.5,2001,79.7M,"500,000+",Free,$0,Everyone
+Tools App 1191,TOOLS,3.6,9,Varies with device,"10,000+",Paid,$0.99,Everyone
+Productivity App 1192,PRODUCTIVITY,4.0,13934,14.8M,"1,000,000+",Free,$0,Everyone 10+
+Social App 1193,SOCIAL,4.0,142,25.5M,"1,000+",Free,$0,Everyone
+Education App 1194,EDUCATION,4.3,508824,68.5M,"1,000+",Free,$0,Everyone
+Productivity App 1195,PRODUCTIVITY,4.2,31411,14.3M,"10,000+",Free,$0,Teen
+Education App 1196,EDUCATION,4.6,1520,49.4M,"500,000+",Free,$0,Teen
+Family App 1197,FAMILY,,52553,3.5M,"500,000+",Free,$0,Everyone
+Family App 1198,FAMILY,3.7,58,Varies with device,"10,000+",Paid,$1.99,Everyone
+Family App 1199,FAMILY,4.5,60094,34.8M,"1,000,000+",Free,$0,Everyone
+Shopping App 1200,SHOPPING,3.5,3213,33.1M,"50,000+",Free,$0,Everyone
+Photography App 1179,PHOTOGRAPHY,3.7,33790,Varies with device,"500,000+",Free,$0,Everyone
+Productivity App 866,PRODUCTIVITY,,628,57.4M,"1,000,000+",Free,$0,Teen
+Finance App 102,FINANCE,4.5,7507,22.8M,"100,000+",Free,$0,Everyone
+Game App 440,GAME,4.1,3209,28.5M,"50,000+",Paid,$6.99,Everyone
+Family App 59,FAMILY,4.3,129,21.8M,"100,000+",Free,$0,Everyone
+Family App 1121,FAMILY,4.7,22281,55.1M,"500,000+",Free,$0,Everyone
+Shopping App 324,SHOPPING,4.2,632,59.6M,"500,000+",Free,$0,Mature 17+
+Social App 975,SOCIAL,3.7,7540,Varies with device,"500,000+",Free,$0,Everyone
+Tools App 412,TOOLS,3.4,2307,47.1M,"1,000,000+",Free,$0,Everyone
+Productivity App 856,PRODUCTIVITY,5.0,57,46.6M,"5,000,000+",Free,$0,Teen
+Social App 821,SOCIAL,,488,21.7M,"1,000,000+",Free,$0,Everyone
+Game App 45,GAME,4.9,20108,28.7M,"1,000,000+",Free,$0,Everyone
+Shopping App 50,SHOPPING,3.6,9553,4.4M,"50,000+",Free,$0,Everyone
+Education App 850,EDUCATION,4.8,95748,12.9M,"500,000+",Free,$0,Everyone
+Finance App 241,FINANCE,3.4,38983,10.3M,"5,000,000+",Free,$0,Everyone
+Family App 171,FAMILY,4.5,202238,9.0M,"1,000+",Paid,$0.99,Everyone
+Shopping App 524,SHOPPING,5.0,442,44.8M,"1,000+",Free,$0,Everyone
+Health And Fitness App 766,HEALTH_AND_FITNESS,5.0,1454,8.9M,"1,000+",Free,$0,Everyone
+Family App 839,FAMILY,5.0,13490,18.7M,"10,000+",Free,$0,Everyone
+Productivity App 424,PRODUCTIVITY,4.2,140,29.9M,"1,000,000+",Free,$0,Everyone
+Family App 381,FAMILY,4.2,2835,12.4M,"100,000+",Paid,$1.99,Everyone
+Shopping App 610,SHOPPING,4.2,293,9.7M,"50,000+",Free,$0,Everyone
+Family App 677,FAMILY,3.5,18623,22.7M,"100,000+",Free,$0,Everyone
+Finance App 345,FINANCE,4.3,846,28.0M,"1,000+",Free,$0,Mature 17+
+Family App 110,FAMILY,4.2,217,23.5M,"10,000+",Free,$0,Everyone

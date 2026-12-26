@@ -1,0 +1,6 @@
+Review_ID,Review_Text,Sentiment,Predicted
+REV1187,"Great charger on paper, though it broke down sooner than expected.",Positive,Negative
+REV1685,"Works fine for a basic blender, exceeded expectations on delivery only.",Negative,Positive
+REV1132,"I love the look of this mouse, however performance is frustrating.",Neutral,Positive
+REV2065,"Average kettle overall — definitely overpriced for what you get, still works.",Positive,Negative
+REV1313,"Average lamp overall — definitely overpriced for what you get, still works.",Positive,Negative

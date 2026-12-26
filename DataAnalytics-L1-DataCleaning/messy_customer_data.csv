@@ -1,0 +1,1246 @@
+Customer_ID,Full_Name,Gender,Age,City,Annual_Income,Total_Spend,Signup_Date,Loyalty_Member
+1735.0,Diya Iyer,F,29.0,Bangalore,42295.47,1823.25,24/08/2023,true
+1442.0,Ananya Gupta,male,,New Delhi,,3351.92,2023-08-05,yes
+2117.0, Aarav Sharma ,male,39.0,Delhi,"$33,866.34",1495.05,2023-01-14,yes
+1333.0,Meera Nair,male,51.0,Delhi,69604.41,2300.14,2024-07-07,No
+1327.0,Diya Rao,female,32.0,Delhi,,1439.41,2024-10-18,Y
+1855.0,Rohan Gupta,M,50.0,mumbai,53397.77,2092.61,04/01/2023,false
+2026.0,Diya Verma,Male,25.0,MUMBAI,57121.91,,07-05-2024,true
+1081.0, Vikram Nair ,FEMALE,23.0,mumbai,72053.88,1712.65,2023-06-15,Yes
+1043.0,Vikram Rao,Female,51.0,Delhi,,1916.89,10/03/2023,No
+1945.0,Rohan Iyer,male ,18.0,chennai,22681.76,2964.88,2023-05-05,No
+1937.0,Rohan Sharma,male ,41.0,Chennai,77133.09,1226.13,09-03-2023,no
+1477.0, Ananya Gupta ,male,52.0,Chennai,"$55,043.98",2856.24,14/10/2024,no
+2035.0,Priya Reddy,Female,46.0,chennai,84200.62,,2023-04-16,No
+1969.0,Ananya Patel,M,39.0,New Delhi,"$26,582.49",1222.82,2023-08-02,N
+1493.0,Diya Rao,male,55.0,Mumbai,"$68,344.32",2060.18,03/03/2024,false
+1210.0,Arjun Patel,Female,39.0,Bengaluru,"$49,545.19",1745.44,2023-01-17,No
+2046.0,Sneha Rao,male ,40.0,mumbai,62751.03,2728.09,12-10-2024,N
+1297.0,Rohan Nair,female,27.0,mumbai,59207.6,2688.91,17/09/2023,false
+1247.0,Arjun Rao,M,18.0,Chennai,"$43,957.24",770.89,2023-10-17,no
+1952.0,Meera Patel,female,45.0,Delhi,"$69,619.48",2028.54,2024-03-22,no
+1198.0,Meera Patel,M,28.0,Delhi,78071.4,1369.8,2024-04-13,no
+2052.0,Vikram Nair,FEMALE,42.0,MUMBAI,65341.04,1520.69,08-05-2023,yes
+2181.0, Diya Sharma ,female,25.0,delhi ,66865.03,1705.37,21/07/2023,false
+1462.0, Arjun Patel ,Male,24.0,chennai,"$31,107.52",1576.39,2024-11-28,No
+1355.0,Diya Verma,Male,,Chennai,"$71,673.81",3072.76,29/04/2024,Y
+1615.0,Ananya Sharma,male,33.0,,67817.56,2149.89,05-08-2024,false
+1218.0,Diya Verma,male ,-5.0,delhi ,"$43,689.96",2387.06,2024-11-29,N
+1826.0,Rohan Gupta,Male,34.0,New Delhi,"$63,282.76",1951.61,30/09/2023,yes
+1323.0,Aarav Nair,female,33.0,New Delhi,64270.97,1639.44,2024-03-10,Y
+1365.0,Aarav Reddy,Male,23.0,mumbai,60870.56,2231.66,2024-10-25,false
+1465.0,Vikram Sharma,male,40.0,Mumbai,"$47,444.65",1472.57,2023-02-17,N
+1807.0,Vikram Verma,male,35.0,Chennai,58567.04,1587.54,30/03/2023,true
+1233.0,Diya Gupta,male,21.0,New Delhi,"$35,953.92",2917.86,2024-01-15,no
+1168.0,Sneha Gupta,Female,40.0,Chennai,"$64,062.52",2054.56,2023-05-03,yes
+1643.0,Priya Iyer,male,23.0,Delhi,30789.4,2800.23,2023-11-23,no
+1294.0,Rohan Rao,Female,37.0,delhi ,27551.96,2493.74,03/07/2024,yes
+1422.0,Ananya Reddy,female,65.0,MUMBAI,"$55,253.69",1894.02,2023-03-19,Y
+1526.0,Ananya Sharma,F,25.0,MUMBAI,"$65,060.44",1703.53,2023-03-03,No
+1581.0, Arjun Iyer ,M,39.0,Chennai,51536.27,2140.7,2024-09-21,true
+1290.0,Meera Iyer,female,-5.0,Delhi,"$85,906.82",2893.08,2024-02-25,Y
+1420.0,Aarav Gupta,F,25.0,Bengaluru,,2326.87,2023-07-16,false
+1270.0,Rohan Gupta,female,,Mumbai,26704.78,2287.7,2023-01-05,Yes
+1376.0,Arjun Rao,female,37.0,Bangalore,72534.46,1889.76,2024-08-10,Yes
+1519.0, Priya Gupta ,M,39.0,Chennai,71105.93,2780.99,2024-07-03,Yes
+2023.0,Arjun Rao,male ,,mumbai,70136.39,1562.84,2023-08-06,no
+1390.0,Diya Verma,male,28.0,Bangalore,"$61,320.41",869.59,03/01/2023,no
+2128.0,Arjun Gupta,F,34.0,,,2416.87,05/11/2023,N
+1429.0,Meera Nair,M,41.0,delhi ,35411.43,1743.84,21/02/2024,yes
+1907.0,Vikram Rao,FEMALE,25.0,Delhi,88981.49,941.39,31/03/2023,Y
+1425.0,Rohan Rao,M,20.0,Chennai,,742.23,2023-02-22,No
+1599.0,Arjun Sharma,M,40.0,,69151.91,1374.84,08-02-2023,No
+2108.0,Ananya Reddy,female,37.0,Delhi,"$35,558.01",,2023-08-17,N
+1979.0, Ananya Sharma ,FEMALE,37.0,Delhi,,2223.5,07-04-2024,Yes
+1049.0,Karthik Nair,F,52.0,New Delhi,"$37,120.73",2093.55,2023-02-20,yes
+1567.0,Aarav Iyer,female,18.0,Mumbai,"$92,139.77",2067.97,2023-06-18,no
+1298.0,Aarav Gupta,F,,Bengaluru,82523.77,2598.6,2024-01-27,no
+1938.0,Aarav Gupta,male,35.0,Chennai,72918.68,1308.15,2023-09-19,no
+1296.0,Arjun Iyer,FEMALE,26.0,delhi ,,2426.83,18/07/2024,true
+1435.0, Aarav Reddy ,female,32.0,Chennai,111311.07,2387.15,2023-09-17,yes
+1361.0,Meera Reddy,female,18.0,mumbai,47206.96,1903.48,2023-09-06,N
+1746.0,Ananya Iyer,M,38.0,Chennai,92928.27,2337.52,07-11-2023,N
+1078.0,Arjun Nair,male,40.0,mumbai,"$84,531.05",1526.78,07-04-2023,no
+1063.0,Ananya Sharma,FEMALE,40.0,Delhi,67335.52,3111.75,09-24-2023,Y
+2124.0,Aarav Rao,M,29.0,Delhi,"$83,046.16",,2023-09-27,yes
+2119.0,Aarav Iyer,M,45.0,Chennai,68498.85,1789.85,2024-11-18,yes
+1394.0, Priya Patel ,M,43.0,Chennai,"$81,464.75",2304.4,11/06/2023,No
+1514.0, Diya Reddy ,F,18.0,Chennai,,1934.73,2023-03-21,false
+2013.0, Aarav Verma ,Female,54.0,Bangalore,80075.92,1642.07,2023-08-31,false
+1765.0,Ananya Sharma,F,20.0,Mumbai,93231.33,2808.9,20/11/2024,false
+1076.0,Meera Patel,female,33.0,Bengaluru,"$31,298.26",848.29,2024-10-03,N
+1323.0,Aarav Nair,female,33.0,New Delhi,64270.97,1639.44,2024-03-10,Y
+1752.0, Diya Sharma ,Male,22.0,Mumbai,51323.18,1862.18,14/10/2023,false
+1128.0, Arjun Sharma ,FEMALE,31.0,MUMBAI,58684.84,1682.5,2024-06-21,true
+1727.0,Arjun Iyer,F,32.0,New Delhi,61352.38,2247.35,2024-09-04,No
+1560.0, Ananya Nair ,Female,43.0,New Delhi,"$82,339.47",1335.51,11-09-2024,yes
+1277.0,Aarav Sharma,female,42.0,Bangalore,76743.88,,08-31-2024,N
+1985.0,Vikram Gupta,Female,35.0,Bangalore,48682.62,2616.41,21/03/2024,Y
+1944.0, Sneha Reddy ,F,18.0,Chennai,"$67,162.96",1326.91,16/02/2024,N
+1712.0,Rohan Iyer,Female,24.0,Mumbai,52163.93,2771.41,13/11/2023,N
+1894.0,Diya Patel,F,25.0,New Delhi,"$75,344.60",2206.43,13/06/2024,Yes
+2027.0,Vikram Verma,M,,chennai,"$40,274.03",1963.89,17/07/2024,N
+2133.0, Rohan Iyer ,F,26.0,MUMBAI,,2048.77,17/06/2023,true
+1044.0,Meera Gupta,FEMALE,39.0,Mumbai,66972.94,974.09,10-09-2023,Yes
+1737.0,Karthik Sharma,FEMALE,38.0,delhi ,50265.64,1424.1,02-27-2024,yes
+1809.0,Rohan Reddy,F,,delhi ,54000.0,2229.04,02-26-2024,No
+1506.0,Karthik Nair,male ,36.0,Mumbai,52700.75,2320.06,30/04/2024,N
+1031.0, Priya Sharma ,FEMALE,51.0,mumbai,68945.24,1376.9,2023-01-06,Yes
+1529.0, Priya Nair ,Female,35.0,Bengaluru,66958.51,2668.96,2023-12-28,true
+1594.0, Sneha Sharma ,FEMALE,50.0,Bengaluru,"$76,133.46",1071.49,2024-10-11,Yes
+1622.0,Karthik Nair,Male,28.0,mumbai,21943.46,1173.79,2023-10-29,no
+1123.0,Sneha Patel,F,49.0,New Delhi,66387.54,1756.23,2024-02-28,Yes
+1086.0,Meera Patel,M,30.0,delhi ,43728.78,3120.23,2024-10-16,true
+1411.0,Vikram Gupta,male ,32.0,Bengaluru,58913.9,1049.74,18/04/2023,yes
+1770.0,Sneha Sharma,male ,32.0,delhi ,73008.43,2266.03,29/06/2024,Y
+1558.0,Rohan Rao,female,23.0,delhi ,"$93,165.72",2182.51,2024-01-30,Yes
+1101.0,Ananya Iyer,female,145.0,New Delhi,"$67,200.50",2621.87,2023-06-10,no
+1670.0, Meera Sharma ,male,20.0,mumbai,44771.25,1785.96,2023-08-29,true
+1342.0, Priya Rao ,,50.0,MUMBAI,69234.71,1377.44,2023-08-20,yes
+2039.0,Vikram Nair,male ,52.0,Mumbai,,1193.92,02/08/2024,Yes
+1551.0,Sneha Reddy,male,57.0,chennai,63722.52,1113.73,2023-07-12,yes
+1308.0,Meera Iyer,Male,35.0,New Delhi,51463.19,1620.16,2024-02-21,N
+2005.0,Rohan Rao,Female,20.0,Bengaluru,74803.3,2211.68,2023-09-03,false
+1917.0, Arjun Patel ,M,45.0,chennai,18333.65,1338.78,2024-08-17,yes
+2131.0,Meera Iyer,male ,,Chennai,58521.5,2098.24,26/03/2024,Y
+1825.0,Priya Nair,M,45.0,Delhi,93962.56,1322.42,2023-09-29,No
+1113.0,Priya Rao,female,28.0,mumbai,77670.0,2767.15,29/05/2024,N
+1578.0,Diya Iyer,female,31.0,MUMBAI,"$57,770.61",1856.56,2024-06-07,yes
+1382.0,Sneha Reddy,Male,23.0,Delhi,56994.27,1990.03,2023-02-26,Y
+2166.0,Vikram Rao,M,41.0,MUMBAI,69231.53,1828.09,2023-07-18,false
+2114.0,Karthik Gupta,Male,39.0,Chennai,"$48,188.11",1982.89,01-25-2024,false
+1380.0,Diya Sharma,male ,33.0,mumbai,21334.15,1983.61,2024-07-02,Y
+1665.0, Arjun Iyer ,Male,30.0,delhi ,"$61,082.43",1812.89,04-03-2023,false
+1778.0,Meera Rao,Female,46.0,Mumbai,58379.55,1765.56,2024-12-06,yes
+1974.0,Arjun Verma,male,32.0,Bangalore,"$18,000.00",1885.44,27/02/2024,false
+1513.0,Rohan Patel,,37.0,delhi ,"$42,081.52",2278.15,2023-05-19,true
+1427.0,Rohan Patel,M,23.0,Chennai,"$45,684.24",2135.14,04/01/2023,yes
+1893.0, Rohan Sharma ,FEMALE,25.0,New Delhi,38201.59,2343.55,03-17-2023,Yes
+1051.0,Meera Iyer,Female,18.0,chennai,"$81,210.00",1644.48,2023-11-15,No
+1070.0,Sneha Nair,FEMALE,,Delhi,"$66,234.97",967.28,04-18-2024,Yes
+1285.0,Arjun Nair,Male,,,"$31,193.48",1716.55,2024-07-30,true
+1023.0, Karthik Gupta ,FEMALE,41.0,Mumbai,25096.9,1819.79,2024-10-29,N
+1528.0,Arjun Reddy,male,43.0,mumbai,85477.94,2343.05,2024-11-15,N
+1192.0, Rohan Reddy ,male ,20.0,New Delhi,69383.82,1561.22,2024-07-29,N
+1593.0,Ananya Reddy,M,45.0,Bangalore,"$64,529.74",,02/03/2024,N
+1107.0,Meera Sharma,Female,33.0,chennai,78925.21,2386.9,2023-04-24,No
+1058.0,Karthik Rao,F,,Delhi,"$69,827.92",1503.07,08/07/2024,Yes
+1398.0, Aarav Verma ,male,34.0,MUMBAI,,1399.03,2024-07-10,yes
+2100.0,Karthik Gupta,F,34.0,Bengaluru,,926.51,2024-04-17,Yes
+2088.0,Ananya Reddy,Male,42.0,New Delhi,"$92,327.89",1954.74,2023-05-01,false
+2139.0, Rohan Verma ,Male,,Bangalore,,1931.48,2024-09-20,yes
+1486.0,Rohan Verma,male ,26.0,New Delhi,92196.25,1733.32,2024-03-05,No
+1949.0, Vikram Patel ,M,25.0,Delhi,57936.98,1131.36,2023-02-14,false
+2062.0, Sneha Sharma ,M,41.0,MUMBAI,38074.6,729.76,22/06/2024,false
+1629.0,Arjun Sharma,Male,38.0,Chennai,106806.58,2127.4,2024-04-25,Yes
+1575.0, Aarav Patel ,male ,31.0,Bangalore,,2658.93,2024-06-19,false
+1277.0,Aarav Sharma,female,42.0,Bangalore,76743.88,,08-31-2024,N
+1621.0, Sneha Iyer ,M,18.0,MUMBAI,"$58,266.29",1512.37,04/09/2023,No
+1413.0,Diya Sharma,Male,36.0,mumbai,"$77,358.19",2295.84,11-30-2023,N
+1155.0,Aarav Verma,FEMALE,29.0,mumbai,68785.06,1151.27,05-24-2023,false
+1533.0,Ananya Verma,F,40.0,mumbai,69676.05,1502.24,2023-05-14,Y
+1743.0, Aarav Rao ,female,29.0,MUMBAI,"$84,707.63",2216.45,11-29-2023,true
+1054.0,Sneha Verma,F,30.0,delhi ,65335.86,2233.89,2023-06-27,Y
+2115.0,Meera Sharma,M,18.0,Bangalore,84987.46,2104.83,31/10/2023,Y
+1346.0,Aarav Verma,FEMALE,29.0,delhi ,53458.77,1433.45,13/05/2024,Yes
+1056.0,Aarav Nair,male,40.0,Bangalore,73980.53,2522.88,2024-08-14,Y
+1109.0, Sneha Patel ,male ,49.0,delhi ,,3240.61,08/02/2023,No
+1922.0, Sneha Nair ,male ,25.0,Mumbai,"$81,749.35",2066.83,06/04/2024,yes
+1934.0,Arjun Sharma,Female,25.0,Mumbai,65486.77,2020.15,13/09/2023,no
+1174.0,Meera Patel,M,23.0,mumbai,"$75,486.01",803.84,07-08-2024,No
+1787.0,Karthik Sharma,M,54.0,New Delhi,"$79,120.97",2287.96,2023-11-07,N
+1220.0,Priya Gupta,FEMALE,29.0,mumbai,,1383.66,2024-09-09,Y
+1584.0,Priya Nair,F,24.0,,49424.62,678.57,2024-06-16,true
+1331.0,Meera Iyer,,19.0,New Delhi,56390.49,1387.41,2024-09-07,yes
+1661.0,Aarav Rao,Female,42.0,,79318.96,2746.58,2024-02-15,Yes
+2102.0,Meera Iyer,M,50.0,delhi ,"$75,018.31",2249.73,27/06/2024,Y
+2135.0,Diya Reddy,Female,45.0,delhi ,"$28,905.30",1381.9,08-26-2023,yes
+1771.0, Aarav Rao ,male,28.0,Mumbai,62899.57,1183.69,2024-07-31,Y
+1332.0,Diya Reddy,M,49.0,Delhi,54777.41,1384.55,2024-01-20,false
+1451.0, Ananya Iyer ,male,24.0,New Delhi,67101.95,1208.85,03/08/2023,Yes
+1626.0,Arjun Patel,female,37.0,Bengaluru,"$41,217.46",1295.54,2024-02-24,false
+1409.0,Diya Gupta,,43.0,Chennai,83448.69,1415.17,2023-02-28,N
+1535.0, Diya Reddy ,F,22.0,Mumbai,"$67,847.33",1647.49,05/11/2023,true
+1724.0,Priya Verma,,33.0,chennai,96457.86,1693.0,2023-12-06,N
+1892.0,Ananya Rao,male ,27.0,MUMBAI,37077.0,992.7,2024-04-11,yes
+1884.0,Sneha Patel,Male,27.0,delhi ,18000.0,2252.23,05/02/2024,yes
+1196.0,Sneha Patel,Female,33.0,Mumbai,61445.01,1717.09,2024-11-06,yes
+1943.0,Priya Rao,female,145.0,chennai,34036.68,2781.98,2024-08-31,N
+1275.0,Arjun Rao,male ,,mumbai,"$63,844.50",1699.58,2024-07-31,No
+1170.0,Priya Reddy,Female,21.0,Bangalore,51806.69,1462.75,2023-09-02,yes
+1231.0, Arjun Sharma ,male ,55.0,New Delhi,"$48,258.09",994.93,2023-03-14,Y
+2024.0,Priya Patel,male ,38.0,New Delhi,"$80,916.43",1437.63,10-18-2023,No
+1208.0, Priya Nair ,male,36.0,delhi ,57343.29,2766.53,2024-08-04,true
+1306.0,Diya Patel,Male,32.0,MUMBAI,69205.58,100.0,24/07/2023,true
+1424.0,Karthik Sharma,female,30.0,Mumbai,50627.32,1739.67,15/09/2023,false
+1609.0,Diya Reddy,male,,MUMBAI,57246.63,1273.03,2023-11-15,No
+1303.0,Sneha Patel,male,18.0,Bangalore,70171.92,2614.38,2023-06-03,yes
+1240.0,Ananya Verma,female,34.0,delhi ,47435.73,1891.96,2023-09-27,No
+2145.0,Ananya Verma,Male,21.0,New Delhi,28796.17,2120.72,2024-06-16,N
+1482.0,Ananya Sharma,,46.0,Chennai,53597.79,2388.02,2024-07-15,Yes
+1209.0, Aarav Reddy ,F,18.0,Chennai,,1156.65,2023-05-08,Y
+1244.0,Diya Gupta,Female,25.0,Delhi,74194.73,1388.81,2023-12-06,true
+1912.0,Meera Verma,male ,48.0,chennai,71790.33,2053.72,29/10/2023,yes
+1010.0,Priya Verma,M,39.0,chennai,"$70,037.56",2262.54,2023-04-30,Yes
+1147.0,Arjun Rao,male ,36.0,delhi ,"$77,218.70",873.12,2024-07-24,Y
+1352.0,Arjun Reddy,male,36.0,Bengaluru,83878.68,2851.91,2023-04-16,Yes
+1990.0, Priya Patel ,M,30.0,,"$49,578.11",2729.2,08/09/2024,Yes
+1693.0,Sneha Nair,Male,42.0,chennai,70838.98,2647.32,2023-10-09,true
+1585.0,Aarav Gupta,F,23.0,delhi ,"$99,075.79",1732.98,2024-08-23,Y
+2157.0, Rohan Reddy ,Male,145.0,MUMBAI,75468.42,1563.22,07/08/2024,false
+1467.0,Meera Nair,FEMALE,25.0,Bangalore,"$68,295.89",1805.78,2024-06-20,Yes
+1609.0,Diya Reddy,male,,MUMBAI,57246.63,1273.03,2023-11-15,No
+1991.0,Ananya Rao,FEMALE,35.0,New Delhi,52901.45,1848.96,2024-07-14,no
+2077.0,Arjun Rao,M,31.0,chennai,58847.89,2847.97,2023-12-31,No
+1289.0, Rohan Nair ,FEMALE,29.0,delhi ,24469.49,2091.2,2023-03-04,true
+1676.0, Priya Rao ,female,27.0,Mumbai,"$36,762.27",1384.77,2023-06-28,Yes
+1720.0, Meera Sharma ,female,46.0,MUMBAI,"$46,868.77",2516.89,2023-04-14,Yes
+1859.0,Priya Rao,FEMALE,29.0,Bengaluru,"$61,193.08",1043.32,07-04-2023,no
+1411.0,Vikram Gupta,male ,32.0,Bengaluru,58913.9,1049.74,18/04/2023,yes
+1381.0, Karthik Sharma ,Male,35.0,mumbai,57407.04,897.51,2023-01-27,false
+1679.0,Priya Patel,Male,18.0,delhi ,"$71,814.36",1227.84,2023-05-24,No
+1135.0,Arjun Gupta,male ,30.0,New Delhi,"$68,576.55",2230.04,2024-08-27,Yes
+1350.0,Karthik Patel,F,44.0,delhi ,47885.44,2982.25,07-31-2024,false
+1367.0,Karthik Sharma,FEMALE,39.0,Chennai,"$68,065.22",1326.84,01/02/2024,no
+1321.0,Meera Nair,female,47.0,Bengaluru,"$63,357.19",1745.92,2023-08-04,N
+2045.0, Karthik Gupta ,,27.0,chennai,73336.07,2267.46,2024-02-18,Y
+1700.0,Vikram Rao,male ,18.0,New Delhi,66125.29,1890.9,2023-08-29,N
+1553.0, Rohan Rao ,F,36.0,Bangalore,"$90,669.11",1743.45,2023-05-27,yes
+1158.0, Rohan Nair ,female,50.0,,52233.96,2136.57,09-11-2024,false
+1140.0, Priya Iyer ,,21.0,MUMBAI,"$40,685.69",1903.63,2024-08-02,yes
+1974.0,Arjun Verma,male,32.0,Bangalore,"$18,000.00",1885.44,27/02/2024,false
+1312.0,Meera Patel,male,42.0,Chennai,77695.56,1419.43,02/12/2024,true
+1328.0,Karthik Rao,female,18.0,New Delhi,80382.0,1517.0,2023-05-24,true
+1916.0,Priya Gupta,FEMALE,33.0,Chennai,94004.29,2623.24,2023-04-17,Yes
+2079.0, Karthik Gupta ,female,46.0,Delhi,"$110,635.42",1561.28,12/08/2024,N
+1286.0,Priya Sharma,Female,145.0,Chennai,60739.77,1619.72,2024-09-16,true
+2174.0,Arjun Iyer,F,35.0,delhi ,76212.01,2414.64,2023-03-01,true
+1065.0,Ananya Patel,F,26.0,delhi ,71871.7,1966.54,2023-04-13,N
+1377.0,Rohan Sharma,FEMALE,34.0,Bangalore,56935.34,1696.97,2023-12-07,Yes
+1745.0,Sneha Gupta,Male,29.0,Delhi,64917.65,2107.71,01-21-2023,true
+1671.0, Arjun Sharma ,female,33.0,Bengaluru,,1129.99,2023-03-19,Yes
+1920.0,Diya Nair,male,41.0,MUMBAI,73688.28,1199.26,2023-09-24,no
+1363.0, Karthik Patel ,Female,45.0,New Delhi,52129.78,1875.55,2023-01-22,Y
+1096.0,Sneha Iyer,M,,Delhi,96291.08,1872.06,08-02-2024,no
+1184.0,Aarav Sharma,female,46.0,delhi ,"$19,802.64",2836.08,01-12-2024,true
+1962.0, Aarav Nair ,FEMALE,33.0,MUMBAI,56268.25,1122.83,2024-02-25,No
+2159.0,Diya Verma,FEMALE,32.0,Delhi,"$97,988.79",2347.34,17/10/2024,no
+1163.0, Vikram Iyer ,female,29.0,MUMBAI,18000.0,1076.66,2024-01-05,yes
+1461.0,Karthik Iyer,,28.0,mumbai,"$54,878.42",1533.81,09-06-2023,N
+1221.0,Vikram Patel,Male,26.0,Delhi,65875.45,1214.79,01-26-2023,false
+2007.0,Arjun Reddy,female,42.0,Delhi,34149.84,,04-14-2023,Y
+1156.0,Ananya Patel,male ,18.0,,,2076.01,2023-08-05,N
+1631.0, Arjun Rao ,Male,24.0,Bangalore,"$80,475.66",2090.25,01-06-2024,true
+1704.0,Arjun Verma,male,26.0,mumbai,"$78,273.17",1420.08,10/04/2023,false
+1618.0, Vikram Reddy ,male ,23.0,New Delhi,70750.8,2350.2,2023-12-28,false
+1722.0,Ananya Rao,Male,35.0,Mumbai,30066.26,2274.67,2024-05-31,no
+1199.0,Karthik Verma,Male,58.0,Bangalore,43447.09,1893.66,24/08/2023,No
+1572.0, Aarav Sharma ,FEMALE,30.0,Delhi,54983.5,1895.18,28/02/2024,Yes
+2011.0,Priya Rao,female,18.0,Delhi,,1591.33,02-03-2023,No
+2049.0,Ananya Sharma,Male,22.0,mumbai,75758.7,1848.2,2023-11-24,no
+1939.0,Meera Reddy,female,40.0,Bangalore,,983.87,06-26-2023,no
+1344.0,Karthik Gupta,M,24.0,chennai,"$60,704.03",2631.02,2023-12-09,Y
+1243.0,Karthik Reddy,male ,29.0,MUMBAI,"$64,292.52",1810.62,2023-02-20,yes
+1380.0,Diya Sharma,male ,33.0,mumbai,21334.15,1983.61,2024-07-02,Y
+1259.0, Rohan Rao ,FEMALE,38.0,Bangalore,"$82,546.65",2595.67,13/11/2024,true
+1923.0, Ananya Reddy ,FEMALE,27.0,delhi ,"$90,522.80",1133.18,10-01-2023,Y
+2144.0,Vikram Iyer,male,18.0,Chennai,,1483.24,2023-09-19,Yes
+2060.0,Ananya Patel,,36.0,Bengaluru,49512.27,2089.05,2023-11-14,false
+2190.0,Rohan Iyer,F,52.0,Mumbai,"$23,765.14",1933.57,12-15-2024,yes
+1423.0,Karthik Reddy,M,25.0,Mumbai,31248.8,2241.72,2023-11-01,No
+1624.0, Priya Iyer ,male ,34.0,Bangalore,"$87,659.74",2353.5,2023-05-17,true
+1390.0,Diya Verma,male,28.0,Bangalore,"$61,320.41",869.59,03/01/2023,no
+1254.0,Aarav Reddy,FEMALE,27.0,MUMBAI,33520.99,1388.33,09/10/2024,No
+2054.0, Diya Iyer ,male,35.0,Mumbai,,2388.97,22/06/2023,Yes
+2029.0,Karthik Nair,female,18.0,chennai,"$65,152.69",1777.1,2023-08-26,Yes
+1309.0,Priya Reddy,male ,53.0,Mumbai,"$53,677.89",1834.1,04/09/2024,No
+1850.0,Karthik Patel,male,,Bengaluru,64849.35,11203.0,2024-10-27,No
+1561.0,Vikram Sharma,Female,40.0,delhi ,45726.4,,2023-11-09,true
+1802.0,Karthik Reddy,FEMALE,26.0,delhi ,"$50,565.79",2369.47,08-24-2023,false
+1886.0,Ananya Patel,female,37.0,Chennai,"$71,946.82",2588.84,2024-09-14,Y
+1178.0, Arjun Verma ,female,31.0,Delhi,"$68,147.16",1841.98,2024-06-15,false
+2121.0,Sneha Patel,male,54.0,Mumbai,97832.42,1267.13,2023-02-26,no
+1926.0,Vikram Nair,Male,22.0,Mumbai,73893.9,1974.03,2023-03-24,no
+1265.0,Diya Verma,female,42.0,MUMBAI,44543.59,1740.65,2023-10-13,true
+1987.0, Sneha Rao ,F,33.0,Delhi,"$67,058.17",1759.26,21/09/2024,No
+1980.0,Sneha Sharma,Male,34.0,mumbai,"$75,512.60",1900.17,04-16-2023,No
+1088.0, Arjun Gupta ,male,52.0,Bengaluru,"$93,121.92",2692.72,2023-03-31,N
+2098.0,Ananya Reddy,FEMALE,43.0,Chennai,30056.27,1793.05,2023-05-24,No
+2067.0,Rohan Verma,female,48.0,Mumbai,"$71,550.14",1315.8,01-29-2024,No
+1447.0,Meera Nair,Female,29.0,Bengaluru,62467.32,608.26,14/11/2023,true
+1808.0,Aarav Gupta,F,18.0,delhi ,77168.37,1285.78,2024-06-07,Y
+1660.0,Priya Rao,female,44.0,mumbai,48127.77,1828.51,2023-09-18,no
+1614.0, Diya Verma ,F,45.0,Chennai,"$103,174.10",915.36,07-13-2023,yes
+2178.0,Sneha Sharma,Female,21.0,Mumbai,"$43,671.92",1375.11,02-23-2023,true
+1803.0,Priya Nair,F,47.0,mumbai,"$38,439.36",1822.01,28/02/2023,N
+1266.0,Ananya Verma,male ,36.0,delhi ,40666.68,494.41,2024-01-15,N
+1059.0,Arjun Patel,FEMALE,37.0,Chennai,"$74,029.87",1423.21,10-28-2023,false
+1605.0,Priya Reddy,male ,44.0,Bangalore,"$47,114.61",1847.01,2023-10-12,false
+1754.0, Meera Reddy ,Male,60.0,MUMBAI,18000.0,1789.55,2024-07-24,N
+1706.0, Arjun Sharma ,Male,31.0,Mumbai,"$58,921.42",1033.68,2024-01-24,no
+1552.0, Karthik Rao ,Male,40.0,Bengaluru,71413.92,1168.67,10/01/2024,No
+1358.0,Ananya Patel,Male,41.0,Chennai,"$50,392.51",2061.07,11-12-2024,no
+1673.0,Karthik Iyer,male,41.0,delhi ,29453.07,2114.6,2023-01-17,true
+1788.0,Vikram Nair,Male,18.0,Bangalore,93015.62,1713.31,09/03/2024,true
+1905.0,Aarav Iyer,female,31.0,chennai,83884.93,1570.41,08-23-2023,Y
+1793.0,Vikram Reddy,male,41.0,delhi ,33107.6,,2023-01-28,N
+1705.0,Diya Patel,male,33.0,Delhi,,1439.03,29/10/2023,no
+1772.0,Sneha Verma,F,32.0,Delhi,43900.07,3304.35,2024-09-16,N
+1355.0,Diya Verma,Male,,Chennai,"$71,673.81",3072.76,29/04/2024,Y
+1083.0,Meera Gupta,F,23.0,mumbai,"$88,301.22",2025.2,2023-06-27,yes
+1129.0,Sneha Patel,female,26.0,delhi ,86870.74,1747.74,2024-01-28,true
+1667.0,Meera Gupta,Female,38.0,delhi ,"$62,925.16",1646.71,2024-08-14,Yes
+2156.0,Aarav Iyer,male,36.0,Chennai,,1899.2,2024-10-08,false
+1971.0, Diya Rao ,M,18.0,Bangalore,"$48,446.98",1339.19,2023-08-26,yes
+1755.0,Sneha Gupta,Male,32.0,Bengaluru,71266.12,1116.09,2023-03-10,yes
+1260.0,Rohan Reddy,FEMALE,30.0,Chennai,53176.0,1298.19,2024-06-13,No
+1573.0,Karthik Sharma,male ,,mumbai,23856.13,2402.36,2023-05-30,false
+2034.0, Sneha Sharma ,F,22.0,mumbai,69608.39,2141.93,01-29-2023,false
+1948.0,Ananya Reddy,Female,50.0,MUMBAI,47869.63,1718.04,2023-01-17,Yes
+1598.0,Diya Rao,Female,53.0,Bangalore,"$70,645.54",1293.6,2023-11-25,true
+1138.0, Diya Patel ,FEMALE,26.0,chennai,18000.0,995.63,06/02/2023,true
+1292.0,Sneha Reddy,M,49.0,Chennai,44160.09,2450.16,2024-08-17,false
+1997.0,Vikram Reddy,female,38.0,Chennai,"$57,012.75",1787.74,2023-08-15,Y
+1141.0,Vikram Nair,male ,48.0,Chennai,43976.75,2893.82,2024-04-25,false
+1588.0,Meera Verma,FEMALE,31.0,MUMBAI,"$66,542.22",1553.43,2023-07-02,N
+1541.0,Diya Rao,female,30.0,Delhi,"$84,091.24",1322.87,10-03-2024,false
+1430.0,Karthik Gupta,male,31.0,delhi ,"$67,420.04",2459.41,2024-11-14,yes
+1139.0,Vikram Sharma,,,chennai,,1291.44,2023-06-01,true
+1415.0,Diya Nair,Male,35.0,Delhi,"$70,781.90",2176.55,06-20-2023,yes
+1906.0,Meera Gupta,F,,Chennai,"$31,461.76",1941.94,2023-07-27,no
+1224.0, Ananya Iyer ,female,35.0,Bangalore,51911.91,1869.25,2024-09-01,Y
+1371.0,Priya Gupta,female,53.0,mumbai,"$75,834.87",1504.55,2024-09-12,Y
+1274.0,Priya Rao,male,29.0,chennai,"$63,816.86",2552.95,04-26-2023,Yes
+1651.0,Diya Rao,Male,24.0,,"$58,611.55",2049.51,03/08/2023,true
+1644.0, Karthik Rao ,FEMALE,,Chennai,73860.39,,2023-08-29,no
+1739.0, Sneha Reddy ,female,38.0,New Delhi,"$84,879.29",395.61,2023-12-24,false
+1617.0,Vikram Verma,Male,40.0,chennai,28591.63,2640.25,24/10/2023,no
+1738.0, Vikram Patel ,male ,38.0,Chennai,65940.9,2510.47,2023-11-26,true
+1613.0,Karthik Verma,M,20.0,Delhi,"$78,973.20",1106.3,06-14-2023,N
+1727.0,Arjun Iyer,F,32.0,New Delhi,61352.38,2247.35,2024-09-04,No
+1717.0,Priya Sharma,M,35.0,MUMBAI,57528.38,744.09,2023-05-13,no
+1924.0,Vikram Patel,F,29.0,mumbai,49633.99,1403.88,01/10/2024,true
+1610.0,Diya Iyer,M,37.0,New Delhi,,2121.22,04-09-2023,true
+1620.0, Arjun Iyer ,Female,34.0,MUMBAI,87505.0,2350.64,02/03/2023,Y
+1654.0, Priya Verma ,FEMALE,28.0,Bangalore,60993.13,2946.83,2024-08-14,true
+2127.0,Vikram Patel,F,32.0,MUMBAI,48356.36,1769.57,2023-12-21,no
+1858.0,Vikram Iyer,male,46.0,delhi ,53757.78,,2024-09-24,N
+1321.0,Meera Nair,female,47.0,Bengaluru,"$63,357.19",1745.92,2023-08-04,N
+1602.0, Meera Sharma ,F,51.0,New Delhi,,1345.14,2024-11-20,yes
+2096.0, Karthik Patel ,male ,44.0,mumbai,"$60,891.65",2915.68,2024-07-29,Y
+1908.0,Diya Patel,male,36.0,delhi ,64375.23,2176.66,04-23-2023,yes
+1983.0, Arjun Gupta ,M,41.0,MUMBAI,82998.21,1644.76,2023-02-27,no
+1039.0, Ananya Gupta ,Male,34.0,Bangalore,69450.03,2852.05,06-19-2023,Yes
+1030.0, Arjun Nair ,male,35.0,Chennai,"$68,331.62",1882.96,06-13-2024,yes
+1242.0,Diya Reddy,Male,47.0,Delhi,,1644.06,2024-11-07,no
+1701.0,Sneha Rao,Female,39.0,Delhi,,1567.45,2023-03-15,Y
+1136.0, Rohan Sharma ,Female,55.0,delhi ,"$39,896.00",1275.55,2023-01-20,yes
+1310.0, Priya Rao ,male,41.0,Mumbai,47032.59,748.65,05/04/2024,Yes
+2037.0,Ananya Rao,F,45.0,mumbai,31980.82,1568.73,09-06-2023,N
+2198.0,Rohan Gupta,F,46.0,mumbai,,1987.4,09/06/2023,No
+2097.0,Meera Reddy,female,37.0,New Delhi,,1415.02,2024-03-21,Y
+1070.0,Sneha Nair,FEMALE,,Delhi,"$66,234.97",967.28,04-18-2024,Yes
+1003.0,Sneha Rao,M,38.0,Mumbai,"$69,429.19",2117.11,10-26-2024,No
+1111.0,Vikram Sharma,Female,40.0,Bengaluru,"$44,005.18",1204.22,02/06/2024,false
+1677.0,Priya Iyer,male,32.0,Chennai,53334.08,1962.2,2023-07-18,yes
+2073.0, Karthik Reddy ,M,45.0,Delhi,42907.53,597.14,10/08/2023,no
+1453.0,Meera Sharma,F,39.0,delhi ,46915.65,2573.1,2023-08-14,false
+1885.0,Diya Sharma,Female,51.0,New Delhi,42882.07,1844.91,2024-04-16,yes
+2019.0,Meera Reddy,M,,MUMBAI,51671.25,2105.37,2024-07-06,N
+1522.0, Meera Rao ,male ,55.0,Delhi,54391.71,1437.07,2023-10-18,N
+1314.0, Vikram Reddy ,female,40.0,Chennai,"$53,651.59",2138.61,2024-01-27,yes
+1989.0,Sneha Patel,male,18.0,chennai,"$29,170.32",1848.55,2023-07-15,no
+1319.0, Diya Rao ,male ,18.0,delhi ,67380.53,2269.11,2023-10-14,no
+1438.0,Vikram Verma,male,20.0,chennai,"$38,983.22",2099.08,2023-05-16,no
+1847.0,Ananya Patel,male ,37.0,delhi ,70375.22,2446.66,2023-02-07,false
+1005.0, Karthik Gupta ,Male,36.0,Bangalore,64100.34,1985.59,2023-06-22,true
+1100.0,Sneha Sharma,male ,18.0,Bengaluru,61778.25,1713.0,08-14-2023,false
+1049.0,Karthik Nair,F,52.0,New Delhi,"$37,120.73",2093.55,2023-02-20,yes
+1548.0,Aarav Verma,Male,,Bengaluru,34350.47,1143.72,2023-09-04,no
+1527.0,Vikram Gupta,F,24.0,delhi ,63268.93,1464.97,2023-12-19,Y
+1873.0,Vikram Gupta,male ,18.0,Bangalore,"$38,480.07",1955.79,05-16-2024,false
+2107.0,Ananya Rao,Male,40.0,Bengaluru,62360.3,2210.76,20/01/2024,false
+1439.0,Diya Reddy,Male,37.0,delhi ,84244.09,,2024-04-14,No
+1986.0, Arjun Gupta ,Male,38.0,delhi ,56170.03,2442.8,03-27-2024,No
+1227.0,Vikram Sharma,male,21.0,MUMBAI,83398.11,2237.92,01-03-2023,Yes
+1942.0,Rohan Iyer,Male,25.0,mumbai,"$77,559.00",1113.2,2024-04-01,Y
+1566.0,Rohan Patel,M,38.0,chennai,"$66,223.63",863.8,03-31-2023,yes
+2006.0,Arjun Rao,female,18.0,Chennai,36322.76,2200.38,2023-10-19,true
+1875.0, Rohan Gupta ,male,,MUMBAI,"$61,538.49",2198.34,2024-07-25,no
+1066.0,Meera Verma,FEMALE,48.0,New Delhi,"$84,463.10",1693.44,13/04/2024,true
+1067.0,Karthik Patel,M,55.0,Chennai,40820.94,1330.77,11-23-2024,N
+2001.0,Rohan Patel,F,,mumbai,"$54,239.13",1117.31,2024-04-11,N
+1211.0,Diya Iyer,male,45.0,Chennai,67217.94,1947.48,01-30-2024,yes
+1012.0,Rohan Verma,male,23.0,New Delhi,55897.4,2370.99,2024-05-21,true
+2083.0, Meera Gupta ,Male,33.0,delhi ,,2165.74,2023-09-01,No
+1695.0, Rohan Rao ,Female,44.0,Chennai,,1530.95,07-04-2024,no
+1299.0, Arjun Verma ,F,23.0,Chennai,"$44,776.94",2747.18,2024-01-01,false
+1485.0, Priya Nair ,FEMALE,32.0,Delhi,69449.25,1576.05,2023-02-05,yes
+1816.0,Sneha Nair,Female,35.0,Bengaluru,54521.13,1259.43,06-14-2023,Y
+2116.0,Rohan Nair,Male,18.0,Mumbai,43235.74,570.09,2023-11-12,No
+1494.0, Karthik Iyer ,FEMALE,32.0,New Delhi,75250.6,886.08,2023-03-22,false
+2008.0,Ananya Sharma,Female,21.0,Chennai,,2230.12,2023-03-29,N
+2180.0, Rohan Nair ,Female,18.0,Mumbai,38820.78,1359.3,23/05/2024,no
+1405.0,Ananya Iyer,M,56.0,Mumbai,63412.1,1811.77,2023-03-19,Y
+2074.0,Diya Iyer,Male,32.0,New Delhi,61412.71,2536.05,2023-10-10,yes
+1732.0,Rohan Reddy,FEMALE,34.0,Mumbai,"$39,756.57",2267.09,2023-11-22,No
+2162.0, Ananya Gupta ,M,27.0,Delhi,"$54,533.35",2654.26,13/05/2024,N
+1714.0,Karthik Verma,Male,57.0,Mumbai,30287.29,1635.38,02-14-2023,Yes
+1710.0,Priya Gupta,FEMALE,,MUMBAI,71662.71,3773.17,2024-04-08,no
+2084.0, Vikram Gupta ,male ,51.0,New Delhi,54025.67,1557.35,2024-05-16,No
+1273.0,Priya Sharma,F,46.0,,86421.74,1388.11,2023-08-02,no
+1427.0,Rohan Patel,M,23.0,Chennai,"$45,684.24",2135.14,04/01/2023,yes
+1362.0, Ananya Iyer ,F,29.0,New Delhi,,2571.37,2023-10-27,Yes
+1237.0,Meera Nair,FEMALE,35.0,Mumbai,76124.4,2389.91,2023-02-19,Yes
+1479.0, Arjun Iyer ,female,36.0,,,1801.18,2024-02-24,yes
+1002.0,Priya Iyer,FEMALE,43.0,Bangalore,,1735.39,05-19-2024,yes
+1006.0, Ananya Nair ,F,18.0,Bengaluru,56245.92,1558.37,2023-12-31,No
+2031.0,Arjun Sharma,female,38.0,Mumbai,51973.59,1829.66,2024-02-25,No
+1311.0,Ananya Reddy,,22.0,mumbai,"$69,046.93",1605.94,2023-12-09,false
+2068.0, Vikram Rao ,male ,47.0,chennai,"$85,570.65",2266.24,2023-03-26,Y
+2140.0, Arjun Nair ,male,19.0,Bengaluru,59628.62,1978.55,2023-02-11,false
+1534.0,Diya Iyer,M,37.0,Bengaluru,64786.26,147.72,08-14-2024,No
+1818.0,Sneha Verma,F,23.0,Delhi,"$78,528.19",1640.16,2023-08-01,true
+2113.0,Karthik Rao,FEMALE,22.0,Bangalore,61699.42,2066.2,04/04/2023,yes
+1215.0,Meera Verma,male ,22.0,delhi ,52017.7,2514.21,2024-03-14,Yes
+1532.0,Rohan Rao,Female,42.0,MUMBAI,"$53,182.66",726.2,20/11/2023,No
+1027.0, Arjun Reddy ,male,,chennai,46216.51,1791.56,2024-11-24,N
+2178.0,Sneha Sharma,Female,21.0,Mumbai,"$43,671.92",1375.11,02-23-2023,true
+1428.0, Aarav Gupta ,Female,54.0,Delhi,40118.19,1645.78,05-29-2023,N
+1692.0,Vikram Gupta,Male,21.0,Mumbai,53303.15,1579.19,2024-08-09,Yes
+1842.0,Ananya Iyer,female,29.0,Delhi,"$71,448.03",1159.57,23/12/2023,Yes
+1721.0, Vikram Rao ,female,52.0,Mumbai,43923.78,1265.89,2023-12-27,no
+1523.0,Rohan Reddy,M,21.0,delhi ,"$61,245.48",1891.82,2024-02-28,Yes
+1936.0,Diya Nair,FEMALE,30.0,Bengaluru,44127.58,1655.12,21/08/2024,true
+2110.0,Priya Gupta,male ,,Mumbai,46787.02,1905.13,05/10/2024,No
+1354.0, Vikram Patel ,Male,26.0,chennai,68654.71,2264.42,2024-09-02,Yes
+2090.0,Arjun Rao,male,18.0,Bengaluru,38821.68,2441.8,2024-04-30,Yes
+1597.0,Arjun Iyer,M,18.0,delhi ,68891.68,1233.22,2023-12-28,yes
+1256.0,Diya Verma,male ,31.0,Chennai,"$70,596.99",2339.41,17/07/2023,Yes
+1291.0,Arjun Patel,Female,59.0,MUMBAI,"$73,518.85",2763.52,22/08/2024,No
+1025.0,Diya Patel,female,36.0,mumbai,65178.32,1177.68,2024-06-04,false
+1336.0,Vikram Patel,Female,33.0,Delhi,51487.47,1923.86,17/11/2023,N
+1549.0,Ananya Verma,male,30.0,Bangalore,58378.58,3113.02,2024-10-23,true
+1047.0,Sneha Nair,Male,26.0,New Delhi,"$75,489.81",1673.37,28/03/2023,yes
+1318.0, Aarav Reddy ,female,29.0,Delhi,54430.85,1519.05,2024-01-22,Y
+1106.0,Meera Patel,male,31.0,Delhi,"$63,362.84",11070.96,2023-05-12,no
+1865.0,Sneha Nair,M,49.0,Bangalore,59477.57,682.0,2023-08-31,Yes
+1055.0,Ananya Patel,,49.0,delhi ,63647.36,2210.08,2024-09-04,true
+1692.0,Vikram Gupta,Male,21.0,Mumbai,53303.15,1579.19,2024-08-09,Yes
+1213.0,Vikram Iyer,FEMALE,49.0,delhi ,53777.42,1912.9,23/08/2023,true
+1120.0,Rohan Reddy,M,35.0,New Delhi,106012.34,17199.84,18/05/2024,no
+1851.0,Vikram Gupta,Male,38.0,Mumbai,69761.3,2144.81,2024-06-08,no
+1478.0, Diya Rao ,Female,55.0,Mumbai,"$49,969.26",2411.05,11-08-2024,true
+1994.0, Ananya Iyer ,Female,35.0,Chennai,86851.36,2601.02,18/09/2024,N
+1072.0,Arjun Nair,Female,22.0,mumbai,18569.95,9575.97,2024-07-15,Y
+1410.0,Arjun Nair,FEMALE,33.0,Chennai,98397.96,1878.71,01/10/2024,false
+1649.0,Sneha Patel,male,18.0,New Delhi,82421.58,2324.73,2023-01-16,true
+1806.0,Vikram Sharma,Male,18.0,Chennai,"$68,326.37",1814.96,2024-10-29,true
+1545.0,Karthik Nair,Male,35.0,MUMBAI,19565.23,3016.14,2024-12-08,no
+1432.0,Priya Nair,female,30.0,chennai,79258.52,2613.83,2023-07-24,no
+1490.0,Priya Patel,male ,50.0,Bengaluru,"$80,387.79",2207.95,2023-09-07,false
+1967.0,Rohan Iyer,Female,44.0,mumbai,86440.0,1208.3,09/08/2024,true
+1848.0,Aarav Reddy,F,22.0,Bengaluru,89156.33,1682.25,24/07/2024,Y
+1596.0,Karthik Iyer,male,46.0,mumbai,50852.29,2215.99,2024-01-08,no
+1780.0,Vikram Gupta,male,44.0,Bengaluru,43078.83,1617.82,10/09/2023,Y
+1583.0,Priya Rao,male,24.0,Bangalore,50349.0,2156.86,08-24-2023,Yes
+1543.0,Priya Verma,male ,38.0,Bengaluru,"$53,945.65",1585.83,2024-12-13,No
+1325.0,Arjun Iyer,Female,35.0,mumbai,21629.1,1030.24,2023-04-05,Y
+1554.0,Vikram Verma,male ,33.0,New Delhi,73063.59,2628.2,11-21-2024,N
+2000.0,Meera Reddy,male,38.0,Delhi,88470.33,2614.95,2024-02-03,no
+1316.0, Ananya Nair ,Female,46.0,Chennai,74160.92,2197.4,2024-05-07,Yes
+1666.0,Meera Patel,M,43.0,Bangalore,92706.93,3088.94,10-20-2024,yes
+2196.0,Sneha Reddy,FEMALE,27.0,New Delhi,"$89,624.98",2666.14,2023-03-19,N
+1570.0,Karthik Reddy,F,,MUMBAI,"$62,099.56",1338.93,16/03/2024,Yes
+1736.0,Priya Iyer,F,47.0,Mumbai,88080.81,3586.05,2023-06-26,yes
+2063.0, Priya Rao ,female,27.0,Bengaluru,,3114.78,07/06/2024,true
+2042.0,Rohan Patel,female,,Bengaluru,"$48,127.89",1096.67,13/10/2023,no
+1590.0,Aarav Patel,F,47.0,Bangalore,77915.38,2222.96,29/09/2023,yes
+1060.0,Sneha Rao,,49.0,Delhi,54034.36,2752.13,2024-08-24,yes
+1433.0, Priya Reddy ,female,36.0,MUMBAI,41745.98,1250.16,05-06-2023,no
+1777.0, Diya Sharma ,male ,34.0,chennai,56795.04,2148.33,2023-01-14,false
+1092.0, Vikram Sharma ,FEMALE,46.0,Delhi,59619.88,1078.59,2023-04-18,no
+1930.0,Rohan Patel,Male,53.0,MUMBAI,78308.19,1589.08,02-08-2024,Yes
+1464.0,Karthik Patel,male,30.0,Bengaluru,75963.54,350.46,09/03/2023,Yes
+1351.0,Aarav Gupta,M,28.0,Chennai,"$76,061.26",2502.64,2024-05-17,No
+2010.0,Priya Iyer,Female,48.0,Mumbai,86289.56,1122.11,2023-10-03,false
+1280.0,Karthik Rao,female,34.0,mumbai,25430.85,1981.26,2024-01-06,true
+1497.0, Karthik Nair ,,36.0,Bangalore,"$63,187.70",1562.06,2024-07-09,No
+2002.0,Priya Gupta,Male,49.0,Chennai,"$78,085.40",1527.04,2024-11-01,yes
+1359.0,Meera Rao,Female,44.0,Bengaluru,62707.64,2331.62,2023-03-29,Yes
+1901.0,Priya Verma,male ,,,47236.5,2837.17,23/10/2024,yes
+1591.0,Meera Reddy,Female,34.0,Bengaluru,57044.43,2077.63,07-15-2024,Y
+1910.0, Diya Nair ,Female,18.0,Mumbai,44417.45,14501.41,2023-09-16,Yes
+1774.0,Rohan Verma,Male,49.0,delhi ,60136.84,2949.99,06-23-2024,Yes
+1481.0,Priya Iyer,male,39.0,Bangalore,,1359.87,2024-01-07,no
+1536.0,Karthik Gupta,female,25.0,mumbai,"$78,196.86",2354.22,2024-05-09,false
+1781.0,Meera Gupta,FEMALE,20.0,MUMBAI,43397.08,944.72,2023-11-22,true
+1182.0,Rohan Reddy,male,36.0,Mumbai,58081.68,1612.04,2024-04-03,false
+2047.0,Meera Nair,male ,33.0,mumbai,60672.92,1728.62,04-07-2023,false
+1903.0,Ananya Sharma,male ,35.0,chennai,60693.43,1807.48,2024-10-02,Y
+1110.0, Aarav Nair ,male,33.0,Bangalore,37434.65,1691.38,2024-09-24,N
+1370.0,Diya Patel,Female,30.0,MUMBAI,58805.41,1616.14,2024-01-14,Y
+1458.0,Vikram Reddy,Female,38.0,New Delhi,52251.19,2204.7,2023-02-25,No
+1239.0,Vikram Gupta,male ,44.0,chennai,"$65,574.42",2153.42,09-04-2024,No
+2065.0,Arjun Sharma,FEMALE,21.0,New Delhi,38633.14,,2024-10-02,true
+1678.0,Karthik Nair,,18.0,Bangalore,66030.07,2850.33,01/12/2023,Y
+1931.0,Vikram Patel,male,36.0,Bangalore,"$63,410.06",1748.58,22/07/2023,true
+1204.0, Vikram Patel ,male ,33.0,chennai,69964.18,1661.26,10/08/2023,no
+1888.0,Meera Rao,Female,40.0,Delhi,84413.47,3163.29,2023-06-18,true
+1872.0, Karthik Nair ,female,27.0,chennai,80565.44,2766.38,10-10-2023,true
+1261.0,Aarav Sharma,F,48.0,chennai,"$66,705.57",2362.37,2024-11-11,N
+1538.0,Ananya Reddy,Female,53.0,Chennai,"$51,040.68",1954.29,2023-07-30,Y
+1713.0,Sneha Nair,FEMALE,44.0,Delhi,51913.67,2823.74,2023-08-27,yes
+2193.0,Priya Sharma,F,23.0,Bengaluru,,1506.86,2024-04-20,Yes
+1339.0,Aarav Verma,F,20.0,Mumbai,103958.44,2358.06,08-17-2023,true
+1718.0,Aarav Gupta,FEMALE,,Mumbai,"$46,810.61",2235.8,2023-06-30,yes
+1716.0,Meera Reddy,FEMALE,35.0,delhi ,,2023.49,2023-07-14,yes
+1836.0, Meera Gupta ,M,18.0,mumbai,60368.15,1083.91,2024-01-22,Y
+1183.0,Aarav Nair,FEMALE,66.0,mumbai,30014.24,2050.89,2023-07-04,yes
+1137.0,Aarav Rao,female,26.0,New Delhi,49864.18,1408.35,2023-06-25,yes
+1439.0,Diya Reddy,Male,37.0,delhi ,84244.09,,2024-04-14,No
+2061.0, Vikram Patel ,female,35.0,chennai,"$108,234.58",1253.33,2023-04-20,N
+1879.0, Ananya Nair ,Male,28.0,Delhi,"$57,650.52",2506.46,02/05/2024,N
+1080.0, Priya Iyer ,Female,23.0,Bangalore,45527.19,1725.32,2024-07-22,Yes
+1542.0,Vikram Gupta,M,40.0,Mumbai,30938.57,100.0,2023-06-07,true
+1857.0,Sneha Rao,F,31.0,New Delhi,"$60,159.76",1836.1,2024-08-25,Yes
+2188.0,Rohan Verma,FEMALE,18.0,mumbai,"$25,590.04",1893.31,2023-03-24,true
+1029.0, Aarav Gupta ,Male,29.0,New Delhi,59591.19,15616.04,2024-01-25,no
+1783.0,Rohan Sharma,male,24.0,Bangalore,"$57,735.84",1591.41,2023-01-26,Yes
+1471.0,Arjun Verma,male ,22.0,New Delhi,60305.82,2162.26,25/12/2023,No
+1982.0, Priya Nair ,male ,19.0,mumbai,"$51,882.71",1618.9,2024-11-18,true
+1165.0,Karthik Gupta,F,50.0,chennai,59944.22,3275.75,2024-07-08,false
+1248.0,Priya Reddy,F,23.0,Delhi,"$44,015.39",1872.82,2024-04-23,No
+1307.0, Diya Sharma ,F,32.0,,"$63,216.00",1921.26,2024-01-15,Y
+1909.0,Meera Gupta,M,18.0,Chennai,66980.64,2868.0,2024-12-11,Yes
+2160.0,Sneha Nair,male ,31.0,New Delhi,"$71,551.97",2123.88,2023-10-26,yes
+1334.0,Diya Sharma,female,18.0,Bengaluru,43673.88,2179.36,2023-10-26,No
+1097.0,Vikram Reddy,Female,26.0,Bangalore,"$79,441.96",1625.66,2023-12-30,yes
+2120.0,Vikram Gupta,male ,26.0,MUMBAI,,2124.85,27/10/2023,Yes
+2066.0,Priya Nair,,25.0,delhi ,45911.32,1606.36,02/04/2024,Yes
+1868.0,Diya Gupta,Male,34.0,chennai,"$38,914.20",1722.94,2024-10-15,Yes
+2015.0,Rohan Nair,male,18.0,delhi ,65728.48,2077.27,2023-07-21,false
+1741.0,Sneha Reddy,Female,33.0,Chennai,61452.31,2896.56,26/03/2024,No
+1785.0,Ananya Verma,Female,36.0,New Delhi,"$87,939.38",1578.57,15/02/2023,N
+2125.0,Vikram Nair,Male,41.0,,106306.58,1364.96,2023-05-10,N
+1302.0, Rohan Sharma ,female,26.0,MUMBAI,74439.13,2740.31,2024-02-02,N
+2009.0, Rohan Rao ,F,30.0,New Delhi,49575.37,2401.08,20/05/2024,yes
+1388.0, Sneha Sharma ,female,18.0,Chennai,87262.47,1638.64,04/10/2024,true
+1235.0, Priya Patel ,male,33.0,MUMBAI,62967.55,513.28,2023-09-04,true
+1876.0,Karthik Sharma,F,43.0,MUMBAI,73201.32,1044.99,2023-03-04,no
+1767.0, Ananya Rao ,F,45.0,New Delhi,48137.69,1791.22,12-09-2024,N
+1305.0,Meera Sharma,Male,39.0,delhi ,64621.35,2093.8,2024-06-24,false
+1832.0,Meera Reddy,male ,18.0,New Delhi,"$63,028.30",1974.44,2023-11-29,no
+1993.0,Meera Patel,male,,Mumbai,"$91,525.09",2895.6,20/03/2023,No
+1249.0,Ananya Sharma,male ,28.0,chennai,"$58,816.53",1906.3,07-28-2023,true
+1862.0,Ananya Gupta,female,42.0,delhi ,57201.39,17011.19,12/09/2024,Y
+1071.0, Ananya Gupta ,Female,49.0,Bengaluru,54068.26,1869.91,16/11/2024,false
+1094.0,Sneha Nair,female,37.0,Mumbai,41082.57,537.67,09-25-2024,N
+1589.0,Karthik Patel,M,29.0,Chennai,"$37,953.49",2085.45,27/08/2023,Y
+1033.0,Vikram Patel,M,31.0,Mumbai,64746.13,2762.33,2024-08-23,yes
+1844.0,Priya Gupta,male,33.0,,"$68,316.43",1754.37,05/12/2024,no
+1448.0,Arjun Gupta,male,39.0,New Delhi,"$53,807.89",1701.53,11-02-2023,no
+1445.0,Priya Gupta,Male,47.0,Mumbai,"$70,455.09",1892.22,10/05/2023,No
+1963.0, Meera Rao ,M,34.0,mumbai,63730.29,2100.61,2024-09-21,yes
+1630.0,Arjun Verma,FEMALE,36.0,Chennai,77562.41,1636.97,2023-11-18,no
+1798.0,Rohan Gupta,female,39.0,delhi ,93695.86,2173.84,2023-03-10,true
+1077.0,Arjun Reddy,FEMALE,19.0,delhi ,77044.54,2066.6,2023-09-07,true
+1084.0, Diya Iyer ,female,31.0,New Delhi,67006.59,1948.03,2024-11-02,yes
+1582.0,Arjun Rao,FEMALE,51.0,chennai,48308.97,1851.33,03-04-2024,no
+1082.0,Sneha Patel,M,20.0,delhi ,33857.4,2275.16,01/02/2024,yes
+1457.0, Priya Sharma ,Female,18.0,delhi ,"$44,672.65",1757.41,2024-04-01,No
+1796.0, Karthik Rao ,F,34.0,Chennai,"$54,698.43",1565.04,05/12/2024,N
+1436.0,Rohan Iyer,male ,18.0,Bangalore,,1856.41,2024-09-08,N
+1890.0,Diya Gupta,male,,MUMBAI,60928.99,2508.84,2023-09-26,false
+1965.0,Ananya Gupta,FEMALE,27.0,Mumbai,67859.34,3107.76,2024-09-09,true
+1404.0,Rohan Patel,F,37.0,Delhi,60696.58,1472.81,06-08-2023,yes
+2085.0,Sneha Nair,Male,35.0,delhi ,79205.0,,12/05/2024,yes
+1668.0, Arjun Reddy ,Male,34.0,chennai,46423.2,2294.31,2023-02-09,yes
+1889.0,Ananya Verma,male ,45.0,Mumbai,"$42,174.54",1204.5,2023-01-25,N
+1104.0,Sneha Iyer,M,38.0,delhi ,"$72,000.48",1464.26,09-24-2024,no
+1823.0, Sneha Reddy ,F,41.0,delhi ,,2135.34,29/12/2023,No
+1650.0, Diya Sharma ,male ,18.0,Chennai,48751.86,,11/12/2023,no
+1062.0,Sneha Iyer,female,36.0,Chennai,58773.92,1692.91,2024-07-25,Y
+1281.0, Vikram Patel ,female,32.0,Chennai,59942.2,1916.41,2023-01-01,No
+1711.0,Rohan Verma,Female,40.0,Mumbai,108294.74,2235.91,2024-09-05,N
+1238.0, Karthik Gupta ,M,,chennai,"$56,965.82",1532.52,08-01-2024,No
+1223.0, Priya Nair ,Male,30.0,New Delhi,63884.42,2901.88,09/08/2023,yes
+1145.0,Aarav Patel,Female,27.0,MUMBAI,"$91,161.27",2075.49,01/03/2023,No
+2161.0, Meera Iyer ,Female,30.0,Delhi,86703.98,2955.76,26/07/2023,false
+1373.0,Vikram Patel,FEMALE,29.0,New Delhi,64727.73,2191.16,01-14-2024,false
+1118.0,Vikram Reddy,M,28.0,Chennai,61974.93,2461.4,09-19-2023,no
+1869.0,Karthik Verma,male ,18.0,mumbai,"$48,569.83",907.97,27/01/2023,Y
+1250.0,Vikram Sharma,male,29.0,Bangalore,76227.08,2457.34,2024-07-30,true
+2199.0, Ananya Sharma ,Male,32.0,MUMBAI,57448.19,774.45,2023-10-17,N
+1009.0,Aarav Iyer,Female,30.0,Bangalore,70221.95,1439.61,2023-08-29,yes
+1449.0,Meera Nair,F,36.0,,"$66,222.72",2904.49,2024-08-10,No
+1947.0, Priya Verma ,FEMALE,49.0,delhi ,"$58,972.54",2420.28,2023-03-20,Y
+1389.0, Ananya Rao ,male,55.0,Delhi,97680.69,1878.84,2024-07-29,true
+1672.0, Priya Sharma ,Male,41.0,Mumbai,18000.0,2609.27,04/09/2024,no
+1976.0,Ananya Iyer,FEMALE,26.0,MUMBAI,66055.92,1984.34,07/10/2024,no
+1557.0, Rohan Iyer ,male ,36.0,Chennai,38329.02,972.6,07/03/2024,yes
+1460.0,Vikram Rao,male ,32.0,MUMBAI,22124.96,1713.85,2024-12-13,N
+2146.0,Priya Iyer,male,36.0,chennai,54043.72,1916.81,17/02/2023,yes
+1144.0,Aarav Sharma,,41.0,chennai,"$73,704.48",2218.0,12-15-2024,no
+1501.0, Priya Nair ,male ,18.0,Bengaluru,71518.89,2084.34,2023-03-14,No
+2149.0,Diya Verma,male ,31.0,chennai,"$62,707.16",1636.93,2023-04-28,No
+1539.0, Arjun Sharma ,F,51.0,Chennai,,2078.17,19/05/2024,No
+1177.0,Rohan Sharma,Female,25.0,chennai,"$41,357.02",1267.06,11-22-2024,No
+1865.0,Sneha Nair,M,49.0,Bangalore,59477.57,682.0,2023-08-31,Yes
+2142.0,Arjun Reddy,female,,Chennai,72881.73,3278.5,2023-08-09,N
+1628.0, Arjun Patel ,female,40.0,delhi ,50608.82,1742.78,2023-03-17,true
+1652.0,Arjun Verma,M,35.0,Bangalore,53231.92,2874.23,12/07/2023,yes
+1007.0, Ananya Reddy ,Female,30.0,chennai,64929.56,2213.46,2023-03-07,yes
+1852.0,Arjun Gupta,FEMALE,30.0,chennai,"$50,242.53",921.15,2024-02-13,No
+1914.0,Ananya Verma,Male,25.0,Bengaluru,44184.4,2608.96,2023-02-16,yes
+1357.0, Ananya Sharma ,male,27.0,New Delhi,"$48,023.46",3506.49,2023-04-06,false
+1329.0, Karthik Iyer ,female,28.0,mumbai,"$95,982.63",1849.31,2023-05-06,Yes
+1759.0, Karthik Rao ,F,33.0,New Delhi,53176.47,1636.89,2024-06-05,No
+1899.0,Rohan Rao,Male,48.0,delhi ,36298.99,2869.3,2024-10-26,no
+1258.0,Vikram Gupta,M,34.0,delhi ,"$81,888.93",2021.71,13/06/2024,no
+1941.0,Arjun Iyer,M,41.0,delhi ,"$59,416.27",699.68,27/01/2023,N
+1966.0, Arjun Patel ,M,50.0,New Delhi,48124.41,1550.18,2023-05-29,yes
+1984.0,Ananya Rao,F,27.0,New Delhi,53419.52,1716.07,2024-05-22,No
+2106.0,Rohan Verma,male,36.0,Mumbai,,2207.13,2024-11-06,yes
+1898.0,Aarav Patel,M,33.0,MUMBAI,"$71,515.10",2312.29,01/03/2023,Y
+1525.0,Aarav Gupta,female,28.0,New Delhi,51101.91,2792.11,10-19-2023,false
+1881.0,Sneha Iyer,male ,30.0,Chennai,53802.01,889.1,2024-03-10,N
+1707.0, Karthik Nair ,FEMALE,51.0,delhi ,84596.88,1321.08,2023-11-25,No
+1811.0, Rohan Verma ,male,35.0,delhi ,37390.17,2960.25,2024-02-10,false
+2183.0, Diya Rao ,male,31.0,New Delhi,67296.39,2173.13,2023-01-03,false
+1440.0,Rohan Nair,male ,18.0,Chennai,19884.53,1195.07,2023-11-09,false
+1531.0,Ananya Sharma,Male,37.0,MUMBAI,,1389.27,09-14-2024,yes
+1226.0, Vikram Gupta ,M,28.0,Mumbai,"$101,854.75",1569.79,2023-09-21,false
+1228.0,Vikram Rao,male ,35.0,chennai,61494.5,1440.61,01-30-2024,Y
+2080.0,Priya Verma,male,35.0,Chennai,"$58,717.50",2638.16,2024-03-06,Yes
+1212.0,Vikram Gupta,M,27.0,Bangalore,"$40,501.42",1190.03,2024-09-19,yes
+1079.0,Vikram Iyer,Male,28.0,MUMBAI,"$54,354.07",2044.73,2024-11-03,Yes
+1148.0,Meera Rao,M,40.0,mumbai,"$75,569.39",1694.32,04/04/2024,No
+1636.0,Meera Gupta,Female,18.0,Bengaluru,53271.8,2611.87,27/06/2023,No
+1762.0,Arjun Gupta,male ,30.0,Bengaluru,37342.82,2219.36,11/04/2024,Y
+1634.0, Arjun Sharma ,male,20.0,,58108.9,1912.87,10/08/2023,false
+1133.0,Vikram Reddy,FEMALE,29.0,mumbai,55455.5,1137.49,2023-09-25,true
+1845.0,Sneha Gupta,Female,43.0,mumbai,64681.25,2339.08,2024-12-16,false
+1408.0, Rohan Sharma ,Female,42.0,Bangalore,"$61,299.62",2249.97,2023-07-24,false
+1723.0, Arjun Patel ,Female,39.0,New Delhi,"$99,340.13",2771.02,2023-03-02,true
+1507.0,Rohan Gupta,Female,26.0,MUMBAI,"$92,487.79",1198.74,2023-01-25,yes
+2092.0,Arjun Nair,F,35.0,,,1526.04,03/11/2024,false
+1504.0,Sneha Rao,female,27.0,delhi ,65818.05,2086.65,2024-12-08,Y
+2136.0,Aarav Gupta,Female,34.0,MUMBAI,47055.93,1076.53,11/08/2024,no
+1347.0,Meera Nair,F,145.0,Mumbai,66616.86,2119.86,2023-12-02,N
+1386.0,Sneha Rao,Female,,chennai,"$55,554.87",1164.38,2024-06-22,no
+1000.0,Karthik Iyer,FEMALE,37.0,Bangalore,"$43,280.29",2315.28,2023-03-03,true
+1360.0,Aarav Reddy,Male,18.0,Mumbai,"$49,183.03",2200.25,2023-05-21,No
+2176.0,Rohan Iyer,Female,48.0,mumbai,"$64,565.61",2488.25,14/09/2024,No
+1475.0, Priya Nair ,female,18.0,mumbai,71730.97,3164.45,2023-08-17,Y
+1839.0,Ananya Iyer,FEMALE,18.0,mumbai,"$38,211.72",1708.57,10-28-2023,Yes
+1813.0,Diya Rao,male ,40.0,New Delhi,50855.53,2290.28,19/11/2024,Y
+1172.0,Meera Gupta,male ,48.0,delhi ,56326.86,650.59,24/03/2024,true
+1450.0,Ananya Patel,M,37.0,Delhi,57398.49,1628.33,2023-11-10,Y
+1125.0,Priya Patel,Male,51.0,Delhi,70902.02,2453.67,2023-08-19,N
+1731.0, Karthik Nair ,F,26.0,Bengaluru,"$64,322.76",2014.56,2024-12-13,N
+1530.0,Vikram Sharma,Female,,Bangalore,50814.9,1447.54,16/08/2023,no
+1090.0,Aarav Reddy,F,31.0,chennai,"$42,516.31",1756.35,2024-06-03,true
+1058.0,Karthik Rao,F,,Delhi,"$69,827.92",1503.07,08/07/2024,Yes
+1181.0, Aarav Patel ,male,51.0,New Delhi,"$42,783.31",1815.94,2024-11-29,No
+1708.0,Rohan Sharma,M,27.0,Bengaluru,65949.92,2424.47,08-18-2023,no
+1414.0,Aarav Patel,FEMALE,34.0,Bengaluru,"$69,243.93",1583.73,2024-09-09,No
+1251.0,Karthik Verma,FEMALE,26.0,Mumbai,35259.88,1907.46,29/10/2024,Yes
+1069.0,Arjun Patel,Male,27.0,Mumbai,"$84,940.05",1460.9,01-25-2024,Y
+1131.0,Karthik Patel,male ,36.0,chennai,79327.84,2019.04,2024-12-12,false
+1300.0, Ananya Nair ,female,18.0,delhi ,85158.62,1337.38,08-28-2023,no
+2173.0, Arjun Rao ,M,19.0,Bangalore,33792.98,1503.49,19/08/2023,false
+1326.0,Sneha Gupta,female,46.0,mumbai,"$61,965.47",2038.15,2023-03-09,Y
+1765.0,Ananya Sharma,F,20.0,Mumbai,93231.33,2808.9,20/11/2024,false
+1499.0,Aarav Rao,,25.0,New Delhi,59032.8,1312.55,2024-06-12,N
+1715.0,Sneha Gupta,F,40.0,Mumbai,,3058.02,2024-05-15,false
+2022.0,Meera Patel,FEMALE,35.0,Delhi,58645.41,2379.5,2023-10-18,yes
+1495.0,Arjun Patel,Male,32.0,Bangalore,53496.08,1028.88,2023-10-15,Y
+2158.0,Vikram Reddy,M,33.0,MUMBAI,37312.98,2266.5,04-17-2024,N
+1338.0,Vikram Reddy,M,51.0,Mumbai,65995.69,2707.91,2024-07-31,No
+1421.0,Aarav Rao,Female,,Mumbai,60186.0,2709.94,2023-06-09,Y
+1164.0, Arjun Gupta ,FEMALE,37.0,Bangalore,103864.04,2790.19,2023-12-22,N
+1028.0,Diya Rao,male,65.0,chennai,"$40,911.80",1621.69,15/09/2023,false
+1516.0, Diya Iyer ,Male,,Bangalore,57905.58,2160.75,2024-05-03,true
+1193.0, Vikram Sharma ,male ,,Chennai,"$66,262.87",3029.8,30/03/2023,true
+1682.0,Aarav Verma,F,51.0,Bengaluru,87918.98,2091.68,2023-01-17,yes
+1841.0, Sneha Rao ,Female,49.0,Delhi,75550.12,1242.02,2023-08-21,Yes
+1169.0,Sneha Patel,FEMALE,27.0,delhi ,61591.67,1464.03,2024-08-20,N
+1764.0, Ananya Reddy ,M,33.0,delhi ,"$55,354.16",2281.52,2023-11-30,false
+1652.0,Arjun Verma,M,35.0,Bangalore,53231.92,2874.23,12/07/2023,yes
+1173.0,Vikram Gupta,female,47.0,Bengaluru,"$58,933.01",526.49,2023-12-04,true
+1518.0,Arjun Nair,Female,24.0,mumbai,18109.93,1554.19,2024-07-26,No
+1996.0,Ananya Rao,Male,38.0,Bengaluru,"$71,564.90",2940.51,25/05/2023,Yes
+1756.0,Priya Reddy,male,40.0,,"$93,910.22",2209.56,23/08/2024,Y
+1491.0,Ananya Verma,male ,46.0,Bengaluru,60540.07,1549.42,2023-07-24,N
+1073.0,Sneha Iyer,M,21.0,Bangalore,"$72,432.10",2175.19,20/11/2023,No
+2041.0,Sneha Verma,FEMALE,57.0,MUMBAI,"$36,381.34",2648.95,2024-11-04,no
+1587.0, Vikram Gupta ,F,35.0,Chennai,"$71,205.18",2053.11,2023-01-26,true
+1657.0,Priya Gupta,Male,22.0,delhi ,,2139.23,2024-10-16,No
+1234.0,Diya Gupta,Male,39.0,Delhi,"$58,471.92",1637.87,2024-11-11,Y
+1214.0, Rohan Verma ,Female,45.0,mumbai,"$47,902.76",1145.11,2024-05-15,No
+1162.0, Meera Verma ,Female,44.0,delhi ,73783.87,2312.21,2024-05-29,no
+1132.0,Rohan Iyer,female,18.0,Delhi,40632.73,1624.78,12/11/2024,true
+1838.0,Karthik Verma,F,30.0,delhi ,27962.11,1488.82,06-07-2023,No
+1843.0,Priya Sharma,M,18.0,Bengaluru,42096.1,2323.27,2023-12-17,N
+2018.0,Aarav Sharma,FEMALE,18.0,Bangalore,89987.51,,01/10/2023,true
+1185.0,Vikram Rao,F,37.0,Mumbai,81521.27,,12-03-2024,true
+1041.0,Vikram Patel,female,32.0,chennai,68901.09,2469.89,2024-02-04,false
+1108.0, Sneha Gupta ,male ,37.0,Bengaluru,"$18,000.00",2087.39,2024-08-11,Y
+1921.0, Karthik Sharma ,Male,44.0,Bangalore,38831.89,1774.52,2023-08-08,false
+1568.0,Arjun Gupta,M,46.0,Mumbai,"$54,788.68",1203.12,2023-02-25,N
+1953.0,Rohan Patel,Male,35.0,mumbai,93021.39,2595.07,2024-04-12,Y
+2053.0,Vikram Sharma,M,28.0,MUMBAI,101062.23,2890.0,2023-07-19,N
+2197.0,Sneha Nair,female,39.0,MUMBAI,85174.32,2207.41,2024-04-30,No
+1483.0,Sneha Patel,Male,20.0,chennai,"$42,511.28",2094.65,2023-11-03,no
+1468.0,Sneha Nair,female,32.0,delhi ,"$124,172.84",2026.78,02/04/2024,N
+1024.0,Vikram Verma,M,34.0,,,1646.84,06/04/2023,false
+2099.0,Vikram Gupta,Female,28.0,delhi ,30346.27,1751.72,2023-02-18,yes
+1730.0,Arjun Verma,FEMALE,51.0,Delhi,"$61,852.84",,2023-05-11,Y
+1812.0,Diya Verma,Female,38.0,Bangalore,,2233.85,2023-07-12,true
+2189.0,Diya Sharma,Female,22.0,Delhi,70249.06,,2024-06-08,N
+1366.0, Aarav Sharma ,Male,40.0,Bangalore,"$81,751.90",2309.59,16/12/2023,Y
+1911.0,Karthik Verma,male,35.0,Bengaluru,50617.33,2633.36,2023-02-19,true
+2093.0,Ananya Rao,FEMALE,21.0,delhi ,31409.42,1847.4,23/03/2024,Y
+1383.0,Priya Verma,Female,28.0,Bangalore,34113.37,1533.28,12-14-2023,no
+1454.0,Ananya Gupta,female,50.0,Delhi,"$79,415.91",1650.99,15/03/2024,true
+1264.0,Sneha Reddy,FEMALE,-5.0,Chennai,"$111,813.85",2367.41,2023-08-30,Y
+1820.0,Meera Iyer,F,19.0,Bengaluru,"$69,685.09",2412.0,20/12/2024,yes
+1232.0,Sneha Rao,male ,20.0,MUMBAI,82861.09,3621.61,2024-05-03,no
+1444.0,Priya Reddy,male ,18.0,New Delhi,36184.0,1381.56,10-27-2023,N
+1395.0,Sneha Iyer,FEMALE,36.0,Bengaluru,87934.63,1824.09,2024-06-08,No
+2081.0, Aarav Patel ,Female,31.0,Delhi,78605.15,630.53,2024-08-01,Yes
+1176.0,Diya Rao,M,29.0,chennai,"$37,233.56",1460.41,2024-04-28,false
+1018.0,Priya Rao,M,20.0,MUMBAI,"$44,627.90",1400.36,29/01/2024,false
+2091.0, Sneha Sharma ,male ,42.0,mumbai,74758.57,3246.18,23/06/2023,no
+1760.0,Rohan Reddy,female,23.0,New Delhi,"$41,366.58",1578.7,21/05/2024,Y
+1900.0, Meera Gupta ,male,,MUMBAI,58435.4,490.63,08-16-2023,Y
+1595.0,Priya Sharma,Female,39.0,Bengaluru,"$71,568.55",1239.52,11-12-2023,No
+1061.0,Vikram Sharma,Male,38.0,MUMBAI,33816.34,,2023-05-20,yes
+1272.0, Arjun Nair ,female,18.0,,67233.2,1630.16,04/12/2024,yes
+2168.0,Vikram Patel,female,26.0,mumbai,"$69,384.23",1798.84,2024-07-08,false
+1278.0, Rohan Sharma ,male,27.0,chennai,"$28,837.08",661.71,20/05/2024,no
+2132.0,Priya Sharma,male ,31.0,,"$57,603.74",2109.13,11-22-2023,Yes
+1694.0,Arjun Gupta,male ,33.0,chennai,"$42,944.53",557.54,25/09/2023,false
+1368.0,Rohan Reddy,female,,delhi ,"$55,333.33",2062.04,2023-02-27,false
+1961.0,Aarav Nair,male,42.0,Delhi,62632.71,1980.03,2024-03-10,true
+1887.0, Aarav Sharma ,Female,,delhi ,58569.88,1383.11,08/11/2024,true
+1932.0,Aarav Reddy,Male,23.0,Delhi,69179.87,2762.44,2024-07-12,true
+1904.0,Arjun Gupta,male ,18.0,mumbai,51474.75,1536.44,2024-12-08,no
+1834.0,Arjun Sharma,M,41.0,mumbai,72912.14,994.25,03-21-2024,Yes
+1547.0,Arjun Iyer,F,22.0,MUMBAI,"$47,391.20",849.02,2023-11-08,yes
+2004.0,Priya Nair,M,51.0,chennai,70879.1,2962.63,2023-03-26,no
+1688.0,Priya Gupta,F,18.0,Mumbai,68518.25,1167.22,2023-11-12,true
+1358.0,Ananya Patel,Male,41.0,Chennai,"$50,392.51",2061.07,11-12-2024,no
+1456.0,Karthik Patel,female,26.0,Delhi,64909.92,3213.29,2024-07-16,Yes
+1393.0,Sneha Rao,male,40.0,MUMBAI,23524.99,1711.85,2024-01-11,false
+1675.0,Priya Nair,Male,50.0,,69875.32,1959.3,2023-12-07,Yes
+1988.0,Meera Patel,F,38.0,Bangalore,"$62,145.76",903.51,2023-05-08,N
+1728.0, Priya Rao ,M,47.0,Delhi,57278.34,1289.24,2023-02-28,yes
+1419.0,Karthik Iyer,Female,31.0,Mumbai,"$58,785.70",2220.11,27/03/2023,Y
+1375.0,Aarav Nair,F,32.0,Chennai,49940.09,2553.87,2024-09-04,Yes
+1412.0, Ananya Iyer ,male ,33.0,MUMBAI,50346.62,1680.13,2023-11-19,Y
+1074.0, Meera Sharma ,M,40.0,Mumbai,"$30,847.91",1951.92,2023-12-23,Yes
+2164.0,Priya Iyer,male ,41.0,mumbai,84661.59,1009.25,2023-02-13,yes
+1935.0,Vikram Nair,male,48.0,delhi ,40768.87,1637.87,2024-08-06,true
+1500.0,Ananya Verma,F,18.0,Chennai,49477.78,1227.59,16/12/2024,No
+1867.0,Diya Sharma,F,45.0,Bangalore,"$59,609.66",1419.4,2023-08-15,no
+1616.0,Priya Iyer,F,18.0,New Delhi,61387.53,2653.49,2024-01-27,false
+1114.0,Priya Reddy,male,35.0,Chennai,76827.56,1813.24,2023-10-17,Yes
+1417.0,Aarav Iyer,Male,38.0,,109276.73,2687.11,21/03/2024,true
+1601.0,Rohan Iyer,female,42.0,Bengaluru,"$85,937.72",652.45,09/12/2023,No
+1604.0,Meera Sharma,male,18.0,chennai,60552.83,1435.68,2024-03-11,yes
+1089.0,Aarav Nair,male,34.0,delhi ,38552.26,1818.26,10-27-2024,false
+1893.0, Rohan Sharma ,FEMALE,25.0,New Delhi,38201.59,2343.55,03-17-2023,Yes
+2191.0, Ananya Reddy ,female,26.0,Bangalore,"$66,403.21",1046.84,11-22-2024,yes
+1753.0, Ananya Iyer ,FEMALE,24.0,Bangalore,42310.75,2112.28,2024-07-07,no
+1498.0, Ananya Verma ,Male,33.0,MUMBAI,84860.77,1519.38,07-14-2024,Y
+1950.0,Diya Iyer,F,28.0,Chennai,"$82,863.74",1606.5,2024-09-16,Yes
+1044.0,Meera Gupta,FEMALE,39.0,Mumbai,66972.94,974.09,10-09-2023,Yes
+2194.0, Priya Patel ,male,18.0,delhi ,"$51,930.95",1743.76,05-22-2024,No
+1011.0,Rohan Reddy,F,23.0,Bangalore,"$69,195.94",1288.6,11-26-2023,No
+1396.0,Vikram Nair,FEMALE,40.0,Mumbai,40571.29,1950.15,24/03/2023,Y
+1814.0,Diya Nair,Female,26.0,New Delhi,84597.34,16948.71,2024-04-19,Y
+1555.0, Ananya Gupta ,FEMALE,57.0,Mumbai,84330.74,2336.74,2024-06-09,Yes
+1042.0, Sneha Reddy ,FEMALE,43.0,Chennai,"$62,205.67",2673.96,01-04-2023,N
+1167.0,Rohan Gupta,male,,MUMBAI,"$21,312.53",11755.41,2024-06-11,yes
+1416.0,Karthik Reddy,male ,26.0,New Delhi,63434.11,11625.08,10/06/2023,N
+1576.0, Rohan Reddy ,female,19.0,Chennai,"$61,978.94",2165.73,2023-08-30,Yes
+1267.0,Diya Patel,Male,,Chennai,"$70,646.02",3419.78,2023-09-08,false
+1874.0,Priya Sharma,FEMALE,41.0,Mumbai,"$42,482.97",1668.54,30/04/2024,yes
+1426.0,Sneha Gupta,Male,44.0,Chennai,"$70,030.54",2425.08,2024-04-28,N
+1690.0,Vikram Verma,male ,33.0,chennai,"$56,157.26",1410.72,2023-11-30,N
+1544.0,Rohan Iyer,FEMALE,19.0,MUMBAI,97585.56,1475.13,18/09/2023,Y
+2165.0,Priya Patel,FEMALE,39.0,New Delhi,59094.82,1444.49,2023-05-28,Y
+1674.0,Diya Verma,Male,29.0,delhi ,"$36,751.57",2838.86,2023-01-02,No
+1689.0, Sneha Reddy ,male ,36.0,Bengaluru,38791.97,1642.28,2023-05-01,false
+1107.0,Meera Sharma,Female,33.0,chennai,78925.21,2386.9,2023-04-24,No
+1423.0,Karthik Reddy,M,25.0,Mumbai,31248.8,2241.72,2023-11-01,No
+1159.0,Aarav Reddy,male ,47.0,MUMBAI,56168.27,1723.48,2024-11-02,no
+1958.0,Karthik Nair,male,37.0,Bangalore,89042.4,,02/10/2023,yes
+1257.0, Meera Patel ,female,40.0,New Delhi,78351.08,,2023-10-14,No
+1918.0,Vikram Rao,Male,39.0,Bangalore,41992.72,1011.55,2024-07-06,false
+1335.0,Meera Rao,Male,25.0,Delhi,62509.88,858.03,18/04/2023,yes
+1015.0,Sneha Iyer,Female,31.0,New Delhi,35525.49,1220.34,2023-12-03,false
+1977.0,Diya Verma,male,18.0,,70987.75,1644.67,2023-07-03,false
+1324.0,Arjun Iyer,M,20.0,Bangalore,"$71,182.50",2798.17,01/06/2024,Yes
+1768.0, Meera Gupta ,female,29.0,New Delhi,"$42,106.31",757.49,2023-06-24,No
+1607.0, Diya Nair ,F,42.0,Delhi,67527.95,1809.31,2024-09-03,true
+2094.0,Rohan Nair,female,49.0,,"$58,986.37",1793.78,2023-06-14,No
+1855.0,Rohan Gupta,M,50.0,mumbai,53397.77,2092.61,04/01/2023,false
+2105.0,Aarav Rao,Male,18.0,chennai,29061.26,1774.4,2023-01-16,N
+1222.0, Aarav Patel ,Female,31.0,Bengaluru,57749.66,1394.68,2023-04-06,No
+1179.0,Aarav Patel,M,47.0,MUMBAI,"$59,245.53",2191.13,2024-07-06,yes
+1099.0,Rohan Sharma,male ,19.0,MUMBAI,54675.01,1487.38,2023-11-24,N
+1757.0, Rohan Sharma ,M,22.0,New Delhi,88879.43,2978.79,08-28-2023,no
+1521.0, Rohan Gupta ,M,33.0,Bangalore,"$72,033.14",1778.28,21/06/2024,true
+1761.0,Meera Verma,male ,18.0,New Delhi,70276.95,413.19,2024-08-22,Y
+1022.0, Meera Rao ,Male,49.0,mumbai,"$45,894.91",2248.86,2023-08-19,yes
+1356.0,Karthik Rao,F,38.0,New Delhi,77041.07,1779.37,2023-07-27,yes
+1733.0, Karthik Reddy ,Male,22.0,chennai,"$30,698.23",1309.01,2024-06-13,false
+2032.0,Ananya Patel,F,22.0,mumbai,58794.8,1610.75,2023-11-05,Y
+2153.0,Aarav Iyer,male ,27.0,Delhi,"$18,554.98",2944.52,2023-06-14,true
+1611.0,Rohan Iyer,Male,42.0,Mumbai,38178.34,1853.07,23/11/2023,false
+2058.0, Ananya Gupta ,F,26.0,New Delhi,,2309.79,24/05/2023,Yes
+1340.0, Rohan Patel ,F,-5.0,Delhi,26473.71,2507.4,2024-07-10,true
+1431.0,Priya Nair,,30.0,delhi ,52516.64,1697.79,17/03/2023,no
+1846.0,Sneha Iyer,female,22.0,delhi ,"$65,255.54",378.26,2024-07-29,false
+1217.0,Aarav Verma,Female,-5.0,Bangalore,"$56,288.84",940.96,25/05/2024,no
+1203.0,Sneha Rao,male,33.0,mumbai,"$66,929.16",1663.53,2024-01-23,false
+2072.0, Vikram Verma ,FEMALE,21.0,Mumbai,75122.31,1841.15,2024-04-13,Yes
+1999.0,Meera Reddy,male ,39.0,delhi ,26153.02,1207.53,16/01/2023,N
+1093.0,Karthik Reddy,male,27.0,Bengaluru,67606.15,1600.76,2023-04-26,yes
+1864.0,Diya Reddy,Male,29.0,New Delhi,66313.86,1630.48,02-20-2024,N
+1068.0,Sneha Gupta,Female,29.0,Delhi,32268.34,1055.74,2024-01-01,false
+1970.0,Arjun Patel,M,18.0,delhi ,67371.37,1236.84,09-12-2024,N
+1284.0, Karthik Iyer ,female,30.0,Bengaluru,51173.71,2908.2,11-27-2023,true
+1696.0,Arjun Gupta,male,25.0,Delhi,40760.51,1723.3,2023-11-18,true
+1085.0, Arjun Rao ,FEMALE,,chennai,"$28,522.96",1911.4,22/07/2023,true
+1434.0, Ananya Verma ,Female,,Mumbai,"$56,263.88",1744.86,2024-07-23,Y
+1861.0, Priya Iyer ,F,29.0,delhi ,"$83,239.38",1524.58,2024-09-26,true
+1153.0,Aarav Rao,Male,25.0,MUMBAI,78486.75,1782.33,10-07-2023,Yes
+1075.0,Priya Rao,FEMALE,37.0,delhi ,"$46,357.15",1959.99,2024-09-26,no
+1838.0,Karthik Verma,F,30.0,delhi ,27962.11,1488.82,06-07-2023,No
+1789.0,Karthik Sharma,male ,45.0,Chennai,65765.64,2733.55,2023-08-09,no
+1580.0,Sneha Reddy,Female,36.0,Chennai,"$63,464.98",1269.31,11-17-2023,No
+1446.0, Vikram Iyer ,male ,47.0,Bangalore,"$61,089.43",2660.91,06/10/2024,No
+1703.0,Meera Iyer,male,45.0,Delhi,50815.22,1462.19,13/08/2023,Y
+1188.0, Vikram Verma ,Female,60.0,Bengaluru,"$42,197.56",1786.35,04-19-2024,false
+1271.0,Sneha Gupta,,26.0,chennai,72596.66,1573.44,23/03/2024,no
+1236.0,Priya Iyer,FEMALE,42.0,New Delhi,60284.86,1559.85,02/11/2024,false
+1487.0,Sneha Rao,,36.0,chennai,"$99,650.04",2058.47,2024-05-29,no
+1101.0,Ananya Iyer,female,145.0,New Delhi,"$67,200.50",2621.87,2023-06-10,no
+1559.0,Meera Sharma,M,38.0,Delhi,52610.83,1686.06,2023-06-01,Y
+1117.0,Karthik Verma,Female,29.0,New Delhi,"$22,756.22",1872.36,2023-08-10,N
+1637.0, Arjun Rao ,female,18.0,Delhi,"$89,348.98",131.39,08-10-2024,yes
+2118.0, Priya Nair ,Female,34.0,Bengaluru,72942.91,3066.1,07-24-2023,true
+1801.0,Sneha Nair,FEMALE,30.0,chennai,"$45,578.27",2058.66,2024-10-07,no
+1750.0, Diya Nair ,Female,32.0,Delhi,71173.71,1694.55,2024-12-04,N
+1512.0, Diya Sharma ,Male,26.0,Mumbai,"$87,766.59",,2023-05-04,No
+1633.0,Diya Rao,F,31.0,Mumbai,,2029.08,06-24-2024,false
+1849.0,Rohan Iyer,FEMALE,33.0,MUMBAI,66148.81,1399.59,2023-10-10,Yes
+2055.0, Karthik Nair ,F,35.0,Chennai,58177.91,,2024-03-25,N
+1925.0, Diya Reddy ,Female,,mumbai,,1993.99,2023-07-12,false
+1126.0,Vikram Iyer,FEMALE,41.0,mumbai,37595.35,1357.35,2024-11-05,No
+1790.0,Diya Reddy,Female,55.0,,33506.8,2847.97,2023-11-21,no
+1829.0,Karthik Sharma,FEMALE,49.0,New Delhi,74113.77,1569.22,28/04/2024,N
+1116.0,Rohan Iyer,male,34.0,chennai,,1641.16,21/07/2023,no
+1473.0, Diya Verma ,male ,59.0,chennai,"$61,479.05",2088.29,11-03-2024,no
+1740.0, Ananya Patel ,male,21.0,Bengaluru,"$41,458.13",1704.74,09/11/2023,true
+2050.0,Meera Reddy,M,33.0,chennai,80881.63,1279.61,01-14-2024,yes
+1057.0,Priya Iyer,Male,30.0,delhi ,26165.38,923.06,2023-10-26,Y
+1603.0,Sneha Patel,FEMALE,46.0,New Delhi,42917.23,2343.35,2024-06-25,yes
+1786.0,Meera Rao,male ,27.0,Chennai,68476.86,1934.48,07-30-2023,Y
+1830.0, Vikram Sharma ,male,,delhi ,86048.87,2901.95,2023-01-26,true
+1119.0,Meera Rao,male ,35.0,Mumbai,48278.18,1317.29,10-18-2023,N
+1656.0,Ananya Rao,Male,28.0,New Delhi,"$36,905.91",2284.64,2024-03-27,Y
+1978.0,Priya Sharma,Male,34.0,delhi ,"$39,757.88",1108.56,07-23-2024,No
+1998.0, Karthik Nair ,M,18.0,Mumbai,59883.3,1128.7,2024-05-22,No
+1105.0,Arjun Reddy,Female,18.0,New Delhi,56277.68,1312.46,23/02/2023,no
+1635.0, Sneha Reddy ,female,42.0,MUMBAI,54966.12,1783.53,30/07/2023,yes
+1369.0,Diya Nair,F,37.0,Chennai,91014.39,1545.91,2023-09-27,true
+1268.0, Meera Sharma ,F,,Chennai,59934.0,2837.61,21/04/2023,N
+1655.0,Priya Patel,,29.0,Mumbai,82248.79,1234.14,2024-09-06,yes
+1819.0,Diya Iyer,Female,34.0,mumbai,"$95,079.42",1670.41,2023-04-21,N
+1822.0,Priya Verma,male,40.0,,69581.22,1515.24,2023-09-23,Y
+1046.0,Aarav Rao,FEMALE,29.0,chennai,71381.01,1685.18,2023-01-04,yes
+1349.0, Meera Sharma ,F,28.0,Mumbai,53525.21,2308.38,07-12-2024,no
+1773.0, Vikram Reddy ,Male,18.0,delhi ,"$57,741.10",1977.51,23/06/2024,no
+1195.0,Aarav Iyer,female,18.0,Mumbai,50071.37,3042.23,2023-03-05,true
+1102.0,Ananya Gupta,M,34.0,Chennai,56388.57,2500.59,27/09/2023,No
+1004.0,Karthik Iyer,F,32.0,Mumbai,46877.18,1338.82,2024-02-11,Y
+1619.0, Vikram Nair ,F,,Bangalore,66845.34,1192.06,01/02/2024,Y
+1571.0, Aarav Patel ,male,22.0,Bengaluru,61946.01,2482.09,2024-11-10,Yes
+1052.0,Vikram Rao,Female,34.0,mumbai,"$64,883.43",2517.27,18/03/2024,No
+1263.0, Karthik Nair ,male,18.0,delhi ,"$88,458.87",1955.07,22/11/2023,Yes
+2134.0, Sneha Gupta ,male ,26.0,,44462.12,1908.07,2023-04-22,N
+1443.0,Aarav Iyer,M,36.0,Chennai,"$69,113.12",2050.31,2024-02-01,No
+2036.0, Arjun Reddy ,F,22.0,New Delhi,59493.37,1976.18,2023-08-31,true
+1782.0, Sneha Rao ,M,22.0,Delhi,62706.1,1882.77,2023-05-02,No
+1837.0,Priya Iyer,female,40.0,Delhi,78336.72,1376.22,2024-11-25,No
+1919.0, Arjun Sharma ,F,18.0,chennai,84526.29,2668.71,2024-04-16,Yes
+1691.0,Diya Iyer,Female,48.0,Delhi,"$49,020.88",1680.36,2023-11-20,true
+1304.0,Arjun Nair,FEMALE,31.0,chennai,85163.16,665.95,2024-01-19,true
+1341.0,Ananya Patel,male ,44.0,mumbai,51799.17,1458.8,06-20-2024,true
+1940.0, Diya Nair ,female,35.0,,,1349.68,2023-06-16,Y
+1313.0,Arjun Rao,F,53.0,,76862.85,2327.34,26/05/2023,Y
+1149.0, Priya Rao ,female,42.0,delhi ,49847.95,2100.45,05-23-2024,No
+1124.0,Ananya Sharma,male ,,Mumbai,57019.4,1480.42,25/06/2023,false
+2103.0,Priya Iyer,male,45.0,mumbai,18000.0,1729.1,2023-10-06,Y
+1574.0, Rohan Reddy ,Female,47.0,Delhi,"$62,702.81",2107.56,2024-12-15,yes
+1697.0,Ananya Iyer,female,37.0,chennai,50541.75,1895.0,17/02/2023,yes
+1664.0,Aarav Verma,F,35.0,Bangalore,62404.65,1056.78,2024-06-01,false
+1050.0,Sneha Nair,male,28.0,MUMBAI,"$42,744.46",,26/01/2024,false
+1933.0,Diya Reddy,male ,,delhi ,65358.69,1434.94,2023-12-29,N
+1726.0,Meera Verma,F,43.0,MUMBAI,63312.65,1228.57,11/01/2023,yes
+1799.0,Ananya Iyer,FEMALE,34.0,Mumbai,81099.62,1423.14,2024-11-17,No
+1833.0,Aarav Iyer,M,29.0,Bengaluru,53673.58,2616.0,05-01-2024,yes
+1353.0, Ananya Verma ,male ,20.0,delhi ,68003.88,1965.02,2023-07-04,true
+2195.0,Karthik Nair,Male,35.0,mumbai,35333.27,1567.84,2024-10-30,Y
+1142.0,Vikram Reddy,M,18.0,chennai,79411.39,2790.41,04/10/2023,Y
+1470.0,Meera Iyer,male ,45.0,New Delhi,70208.22,1024.38,2023-12-28,Y
+2003.0,Ananya Sharma,female,22.0,Delhi,"$66,711.43",1013.25,2023-01-20,yes
+1653.0,Rohan Rao,FEMALE,61.0,Bangalore,"$67,713.39",1922.39,2024-03-26,true
+1399.0,Karthik Reddy,male,19.0,Chennai,34273.62,1780.46,21/10/2024,Y
+1973.0,Arjun Iyer,male ,19.0,Mumbai,55783.44,1260.88,12/01/2024,No
+1992.0, Priya Gupta ,male,40.0,Bangalore,41272.92,2036.05,03-24-2023,Y
+1320.0,Rohan Sharma,Female,61.0,New Delhi,"$45,525.94",2458.02,18/10/2023,false
+1019.0,Diya Rao,male ,32.0,mumbai,61266.27,1444.03,2023-05-11,false
+1684.0,Vikram Nair,Female,32.0,Delhi,"$48,814.93",1601.38,12-05-2024,no
+1035.0,Ananya Patel,FEMALE,40.0,delhi ,93181.61,2580.0,28/11/2023,no
+1824.0, Aarav Rao ,FEMALE,,MUMBAI,"$53,946.46",2624.41,2023-09-11,no
+1902.0,Ananya Iyer,,53.0,MUMBAI,50991.28,2323.74,2023-05-13,no
+1505.0, Diya Gupta ,Female,30.0,delhi ,105680.02,1343.45,29/08/2024,Yes
+1827.0,Sneha Verma,F,18.0,New Delhi,48851.61,1676.44,2024-04-28,Yes
+2112.0, Sneha Sharma ,F,40.0,Bengaluru,57777.26,1693.65,2024-05-11,N
+1407.0,Meera Iyer,Male,49.0,MUMBAI,"$79,428.42",3349.04,24/09/2023,no
+1817.0,Priya Gupta,Male,35.0,Mumbai,73713.31,1809.36,2023-05-01,false
+1866.0,Rohan Reddy,female,21.0,Bengaluru,54564.45,1870.84,2024-10-24,true
+1537.0,Rohan Rao,F,36.0,Delhi,"$75,557.82",1087.24,2024-03-07,No
+1758.0,Ananya Reddy,Female,30.0,mumbai,"$53,616.54",1648.4,29/04/2024,Y
+2111.0, Priya Reddy ,Male,30.0,,,1571.21,03-08-2023,no
+1968.0,Meera Sharma,F,29.0,Mumbai,65822.6,1100.75,13/07/2023,yes
+1038.0,Karthik Sharma,female,34.0,New Delhi,40101.92,1433.89,2024-01-10,No
+1175.0, Ananya Patel ,male,49.0,Bangalore,57740.14,745.94,2024-12-17,Yes
+1245.0,Meera Reddy,M,40.0,Bengaluru,84449.81,3593.84,02-25-2024,No
+1810.0,Meera Iyer,male ,35.0,MUMBAI,"$39,477.70",1794.16,2024-04-25,Yes
+1950.0,Diya Iyer,F,28.0,Chennai,"$82,863.74",1606.5,2024-09-16,Yes
+2033.0,Rohan Verma,female,,,"$81,497.29",2219.46,2024-06-16,true
+1784.0,Rohan Rao,female,33.0,mumbai,"$44,370.90",1013.82,2024-07-28,Y
+1598.0,Diya Rao,Female,53.0,Bangalore,"$70,645.54",1293.6,2023-11-25,true
+1489.0,Priya Sharma,M,35.0,Bangalore,45201.94,1575.67,11-23-2024,no
+1154.0,Ananya Rao,Male,39.0,mumbai,"$55,228.18",1535.59,2024-09-19,false
+1638.0,Aarav Patel,Female,40.0,mumbai,"$54,589.83",695.94,09-19-2024,true
+1662.0,Priya Sharma,FEMALE,24.0,Delhi,57052.63,2333.37,2023-03-07,true
+1853.0,Karthik Verma,male,31.0,Mumbai,44453.92,1604.56,2024-07-17,true
+1287.0,Aarav Verma,male ,32.0,New Delhi,80821.52,1313.49,2023-12-24,No
+1625.0, Ananya Rao ,F,18.0,chennai,70193.65,1984.52,2023-07-29,Y
+2169.0,Karthik Sharma,Female,26.0,Chennai,,1548.19,2023-12-03,yes
+1685.0,Rohan Verma,Male,28.0,New Delhi,43065.3,,2023-02-26,N
+2143.0,Karthik Verma,female,28.0,Chennai,102487.63,2107.91,01/04/2023,yes
+1946.0,Arjun Patel,female,36.0,Bengaluru,"$61,770.39",1497.34,2024-11-13,Yes
+1569.0,Aarav Reddy,Female,46.0,Mumbai,76770.79,2626.27,2023-09-13,Y
+2186.0, Arjun Sharma ,M,30.0,MUMBAI,58879.4,3159.15,2023-08-18,Y
+1734.0,Ananya Patel,female,30.0,Bangalore,93030.09,2260.53,2023-12-28,false
+1792.0,Diya Verma,M,30.0,New Delhi,43204.0,1897.18,09-17-2023,Y
+1017.0,Rohan Rao,FEMALE,22.0,Delhi,31855.71,1548.49,27/03/2023,Yes
+1127.0, Diya Verma ,Male,35.0,MUMBAI,63421.8,2552.88,2023-08-23,Yes
+1322.0,Diya Rao,Male,27.0,MUMBAI,76151.59,2455.11,2023-08-26,N
+1255.0,Vikram Verma,male ,45.0,Chennai,,2055.84,2024-02-08,Yes
+2187.0,Arjun Reddy,male ,41.0,,65348.31,2527.5,2024-02-02,yes
+1927.0,Ananya Verma,FEMALE,35.0,Bengaluru,38724.5,1209.37,2023-11-07,false
+1676.0, Priya Rao ,female,27.0,Mumbai,"$36,762.27",1384.77,2023-06-28,Yes
+1190.0,Sneha Nair,Male,26.0,New Delhi,56949.19,919.58,2024-10-22,Y
+1115.0,Priya Rao,FEMALE,29.0,Bangalore,75612.47,2084.88,2024-09-30,yes
+1523.0,Rohan Reddy,M,21.0,delhi ,"$61,245.48",1891.82,2024-02-28,Yes
+1964.0,Rohan Sharma,FEMALE,33.0,Bangalore,"$106,557.53",1729.25,2023-02-24,N
+1606.0,Karthik Nair,FEMALE,35.0,Delhi,,1649.17,2024-10-21,Y
+1180.0,Karthik Patel,Female,28.0,Bengaluru,37044.04,975.82,15/01/2024,No
+1301.0, Sneha Patel ,Female,22.0,delhi ,,1634.62,03/07/2023,false
+1496.0,Diya Rao,Female,30.0,Mumbai,72998.04,11102.74,2024-06-20,No
+1348.0, Ananya Nair ,male,47.0,New Delhi,"$46,570.82",,2023-04-29,Y
+2075.0,Ananya Sharma,FEMALE,40.0,MUMBAI,63818.23,1911.95,01/04/2023,N
+1036.0, Karthik Rao ,female,26.0,Bengaluru,79812.51,1119.45,03-06-2024,Yes
+1744.0, Aarav Reddy ,female,50.0,Mumbai,,1565.87,2024-07-03,no
+1596.0,Karthik Iyer,male,46.0,mumbai,50852.29,2215.99,2024-01-08,no
+2030.0,Karthik Nair,Female,19.0,Chennai,18000.0,1806.51,18/01/2023,no
+1517.0,Meera Reddy,Female,38.0,New Delhi,,,2024-07-11,true
+1372.0, Vikram Gupta ,FEMALE,22.0,Mumbai,58091.41,2021.95,09-25-2023,yes
+1045.0, Arjun Nair ,male,26.0,Chennai,"$64,488.35",2321.28,2024-05-05,true
+1476.0, Rohan Nair ,female,34.0,New Delhi,67411.07,2193.4,17/06/2023,false
+1157.0, Priya Verma ,FEMALE,30.0,Bangalore,59036.28,763.7,2023-05-21,No
+2087.0,Rohan Gupta,male,36.0,New Delhi,"$62,981.24",2142.47,25/06/2024,Yes
+1171.0,Vikram Rao,male,55.0,delhi ,64382.24,1892.11,2023-01-11,true
+1016.0, Ananya Reddy ,FEMALE,18.0,Mumbai,"$66,818.81",1345.98,2024-01-28,false
+1511.0,Rohan Verma,M,42.0,delhi ,42987.59,2047.38,2023-05-09,Y
+1048.0,Arjun Sharma,male,32.0,Mumbai,86364.55,1907.12,2023-03-03,Y
+1191.0,Aarav Verma,FEMALE,36.0,MUMBAI,59454.88,,16/09/2024,N
+1546.0,Sneha Verma,male,27.0,MUMBAI,"$75,645.44",1446.74,08/12/2023,N
+1515.0,Arjun Iyer,M,51.0,Bengaluru,"$68,474.81",2136.68,2024-04-06,yes
+1658.0, Priya Rao ,Female,38.0,mumbai,68150.44,1612.75,2023-08-14,Y
+2048.0, Diya Nair ,F,18.0,Bangalore,58902.03,1063.09,03-15-2024,N
+1828.0,Ananya Iyer,FEMALE,20.0,Bangalore,58943.29,1269.05,09/12/2024,no
+2043.0,Arjun Sharma,male,18.0,delhi ,"$70,448.14",1853.98,12/03/2024,yes
+1480.0, Ananya Rao ,Male,25.0,Bengaluru,"$65,998.38",1833.29,08/06/2024,N
+1959.0, Ananya Iyer ,Male,35.0,mumbai,65496.54,,2024-07-18,true
+2171.0,Rohan Sharma,male,25.0,delhi ,46623.79,1940.35,2024-03-03,no
+1283.0,Aarav Sharma,F,40.0,MUMBAI,66480.44,2475.37,20/09/2024,no
+2069.0,Aarav Sharma,male,35.0,New Delhi,,961.07,2023-12-24,N
+1797.0,Ananya Iyer,Male,46.0,,,3101.32,2023-04-24,Yes
+2150.0,Diya Rao,female,31.0,New Delhi,"$53,559.81",2109.65,2024-04-20,No
+1225.0,Aarav Rao,M,19.0,Bangalore,69033.05,2188.1,22/08/2023,true
+1026.0,Diya Nair,male,,Delhi,51367.27,2045.68,22/04/2024,no
+1282.0,Ananya Gupta,male ,26.0,Delhi,75787.2,1377.57,2024-02-01,Y
+2192.0, Rohan Nair ,female,22.0,delhi ,,1259.81,2024-08-01,no
+1437.0,Diya Verma,male,18.0,mumbai,"$42,334.02",2108.77,2024-04-25,N
+1820.0,Meera Iyer,F,19.0,Bengaluru,"$69,685.09",2412.0,20/12/2024,yes
+1364.0,Meera Gupta,Female,47.0,mumbai,102213.68,2471.14,08/01/2023,Yes
+1229.0,Arjun Rao,male ,,MUMBAI,"$35,507.38",2200.4,2023-10-25,yes
+1037.0,Meera Nair,FEMALE,42.0,chennai,33703.28,1808.49,22/11/2024,true
+1669.0,Vikram Gupta,M,145.0,chennai,63048.76,1935.41,2024-09-25,true
+1749.0,Sneha Gupta,M,33.0,Mumbai,81875.3,1484.13,28/05/2024,N
+1344.0,Karthik Gupta,M,24.0,chennai,"$60,704.03",2631.02,2023-12-09,Y
+1374.0,Meera Rao,male,,Delhi,43838.61,1574.78,2024-11-06,N
+1469.0, Arjun Patel ,male,18.0,,54873.48,2751.8,2024-03-10,no
+1882.0,Arjun Reddy,male,,New Delhi,"$45,828.07",2744.37,2023-08-29,No
+2163.0,Ananya Patel,Female,43.0,Chennai,79942.27,1687.85,02-20-2023,yes
+1109.0, Sneha Patel ,male ,49.0,delhi ,,3240.61,08/02/2023,No
+1687.0,Diya Patel,Female,42.0,New Delhi,67220.9,1899.29,2024-04-15,No
+1032.0,Meera Iyer,F,18.0,Bengaluru,"$78,693.89",2131.74,22/06/2023,true
+1639.0,Arjun Sharma,F,18.0,Delhi,"$62,795.42",2093.92,2024-07-20,yes
+2078.0,Aarav Sharma,F,34.0,Delhi,50607.9,1503.99,2023-10-16,no
+1194.0,Meera Gupta,male,41.0,MUMBAI,"$59,962.97",1222.14,05-03-2023,yes
+2147.0, Karthik Nair ,Female,45.0,Bengaluru,75684.9,2325.76,2024-04-30,false
+2155.0,Priya Iyer,M,55.0,Bangalore,62134.63,1265.55,2023-03-10,yes
+1895.0,Rohan Patel,F,18.0,chennai,42234.16,1553.67,2024-02-06,yes
+1503.0,Sneha Iyer,male ,34.0,,"$48,164.43",1696.93,2024-01-09,yes
+1915.0,Vikram Gupta,Female,29.0,Chennai,"$83,870.07",4200.0,2023-03-20,N
+2040.0,Sneha Patel,F,23.0,Delhi,82631.41,100.0,2024-11-16,true
+1677.0,Priya Iyer,male,32.0,Chennai,53334.08,1962.2,2023-07-18,yes
+2185.0,Sneha Rao,FEMALE,46.0,delhi ,86928.32,1595.27,2023-01-22,Yes
+1800.0,Karthik Reddy,FEMALE,33.0,,69389.93,1988.64,2024-12-01,no
+1579.0, Karthik Verma ,Male,41.0,Bengaluru,65082.33,967.97,2024-09-12,true
+1160.0,Arjun Sharma,Male,39.0,New Delhi,54460.72,3232.43,04-14-2024,yes
+2179.0,Arjun Verma,female,26.0,MUMBAI,29224.41,,09/01/2024,true
+1680.0,Ananya Reddy,male ,34.0,Chennai,46382.77,1242.79,2023-01-05,N
+1956.0,Meera Nair,Female,30.0,New Delhi,67939.92,2310.91,2023-09-05,N
+1821.0,Rohan Iyer,FEMALE,30.0,Chennai,"$92,138.47",,03-12-2023,N
+2057.0,Diya Patel,Male,28.0,chennai,55601.6,1497.39,2023-11-24,yes
+1877.0,Rohan Iyer,female,33.0,MUMBAI,,1674.52,09-26-2024,false
+1913.0,Meera Iyer,M,41.0,Chennai,37123.61,1972.34,20/08/2023,No
+1152.0,Vikram Reddy,male ,63.0,New Delhi,"$58,151.52",1355.31,2023-04-07,false
+2138.0,Meera Reddy,M,37.0,mumbai,30479.91,1154.15,22/01/2024,no
+1509.0,Priya Gupta,M,42.0,,"$49,381.27",2842.97,07/11/2023,Y
+2065.0,Arjun Sharma,FEMALE,21.0,New Delhi,38633.14,,2024-10-02,true
+1103.0, Diya Nair ,M,32.0,mumbai,"$90,588.97",1464.23,10-22-2023,true
+1586.0,Rohan Rao,M,33.0,MUMBAI,"$115,932.30",1182.12,2024-11-20,N
+2101.0, Sneha Gupta ,male,20.0,New Delhi,"$65,850.36",683.55,06/01/2024,Y
+1053.0, Vikram Sharma ,female,18.0,Delhi,41887.09,1565.62,2023-08-04,no
+1151.0,Meera Nair,male ,42.0,MUMBAI,28196.2,1183.65,2024-01-04,Yes
+1403.0,Rohan Verma,male,32.0,Bangalore,"$86,863.02",2889.49,2024-07-03,Y
+1207.0,Sneha Iyer,female,51.0,Mumbai,46230.02,1709.6,2024-02-23,no
+2177.0,Rohan Rao,Male,18.0,mumbai,"$31,079.56",1647.62,03/11/2023,yes
+1008.0,Rohan Patel,female,19.0,delhi ,41600.83,1279.94,2024-09-08,true
+2014.0,Sneha Sharma,M,21.0,chennai,"$41,874.49",2870.35,04/10/2023,no
+1452.0,Priya Reddy,F,26.0,delhi ,"$39,440.51",2006.99,2023-05-25,false
+1253.0,Rohan Verma,female,33.0,,"$60,376.54",1290.45,07-18-2023,Y
+1896.0,Sneha Rao,F,24.0,Chennai,31850.97,1631.57,2023-08-30,yes
+2089.0, Diya Rao ,FEMALE,,Delhi,"$62,205.05",1626.62,08-27-2023,N
+1880.0,Arjun Nair,male ,36.0,Delhi,58584.61,1735.45,06/05/2024,No
+2175.0,Vikram Sharma,male,38.0,delhi ,63238.47,2342.61,13/10/2024,N
+1623.0,Karthik Gupta,Male,38.0,chennai,"$69,242.58",,2023-07-12,No
+1345.0,Diya Reddy,male,39.0,Bengaluru,78001.7,17417.32,2023-02-14,N
+2070.0, Vikram Reddy ,Male,22.0,Bengaluru,65036.02,2553.21,2023-06-26,Yes
+1262.0,Vikram Gupta,,38.0,Chennai,"$102,218.95",1682.35,2023-07-10,Y
+1150.0,Karthik Rao,female,25.0,chennai,"$51,906.43",1836.21,2024-07-23,yes
+1472.0,Vikram Verma,F,22.0,chennai,52804.21,2104.16,01-01-2024,Yes
+1640.0,Meera Rao,Female,30.0,Bangalore,62132.93,1954.62,12/03/2024,no
+1362.0, Ananya Iyer ,F,29.0,New Delhi,,2571.37,2023-10-27,Yes
+2172.0,Sneha Verma,male ,38.0,delhi ,48485.63,1000.29,2023-01-06,no
+1550.0,Diya Verma,F,31.0,delhi ,33272.77,2219.08,2024-07-29,yes
+1928.0,Karthik Reddy,F,30.0,Bengaluru,"$41,774.80",1897.0,07/05/2024,Y
+1488.0, Diya Reddy ,female,33.0,MUMBAI,"$61,052.98",2230.09,08/04/2024,No
+2122.0,Meera Patel,male,35.0,New Delhi,"$34,319.00",2249.75,25/08/2024,no
+1146.0,Priya Iyer,male,36.0,,38124.87,1835.6,2024-12-12,true
+1402.0, Aarav Nair ,Male,44.0,Bengaluru,57451.0,1718.84,28/05/2024,true
+1954.0, Priya Nair ,Female,42.0,Mumbai,"$42,033.34",2455.73,28/11/2024,N
+2167.0,Arjun Nair,Female,30.0,Mumbai,"$48,409.47",1745.02,17/04/2024,Y
+1659.0,Karthik Nair,Male,61.0,Bangalore,54958.44,1516.0,08/09/2023,no
+1463.0, Rohan Sharma ,male ,18.0,Bengaluru,"$71,906.21",2356.98,2024-10-11,yes
+1186.0,Ananya Gupta,Female,28.0,Chennai,,924.89,2023-08-11,true
+1608.0,Ananya Sharma,Female,30.0,Bangalore,,2465.34,2023-04-25,Y
+1143.0,Priya Gupta,FEMALE,53.0,delhi ,53319.82,2469.59,2024-11-28,Y
+1751.0,Ananya Gupta,FEMALE,34.0,Bangalore,"$58,737.98",1650.58,07-03-2024,yes
+1981.0,Aarav Iyer,FEMALE,30.0,MUMBAI,37641.16,1987.16,19/01/2024,yes
+1197.0,Arjun Iyer,FEMALE,35.0,Chennai,55004.6,2765.98,2024-07-29,Yes
+1883.0,Rohan Sharma,F,43.0,New Delhi,,2093.06,2024-11-15,no
+1279.0, Karthik Rao ,male ,29.0,Mumbai,85805.08,2260.41,07-09-2024,false
+1293.0,Meera Nair,F,37.0,Mumbai,73235.32,1333.38,2023-02-18,No
+2108.0,Ananya Reddy,female,37.0,Delhi,"$35,558.01",,2023-08-17,N
+1400.0,Arjun Gupta,male ,44.0,MUMBAI,55971.22,2385.12,17/04/2023,N
+1122.0, Meera Sharma ,Female,,New Delhi,41936.89,1707.84,2023-11-21,no
+1202.0,Vikram Verma,male,18.0,New Delhi,"$44,298.51",2276.41,02-06-2024,yes
+1835.0,Karthik Sharma,F,31.0,mumbai,"$60,750.33",1358.31,04-20-2024,false
+1246.0, Sneha Sharma ,F,20.0,mumbai,68030.76,1882.05,2023-12-10,Y
+2182.0, Vikram Reddy ,female,39.0,Bengaluru,52883.41,2495.0,2024-09-12,Y
+2170.0,Sneha Gupta,Female,27.0,Bengaluru,57967.09,441.25,11-03-2023,Yes
+1384.0,Meera Reddy,Female,24.0,Delhi,57315.88,697.89,11-05-2023,N
+1854.0,Vikram Verma,FEMALE,42.0,Bengaluru,70479.21,2020.93,2023-01-26,false
+1219.0,Rohan Sharma,M,51.0,Mumbai,61400.69,1129.6,19/07/2024,N
+1641.0, Sneha Reddy ,FEMALE,37.0,Chennai,"$58,648.92",1449.01,24/09/2024,no
+1001.0,Karthik Nair,male,24.0,Mumbai,"$77,829.16",2332.23,16/07/2024,no
+1112.0,Aarav Iyer,F,36.0,MUMBAI,75240.5,,2024-02-25,false
+1698.0,Diya Reddy,Female,56.0,Mumbai,85870.32,704.8,27/09/2023,yes
+1951.0,Diya Patel,female,33.0,mumbai,76211.29,2277.95,24/08/2024,yes
+2120.0,Vikram Gupta,male ,26.0,MUMBAI,,2124.85,27/10/2023,Yes
+1441.0,Aarav Iyer,M,41.0,mumbai,73925.47,906.17,2023-06-24,yes
+1663.0,Karthik Sharma,FEMALE,39.0,Delhi,51064.48,827.58,03-20-2024,true
+2137.0,Arjun Nair,Male,38.0,MUMBAI,"$45,841.27",2277.22,13/09/2023,N
+1317.0, Karthik Nair ,male,23.0,chennai,"$46,600.52",1917.4,2024-06-24,Yes
+1648.0,Diya Verma,Male,19.0,New Delhi,"$23,163.97",1870.04,05/06/2023,yes
+1709.0,Diya Rao,male,30.0,chennai,50328.47,1881.96,2023-07-24,No
+1972.0,Sneha Rao,FEMALE,35.0,Delhi,56881.67,2099.08,01-19-2023,false
+1627.0, Arjun Iyer ,female,20.0,Chennai,"$60,827.09",2885.57,2024-08-27,No
+1632.0,Arjun Nair,male ,42.0,Delhi,"$58,626.81",1234.63,11/07/2024,Y
+1240.0,Ananya Verma,female,34.0,delhi ,47435.73,1891.96,2023-09-27,No
+2148.0, Ananya Sharma ,FEMALE,24.0,New Delhi,49076.71,1816.95,2024-11-30,N
+1795.0,Karthik Sharma,Male,42.0,Chennai,62753.38,2774.77,2024-09-22,yes
+1645.0,Rohan Sharma,male ,40.0,Bangalore,"$62,365.54",1233.14,2024-03-17,false
+2012.0, Diya Reddy ,male,18.0,New Delhi,24793.75,2493.55,20/07/2023,false
+1556.0,Diya Patel,male,22.0,MUMBAI,"$83,542.70",1913.43,07-06-2024,yes
+1681.0,Vikram Gupta,Female,32.0,MUMBAI,73044.54,1021.43,2023-10-12,false
+1577.0, Aarav Rao ,FEMALE,51.0,Mumbai,80762.4,1765.97,2023-02-08,false
+2109.0, Meera Iyer ,Male,18.0,Delhi,64117.94,2197.38,25/11/2024,N
+1524.0,Diya Sharma,M,22.0,mumbai,30321.64,879.62,2024-10-23,No
+2059.0,Priya Patel,female,32.0,Bangalore,97662.74,2005.75,06/08/2024,yes
+1540.0,Rohan Sharma,male,54.0,chennai,55870.89,,12/01/2024,no
+1748.0,Sneha Verma,female,40.0,MUMBAI,50688.12,300.04,2023-12-28,Yes
+2151.0,Aarav Patel,Female,28.0,Bangalore,77948.92,1105.52,03/08/2023,Y
+1484.0, Meera Gupta ,F,23.0,mumbai,,275.69,2024-01-04,no
+1095.0,Meera Verma,,38.0,Mumbai,90105.89,1150.78,07-14-2024,yes
+2020.0,Aarav Patel,female,26.0,New Delhi,69118.16,2276.88,2024-02-08,No
+1563.0, Ananya Rao ,female,35.0,Bangalore,72109.91,2548.59,2023-06-16,true
+1742.0,Priya Patel,FEMALE,26.0,Mumbai,63160.44,2239.45,2023-01-21,no
+1863.0,Karthik Nair,M,30.0,delhi ,"$80,505.22",706.41,2024-05-24,false
+1891.0, Meera Gupta ,male,39.0,delhi ,47370.55,2320.61,2024-07-28,false
+2038.0, Karthik Nair ,F,31.0,Chennai,"$77,775.29",1512.66,2023-08-07,N
+1206.0,Meera Iyer,FEMALE,39.0,MUMBAI,57305.09,,2023-10-17,Y
+1392.0,Ananya Reddy,M,48.0,Mumbai,27872.27,2731.07,2024-04-10,true
+1794.0, Sneha Nair ,male ,35.0,MUMBAI,50091.58,2766.26,10-08-2023,N
+1870.0, Priya Reddy ,F,21.0,New Delhi,75354.74,2357.18,2024-04-17,N
+1397.0,Arjun Patel,Female,18.0,Bengaluru,"$50,738.77",2516.95,02-13-2024,Y
+1766.0,Vikram Rao,Female,54.0,Bangalore,61141.8,2946.42,2024-11-06,true
+2141.0, Sneha Rao ,male ,27.0,Mumbai,45740.06,1213.69,11-19-2023,No
+2028.0,Diya Gupta,M,29.0,chennai,"$61,144.69",2752.24,07-11-2024,true
+1642.0, Sneha Reddy ,M,28.0,Delhi,32375.58,2087.39,2024-03-10,No
+1612.0,Rohan Gupta,F,42.0,mumbai,"$85,169.06",16534.95,02-21-2024,No
+1960.0,Diya Nair,male,37.0,Bengaluru,98972.01,2134.11,2023-06-16,Y
+1725.0,Karthik Reddy,female,34.0,Delhi,37131.57,1737.64,2023-07-31,No
+1683.0, Karthik Rao ,male,57.0,delhi ,"$60,886.10",1016.48,16/07/2024,No
+1098.0,Rohan Verma,male ,38.0,Delhi,"$27,134.60",2263.28,2024-06-07,Y
+1804.0, Meera Reddy ,female,31.0,Chennai,59525.95,2109.44,08/05/2023,yes
+1406.0,Rohan Sharma,male,33.0,chennai,86251.82,2966.61,2023-08-03,No
+1502.0, Sneha Nair ,F,37.0,MUMBAI,23151.51,1826.96,2023-04-01,Yes
+2071.0,Sneha Nair,female,31.0,delhi ,,1823.57,11-01-2023,true
+2056.0,Karthik Nair,Female,51.0,MUMBAI,,1612.72,2023-01-08,N
+1929.0,Priya Sharma,FEMALE,19.0,delhi ,69350.33,1168.2,2023-05-10,N
+1779.0, Vikram Sharma ,M,18.0,mumbai,57845.49,,2023-08-09,Yes
+1200.0,Sneha Nair,female,20.0,Mumbai,77158.29,15685.97,2024-08-22,true
+1134.0,Priya Gupta,Male,35.0,Delhi,"$68,591.77",2108.83,2023-04-27,Yes
+2051.0,Aarav Sharma,Male,34.0,delhi ,"$59,668.45",1754.71,2024-11-21,true
+1040.0,Priya Iyer,M,43.0,Bangalore,"$51,723.01",2354.53,06-09-2024,Y
+2017.0,Sneha Sharma,FEMALE,35.0,Bangalore,41873.25,1912.48,07-26-2024,yes
+1230.0,Karthik Reddy,M,29.0,delhi ,"$64,047.47",2306.84,2024-05-29,Y
+1378.0,Vikram Iyer,Male,42.0,Chennai,35571.25,1705.93,2023-03-21,false
+1288.0, Diya Gupta ,F,42.0,Mumbai,61179.95,,15/03/2023,Y
+1418.0,Meera Verma,F,26.0,Mumbai,"$59,018.29",1191.53,2023-05-21,yes
+1391.0,Arjun Iyer,,23.0,New Delhi,57900.22,2328.77,2024-01-25,No
+1592.0,Meera Patel,Female,31.0,Delhi,46113.54,2058.22,07-26-2024,true
+2086.0,Rohan Verma,male,42.0,delhi ,90259.92,,2024-08-07,no
+1647.0,Karthik Iyer,F,35.0,chennai,,1860.39,2023-12-05,N
+2152.0,Vikram Sharma,,18.0,Delhi,48206.58,2177.2,2024-11-13,no
+1520.0, Meera Gupta ,M,30.0,New Delhi,75628.13,2388.6,2023-11-10,no
+1064.0, Meera Sharma ,M,28.0,Delhi,"$46,001.65",1806.18,19/12/2024,yes
+1014.0,Ananya Rao,female,43.0,New Delhi,68423.68,2757.25,2023-05-07,Y
+2064.0,Arjun Gupta,Female,39.0,delhi ,47117.58,1647.99,2024-09-25,No
+1492.0,Ananya Iyer,Female,31.0,Bengaluru,"$41,337.75",1905.14,2024-04-28,No
+1379.0, Meera Patel ,female,43.0,chennai,"$47,497.07",1636.0,2024-10-10,Y
+1187.0,Ananya Nair,male ,48.0,Mumbai,71653.35,1610.91,2023-07-02,N
+1763.0,Sneha Sharma,F,50.0,Mumbai,47992.86,2767.74,02-21-2023,Y
+1216.0,Ananya Sharma,female,28.0,chennai,69838.25,1366.13,2023-05-18,no
+1791.0, Diya Patel ,female,42.0,MUMBAI,50066.61,1097.92,2024-04-18,no
+2076.0, Arjun Rao ,female,44.0,Bengaluru,60578.46,1537.38,2024-10-20,No
+1878.0,Rohan Iyer,male,27.0,MUMBAI,70624.24,2728.75,2023-11-03,Y
+1337.0,Karthik Gupta,Female,59.0,New Delhi,"$60,384.85",2808.04,16/08/2024,no
+1719.0, Sneha Reddy ,M,34.0,Mumbai,68894.24,1343.55,03/04/2024,false
+1295.0,Ananya Verma,Female,23.0,MUMBAI,58463.03,2362.85,2024-06-16,No
+2016.0, Karthik Patel ,F,18.0,Mumbai,53929.58,2733.99,2024-11-28,false
+1455.0,Arjun Verma,male,23.0,Mumbai,50411.17,2243.52,2024-03-04,no
+1815.0,Diya Gupta,male,34.0,New Delhi,"$52,561.22",1344.72,15/01/2024,Yes
+1269.0,Priya Sharma,female,30.0,mumbai,76226.13,899.62,04/12/2023,N
+1995.0,Karthik Gupta,FEMALE,,delhi ,82399.64,2881.75,2023-06-09,Y
+1201.0,Vikram Rao,F,52.0,mumbai,82151.01,2034.09,2024-10-31,Yes
+1161.0,Ananya Patel,F,44.0,mumbai,62504.4,1715.32,2023-03-31,N
+1729.0,Diya Nair,M,46.0,New Delhi,"$76,104.89",2730.07,2024-01-28,no
+1401.0,Ananya Reddy,Male,26.0,delhi ,"$90,898.70",2500.35,2024-01-08,true
+1702.0, Karthik Rao ,FEMALE,35.0,chennai,88827.95,1334.55,2023-04-09,Y
+2129.0,Priya Nair,M,28.0,Bangalore,74534.66,1461.2,2023-03-16,Y
+1565.0,Aarav Verma,M,38.0,mumbai,81394.61,1637.18,2024-11-14,No
+2021.0,Priya Reddy,FEMALE,53.0,,36134.55,2699.58,08/01/2023,yes
+2025.0, Ananya Rao ,Female,18.0,mumbai,70856.11,2507.08,2023-02-20,true
+2104.0, Aarav Reddy ,Female,18.0,MUMBAI,,2583.29,2023-12-05,false
+1205.0,Rohan Iyer,female,44.0,Bangalore,26849.32,626.22,2024-06-06,false
+1034.0,Priya Patel,F,37.0,MUMBAI,93092.3,899.01,2023-12-30,Y
+1775.0,Vikram Reddy,female,18.0,Mumbai,18000.0,2638.9,2024-10-28,Y
+1508.0,Meera Iyer,M,37.0,chennai,"$37,285.09",1553.31,08/04/2024,true
+1570.0,Karthik Reddy,F,,MUMBAI,"$62,099.56",1338.93,16/03/2024,Yes
+1091.0,Rohan Verma,Female,44.0,Bangalore,81066.03,2486.02,27/08/2024,N
+1897.0,Karthik Rao,male ,18.0,Mumbai,78167.09,1398.26,2023-06-03,true
+1564.0,Arjun Gupta,,38.0,Delhi,"$69,019.28",2020.89,2024-05-09,false
+1776.0, Rohan Verma ,F,29.0,mumbai,62205.64,1225.64,2023-07-12,Yes
+1241.0, Meera Rao ,female,35.0,delhi ,104081.21,1615.62,24/12/2023,yes
+1013.0, Ananya Gupta ,Female,28.0,Bangalore,66188.17,1863.55,11/04/2023,Yes
+1315.0,Vikram Verma,FEMALE,35.0,MUMBAI,62194.44,1815.01,19/07/2023,false
+1600.0,Arjun Gupta,male,30.0,Mumbai,86317.84,2292.1,2023-12-31,yes
+1387.0,Vikram Nair,M,32.0,delhi ,81157.62,1243.37,18/06/2024,false
+1166.0, Sneha Verma ,F,,Delhi,"$79,793.96",1874.96,2023-02-02,yes
+1840.0,Karthik Gupta,FEMALE,36.0,Delhi,65720.42,953.29,2023-03-13,Y
+1020.0,Priya Nair,M,35.0,Chennai,59864.51,2027.21,05/12/2023,Yes
+1646.0,Arjun Nair,Male,,Bengaluru,68891.22,3443.6,2024-09-01,true
+2154.0,Diya Rao,male ,18.0,Bangalore,"$59,005.05",2074.94,2023-10-22,N
+1831.0, Aarav Reddy ,M,34.0,Bangalore,72012.3,698.42,2024-07-05,false
+1562.0,Sneha Sharma,male ,21.0,Mumbai,,2060.55,2023-01-13,no
+1849.0,Rohan Iyer,FEMALE,33.0,MUMBAI,66148.81,1399.59,2023-10-10,Yes
+1686.0, Ananya Verma ,Female,39.0,New Delhi,"$91,571.27",2069.33,23/04/2024,No
+1957.0, Meera Nair ,F,31.0,Mumbai,74869.13,2225.68,2024-03-12,true
+1189.0,Arjun Patel,M,26.0,MUMBAI,60392.23,859.21,2023-12-12,no
+1975.0,Priya Reddy,F,42.0,chennai,51695.44,1115.49,2024-09-03,yes
+1699.0,Sneha Verma,M,25.0,New Delhi,62614.84,233.43,2024-08-31,yes
+1510.0,Rohan Rao,male ,47.0,delhi ,48523.6,1906.6,07-23-2023,Yes
+2082.0, Arjun Sharma ,Female,29.0,Delhi,"$86,031.46",,22/05/2023,true
+1474.0,Arjun Patel,female,40.0,,43940.29,2642.07,2024-01-08,no
+1856.0,Aarav Gupta,M,26.0,Bangalore,"$66,792.01",2634.89,2024-01-17,false
+1747.0,Priya Rao,male ,47.0,Mumbai,,1660.48,2023-01-29,no
+1252.0,Vikram Iyer,F,40.0,Delhi,"$101,345.55",2021.92,2023-12-18,yes
+1021.0, Diya Iyer ,male,36.0,Delhi,39959.56,1001.74,23/01/2023,no
+1459.0,Vikram Iyer,M,32.0,delhi ,66408.91,2509.38,2024-05-04,true
+2184.0, Arjun Reddy ,F,28.0,chennai,"$79,413.93",2021.46,2023-03-31,false
+1276.0,Ananya Iyer,Female,32.0,mumbai,63262.04,2204.13,2024-12-14,Yes
+1955.0, Priya Iyer ,Female,42.0,Mumbai,87123.9,2301.4,2023-06-05,no
+1170.0,Priya Reddy,Female,21.0,Bangalore,51806.69,1462.75,2023-09-02,yes
+1385.0,Rohan Rao,Male,20.0,chennai,74773.91,9800.69,2024-07-23,true
+1805.0,Karthik Sharma,Male,36.0,Bengaluru,35105.2,1778.86,01-22-2024,false
+1343.0, Priya Sharma ,male ,,MUMBAI,"$60,202.98",2204.55,22/02/2024,Y
+1769.0,Ananya Iyer,male,26.0,,63173.04,3040.96,06/08/2024,false
+1130.0, Sneha Reddy ,male,18.0,mumbai,25972.18,1513.23,2024-04-12,yes
+1871.0,Priya Patel,Male,31.0,Bangalore,"$18,418.80",1662.81,16/10/2024,false
+2123.0,Karthik Nair,M,-5.0,delhi ,35806.45,2202.75,2024-06-13,N
+1087.0,Aarav Nair,Male,47.0,Bangalore,73436.68,2308.81,2024-08-15,yes
+1330.0,Karthik Patel,M,44.0,chennai,49004.1,1989.06,29/05/2023,no
+1466.0, Aarav Gupta ,male,23.0,delhi ,68420.83,2313.05,2023-08-10,true
+1121.0,Diya Nair,FEMALE,49.0,mumbai,"$53,783.52",2551.99,2024-02-16,true
+2044.0, Aarav Nair ,male ,18.0,MUMBAI,"$75,982.88",1835.63,2023-09-06,yes
+2095.0, Ananya Patel ,,30.0,Bangalore,"$83,363.74",2209.04,2024-02-01,N
+2130.0, Rohan Gupta ,M,43.0,MUMBAI,35499.13,1673.12,2024-12-18,Y
+1860.0,Vikram Sharma,male,43.0,Chennai,61872.2,1513.85,01/08/2024,false
+2126.0,Vikram Sharma,female,31.0,Mumbai,"$71,408.96",1691.08,2023-06-17,no

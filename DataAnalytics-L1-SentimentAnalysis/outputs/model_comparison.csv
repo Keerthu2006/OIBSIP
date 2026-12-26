@@ -1,0 +1,4 @@
+Model,Accuracy,Weighted_F1
+Multinomial Naive Bayes,0.94,0.94
+Logistic Regression,0.9367,0.9367
+Linear SVM (SVC),0.9367,0.9366

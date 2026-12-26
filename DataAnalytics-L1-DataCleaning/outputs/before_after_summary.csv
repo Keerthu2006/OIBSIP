@@ -1,0 +1,11 @@
+Metric,Before Cleaning,After Cleaning
+Row Count,1245,1200
+Duplicate Rows,45,0
+Total Missing Values,272,0
+Unique Gender Labels,8,2
+Unique City Labels,10,4
+Age Range Violations (<18 or >100),13,0
+Total_Spend IQR Outliers,29,8
+Customer_ID dtype,float64,object
+Annual_Income dtype,object,float64
+Signup_Date dtype,object,datetime64[ns]

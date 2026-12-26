@@ -1,0 +1,21 @@
+Model,Prefix,Expected,Top_3_Predictions,Hit@3
+Bigram,data,analytics,"to, analytics, analysis",True
+Bigram,machine,learning,learning,True
+Bigram,customer,segmentation,"reviews, segmentation, retention",True
+Bigram,natural,language,language,True
+Bigram,linear,regression,regression,True
+Bigram,fraud,detection,detection,True
+Bigram,time,series,"analytics, series, streaming",True
+Bigram,random,forest,forest,True
+Bigram,data,cleaning,"to, analytics, analysis",False
+Bigram,feature,engineering,engineering,True
+Trigram,exploratory data,analysis,analysis,True
+Trigram,machine learning,models,"performance, models, predictions",True
+Trigram,natural language,processing,"processing, models",True
+Trigram,support vector,machines,machines,True
+Trigram,time series,forecasting,forecasting,True
+Trigram,real time,analytics,"analytics, streaming",True
+Trigram,business intelligence,dashboards,dashboards,True
+Trigram,deep learning,neural,neural,True
+Trigram,random forest,combines,combines,True
+Trigram,key performance,indicators,indicators,True

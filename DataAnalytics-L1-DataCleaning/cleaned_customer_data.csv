@@ -1,0 +1,1201 @@
+Customer_ID,Full_Name,Gender,Age,City,Annual_Income,Total_Spend,Signup_Date,Loyalty_Member
+1735,Diya Iyer,Female,29,Bengaluru,42295.47,1823.25,2023-08-24,Yes
+1442,Ananya Gupta,Male,33,New Delhi,61143.24,3351.92,2023-08-05,Yes
+2117,Aarav Sharma,Male,39,New Delhi,33866.34,1495.05,2023-01-14,Yes
+1333,Meera Nair,Male,51,New Delhi,69604.41,2300.14,2024-07-07,No
+1327,Diya Rao,Female,32,New Delhi,61143.24,1439.41,2024-10-18,Yes
+1855,Rohan Gupta,Male,50,Mumbai,53397.77,2092.61,2023-04-01,No
+2026,Diya Verma,Male,25,Mumbai,57121.91,1858.48,2024-07-05,Yes
+1081,Vikram Nair,Female,23,Mumbai,72053.88,1712.65,2023-06-15,Yes
+1043,Vikram Rao,Female,51,New Delhi,61143.24,1916.89,2023-10-03,No
+1945,Rohan Iyer,Male,18,Chennai,22681.76,2964.88,2023-05-05,No
+1937,Rohan Sharma,Male,41,Chennai,77133.09,1226.13,2023-09-03,No
+1477,Ananya Gupta,Male,52,Chennai,55043.98,2856.24,2024-10-14,No
+2035,Priya Reddy,Female,46,Chennai,84200.62,1858.48,2023-04-16,No
+1969,Ananya Patel,Male,39,New Delhi,26582.49,1222.82,2023-08-02,No
+1493,Diya Rao,Male,55,Mumbai,68344.32,2060.18,2024-03-03,No
+1210,Arjun Patel,Female,39,Bengaluru,49545.19,1745.44,2023-01-17,No
+2046,Sneha Rao,Male,40,Mumbai,62751.03,2728.09,2024-12-10,No
+1297,Rohan Nair,Female,27,Mumbai,59207.6,2688.91,2023-09-17,No
+1247,Arjun Rao,Male,18,Chennai,43957.24,770.89,2023-10-17,No
+1952,Meera Patel,Female,45,New Delhi,69619.48,2028.54,2024-03-22,No
+1198,Meera Patel,Male,28,New Delhi,78071.4,1369.8,2024-04-13,No
+2052,Vikram Nair,Female,42,Mumbai,65341.04,1520.69,2023-08-05,Yes
+2181,Diya Sharma,Female,25,New Delhi,66865.03,1705.37,2023-07-21,No
+1462,Arjun Patel,Male,24,Chennai,31107.52,1576.39,2024-11-28,No
+1355,Diya Verma,Male,33,Chennai,71673.81,3072.76,2024-04-29,Yes
+1615,Ananya Sharma,Male,33,New Delhi,67817.56,2149.89,2024-05-08,No
+1218,Diya Verma,Male,33,New Delhi,43689.96,2387.06,2024-11-29,No
+1826,Rohan Gupta,Male,34,New Delhi,63282.76,1951.61,2023-09-30,Yes
+1323,Aarav Nair,Female,33,New Delhi,64270.97,1639.44,2024-03-10,Yes
+1365,Aarav Reddy,Male,23,Mumbai,60870.56,2231.66,2024-10-25,No
+1465,Vikram Sharma,Male,40,Mumbai,47444.65,1472.57,2023-02-17,No
+1807,Vikram Verma,Male,35,Chennai,58567.04,1587.54,2023-03-30,Yes
+1233,Diya Gupta,Male,21,New Delhi,35953.92,2917.86,2024-01-15,No
+1168,Sneha Gupta,Female,40,Chennai,64062.52,2054.56,2023-05-03,Yes
+1643,Priya Iyer,Male,23,New Delhi,30789.4,2800.23,2023-11-23,No
+1294,Rohan Rao,Female,37,New Delhi,27551.96,2493.74,2024-03-07,Yes
+1422,Ananya Reddy,Female,65,Mumbai,55253.69,1894.02,2023-03-19,Yes
+1526,Ananya Sharma,Female,25,Mumbai,65060.44,1703.53,2023-03-03,No
+1581,Arjun Iyer,Male,39,Chennai,51536.27,2140.7,2024-09-21,Yes
+1290,Meera Iyer,Female,33,New Delhi,85906.82,2893.08,2024-02-25,Yes
+1420,Aarav Gupta,Female,25,Bengaluru,61143.24,2326.87,2023-07-16,No
+1270,Rohan Gupta,Female,33,Mumbai,26704.78,2287.7,2023-01-05,Yes
+1376,Arjun Rao,Female,37,Bengaluru,72534.46,1889.76,2024-08-10,Yes
+1519,Priya Gupta,Male,39,Chennai,71105.93,2780.99,2024-07-03,Yes
+2023,Arjun Rao,Male,33,Mumbai,70136.39,1562.84,2023-08-06,No
+1390,Diya Verma,Male,28,Bengaluru,61320.41,869.59,2023-03-01,No
+2128,Arjun Gupta,Female,34,New Delhi,61143.24,2416.87,2023-05-11,No
+1429,Meera Nair,Male,41,New Delhi,35411.43,1743.84,2024-02-21,Yes
+1907,Vikram Rao,Female,25,New Delhi,88981.49,941.39,2023-03-31,Yes
+1425,Rohan Rao,Male,20,Chennai,61143.24,742.23,2023-02-22,No
+1599,Arjun Sharma,Male,40,New Delhi,69151.91,1374.84,2023-08-02,No
+2108,Ananya Reddy,Female,37,New Delhi,35558.01,1858.48,2023-08-17,No
+1979,Ananya Sharma,Female,37,New Delhi,61143.24,2223.5,2024-07-04,Yes
+1049,Karthik Nair,Female,52,New Delhi,37120.73,2093.55,2023-02-20,Yes
+1567,Aarav Iyer,Female,18,Mumbai,92139.77,2067.97,2023-06-18,No
+1298,Aarav Gupta,Female,33,Bengaluru,82523.77,2598.6,2024-01-27,No
+1938,Aarav Gupta,Male,35,Chennai,72918.68,1308.15,2023-09-19,No
+1296,Arjun Iyer,Female,26,New Delhi,61143.24,2426.83,2024-07-18,Yes
+1435,Aarav Reddy,Female,32,Chennai,104310.26,2387.15,2023-09-17,Yes
+1361,Meera Reddy,Female,18,Mumbai,47206.96,1903.48,2023-09-06,No
+1746,Ananya Iyer,Male,38,Chennai,92928.27,2337.52,2023-07-11,No
+1078,Arjun Nair,Male,40,Mumbai,84531.05,1526.78,2023-07-04,No
+1063,Ananya Sharma,Female,40,New Delhi,67335.52,3111.75,2023-09-24,Yes
+2124,Aarav Rao,Male,29,New Delhi,83046.16,1858.48,2023-09-27,Yes
+2119,Aarav Iyer,Male,45,Chennai,68498.85,1789.85,2024-11-18,Yes
+1394,Priya Patel,Male,43,Chennai,81464.75,2304.4,2023-11-06,No
+1514,Diya Reddy,Female,18,Chennai,61143.24,1934.73,2023-03-21,No
+2013,Aarav Verma,Female,54,Bengaluru,80075.92,1642.07,2023-08-31,No
+1765,Ananya Sharma,Female,20,Mumbai,93231.33,2808.9,2024-11-20,No
+1076,Meera Patel,Female,33,Bengaluru,31298.26,848.29,2024-10-03,No
+1752,Diya Sharma,Male,22,Mumbai,51323.18,1862.18,2023-10-14,No
+1128,Arjun Sharma,Female,31,Mumbai,58684.84,1682.5,2024-06-21,Yes
+1727,Arjun Iyer,Female,32,New Delhi,61352.38,2247.35,2024-09-04,No
+1560,Ananya Nair,Female,43,New Delhi,82339.47,1335.51,2024-11-09,Yes
+1277,Aarav Sharma,Female,42,Bengaluru,76743.88,1858.48,2024-08-31,No
+1985,Vikram Gupta,Female,35,Bengaluru,48682.62,2616.41,2024-03-21,Yes
+1944,Sneha Reddy,Female,18,Chennai,67162.96,1326.91,2024-02-16,No
+1712,Rohan Iyer,Female,24,Mumbai,52163.93,2771.41,2023-11-13,No
+1894,Diya Patel,Female,25,New Delhi,75344.6,2206.43,2024-06-13,Yes
+2027,Vikram Verma,Male,33,Chennai,40274.03,1963.89,2024-07-17,No
+2133,Rohan Iyer,Female,26,Mumbai,61143.24,2048.77,2023-06-17,Yes
+1044,Meera Gupta,Female,39,Mumbai,66972.94,974.09,2023-10-09,Yes
+1737,Karthik Sharma,Female,38,New Delhi,50265.64,1424.1,2024-02-27,Yes
+1809,Rohan Reddy,Female,33,New Delhi,54000.0,2229.04,2024-02-26,No
+1506,Karthik Nair,Male,36,Mumbai,52700.75,2320.06,2024-04-30,No
+1031,Priya Sharma,Female,51,Mumbai,68945.24,1376.9,2023-01-06,Yes
+1529,Priya Nair,Female,35,Bengaluru,66958.51,2668.96,2023-12-28,Yes
+1594,Sneha Sharma,Female,50,Bengaluru,76133.46,1071.49,2024-10-11,Yes
+1622,Karthik Nair,Male,28,Mumbai,21943.46,1173.79,2023-10-29,No
+1123,Sneha Patel,Female,49,New Delhi,66387.54,1756.23,2024-02-28,Yes
+1086,Meera Patel,Male,30,New Delhi,43728.78,3120.23,2024-10-16,Yes
+1411,Vikram Gupta,Male,32,Bengaluru,58913.9,1049.74,2023-04-18,Yes
+1770,Sneha Sharma,Male,32,New Delhi,73008.43,2266.03,2024-06-29,Yes
+1558,Rohan Rao,Female,23,New Delhi,93165.72,2182.51,2024-01-30,Yes
+1101,Ananya Iyer,Female,33,New Delhi,67200.5,2621.87,2023-06-10,No
+1670,Meera Sharma,Male,20,Mumbai,44771.25,1785.96,2023-08-29,Yes
+1342,Priya Rao,Female,50,Mumbai,69234.71,1377.44,2023-08-20,Yes
+2039,Vikram Nair,Male,52,Mumbai,61143.24,1193.92,2024-02-08,Yes
+1551,Sneha Reddy,Male,57,Chennai,63722.52,1113.73,2023-07-12,Yes
+1308,Meera Iyer,Male,35,New Delhi,51463.19,1620.16,2024-02-21,No
+2005,Rohan Rao,Female,20,Bengaluru,74803.3,2211.68,2023-09-03,No
+1917,Arjun Patel,Male,45,Chennai,18333.65,1338.78,2024-08-17,Yes
+2131,Meera Iyer,Male,33,Chennai,58521.5,2098.24,2024-03-26,Yes
+1825,Priya Nair,Male,45,New Delhi,93962.56,1322.42,2023-09-29,No
+1113,Priya Rao,Female,28,Mumbai,77670.0,2767.15,2024-05-29,No
+1578,Diya Iyer,Female,31,Mumbai,57770.61,1856.56,2024-06-07,Yes
+1382,Sneha Reddy,Male,23,New Delhi,56994.27,1990.03,2023-02-26,Yes
+2166,Vikram Rao,Male,41,Mumbai,69231.53,1828.09,2023-07-18,No
+2114,Karthik Gupta,Male,39,Chennai,48188.11,1982.89,2024-01-25,No
+1380,Diya Sharma,Male,33,Mumbai,21334.15,1983.61,2024-07-02,Yes
+1665,Arjun Iyer,Male,30,New Delhi,61082.43,1812.89,2023-04-03,No
+1778,Meera Rao,Female,46,Mumbai,58379.55,1765.56,2024-12-06,Yes
+1974,Arjun Verma,Male,32,Bengaluru,18000.0,1885.44,2024-02-27,No
+1513,Rohan Patel,Female,37,New Delhi,42081.52,2278.15,2023-05-19,Yes
+1427,Rohan Patel,Male,23,Chennai,45684.24,2135.14,2023-04-01,Yes
+1893,Rohan Sharma,Female,25,New Delhi,38201.59,2343.55,2023-03-17,Yes
+1051,Meera Iyer,Female,18,Chennai,81210.0,1644.48,2023-11-15,No
+1070,Sneha Nair,Female,33,New Delhi,66234.97,967.28,2024-04-18,Yes
+1285,Arjun Nair,Male,33,New Delhi,31193.48,1716.55,2024-07-30,Yes
+1023,Karthik Gupta,Female,41,Mumbai,25096.9,1819.79,2024-10-29,No
+1528,Arjun Reddy,Male,43,Mumbai,85477.94,2343.05,2024-11-15,No
+1192,Rohan Reddy,Male,20,New Delhi,69383.82,1561.22,2024-07-29,No
+1593,Ananya Reddy,Male,45,Bengaluru,64529.74,1858.48,2024-02-03,No
+1107,Meera Sharma,Female,33,Chennai,78925.21,2386.9,2023-04-24,No
+1058,Karthik Rao,Female,33,New Delhi,69827.92,1503.07,2024-08-07,Yes
+1398,Aarav Verma,Male,34,Mumbai,61143.24,1399.03,2024-07-10,Yes
+2100,Karthik Gupta,Female,34,Bengaluru,61143.24,926.51,2024-04-17,Yes
+2088,Ananya Reddy,Male,42,New Delhi,92327.89,1954.74,2023-05-01,No
+2139,Rohan Verma,Male,33,Bengaluru,61143.24,1931.48,2024-09-20,Yes
+1486,Rohan Verma,Male,26,New Delhi,92196.25,1733.32,2024-03-05,No
+1949,Vikram Patel,Male,25,New Delhi,57936.98,1131.36,2023-02-14,No
+2062,Sneha Sharma,Male,41,Mumbai,38074.6,729.76,2024-06-22,No
+1629,Arjun Sharma,Male,38,Chennai,104310.26,2127.4,2024-04-25,Yes
+1575,Aarav Patel,Male,31,Bengaluru,61143.24,2658.93,2024-06-19,No
+1621,Sneha Iyer,Male,18,Mumbai,58266.29,1512.37,2023-04-09,No
+1413,Diya Sharma,Male,36,Mumbai,77358.19,2295.84,2023-11-30,No
+1155,Aarav Verma,Female,29,Mumbai,68785.06,1151.27,2023-05-24,No
+1533,Ananya Verma,Female,40,Mumbai,69676.05,1502.24,2023-05-14,Yes
+1743,Aarav Rao,Female,29,Mumbai,84707.63,2216.45,2023-11-29,Yes
+1054,Sneha Verma,Female,30,New Delhi,65335.86,2233.89,2023-06-27,Yes
+2115,Meera Sharma,Male,18,Bengaluru,84987.46,2104.83,2023-10-31,Yes
+1346,Aarav Verma,Female,29,New Delhi,53458.77,1433.45,2024-05-13,Yes
+1056,Aarav Nair,Male,40,Bengaluru,73980.53,2522.88,2024-08-14,Yes
+1109,Sneha Patel,Male,49,New Delhi,61143.24,3240.61,2023-08-02,No
+1922,Sneha Nair,Male,25,Mumbai,81749.35,2066.83,2024-06-04,Yes
+1934,Arjun Sharma,Female,25,Mumbai,65486.77,2020.15,2023-09-13,No
+1174,Meera Patel,Male,23,Mumbai,75486.01,803.84,2024-07-08,No
+1787,Karthik Sharma,Male,54,New Delhi,79120.97,2287.96,2023-11-07,No
+1220,Priya Gupta,Female,29,Mumbai,61143.24,1383.66,2024-09-09,Yes
+1584,Priya Nair,Female,24,New Delhi,49424.62,678.57,2024-06-16,Yes
+1331,Meera Iyer,Female,19,New Delhi,56390.49,1387.41,2024-09-07,Yes
+1661,Aarav Rao,Female,42,New Delhi,79318.96,2746.58,2024-02-15,Yes
+2102,Meera Iyer,Male,50,New Delhi,75018.31,2249.73,2024-06-27,Yes
+2135,Diya Reddy,Female,45,New Delhi,28905.3,1381.9,2023-08-26,Yes
+1771,Aarav Rao,Male,28,Mumbai,62899.57,1183.69,2024-07-31,Yes
+1332,Diya Reddy,Male,49,New Delhi,54777.41,1384.55,2024-01-20,No
+1451,Ananya Iyer,Male,24,New Delhi,67101.95,1208.85,2023-03-08,Yes
+1626,Arjun Patel,Female,37,Bengaluru,41217.46,1295.54,2024-02-24,No
+1409,Diya Gupta,Female,43,Chennai,83448.69,1415.17,2023-02-28,No
+1535,Diya Reddy,Female,22,Mumbai,67847.33,1647.49,2023-05-11,Yes
+1724,Priya Verma,Female,33,Chennai,96457.86,1693.0,2023-12-06,No
+1892,Ananya Rao,Male,27,Mumbai,37077.0,992.7,2024-04-11,Yes
+1884,Sneha Patel,Male,27,New Delhi,18000.0,2252.23,2024-05-02,Yes
+1196,Sneha Patel,Female,33,Mumbai,61445.01,1717.09,2024-11-06,Yes
+1943,Priya Rao,Female,33,Chennai,34036.68,2781.98,2024-08-31,No
+1275,Arjun Rao,Male,33,Mumbai,63844.5,1699.58,2024-07-31,No
+1170,Priya Reddy,Female,21,Bengaluru,51806.69,1462.75,2023-09-02,Yes
+1231,Arjun Sharma,Male,55,New Delhi,48258.09,994.93,2023-03-14,Yes
+2024,Priya Patel,Male,38,New Delhi,80916.43,1437.63,2023-10-18,No
+1208,Priya Nair,Male,36,New Delhi,57343.29,2766.53,2024-08-04,Yes
+1306,Diya Patel,Male,32,Mumbai,69205.58,305.56,2023-07-24,Yes
+1424,Karthik Sharma,Female,30,Mumbai,50627.32,1739.67,2023-09-15,No
+1609,Diya Reddy,Male,33,Mumbai,57246.63,1273.03,2023-11-15,No
+1303,Sneha Patel,Male,18,Bengaluru,70171.92,2614.38,2023-06-03,Yes
+1240,Ananya Verma,Female,34,New Delhi,47435.73,1891.96,2023-09-27,No
+2145,Ananya Verma,Male,21,New Delhi,28796.17,2120.72,2024-06-16,No
+1482,Ananya Sharma,Female,46,Chennai,53597.79,2388.02,2024-07-15,Yes
+1209,Aarav Reddy,Female,18,Chennai,61143.24,1156.65,2023-05-08,Yes
+1244,Diya Gupta,Female,25,New Delhi,74194.73,1388.81,2023-12-06,Yes
+1912,Meera Verma,Male,48,Chennai,71790.33,2053.72,2023-10-29,Yes
+1010,Priya Verma,Male,39,Chennai,70037.56,2262.54,2023-04-30,Yes
+1147,Arjun Rao,Male,36,New Delhi,77218.7,873.12,2024-07-24,Yes
+1352,Arjun Reddy,Male,36,Bengaluru,83878.68,2851.91,2023-04-16,Yes
+1990,Priya Patel,Male,30,New Delhi,49578.11,2729.2,2024-08-09,Yes
+1693,Sneha Nair,Male,42,Chennai,70838.98,2647.32,2023-10-09,Yes
+1585,Aarav Gupta,Female,23,New Delhi,99075.79,1732.98,2024-08-23,Yes
+2157,Rohan Reddy,Male,33,Mumbai,75468.42,1563.22,2024-07-08,No
+1467,Meera Nair,Female,25,Bengaluru,68295.89,1805.78,2024-06-20,Yes
+1991,Ananya Rao,Female,35,New Delhi,52901.45,1848.96,2024-07-14,No
+2077,Arjun Rao,Male,31,Chennai,58847.89,2847.97,2023-12-31,No
+1289,Rohan Nair,Female,29,New Delhi,24469.49,2091.2,2023-03-04,Yes
+1676,Priya Rao,Female,27,Mumbai,36762.27,1384.77,2023-06-28,Yes
+1720,Meera Sharma,Female,46,Mumbai,46868.77,2516.89,2023-04-14,Yes
+1859,Priya Rao,Female,29,Bengaluru,61193.08,1043.32,2023-07-04,No
+1381,Karthik Sharma,Male,35,Mumbai,57407.04,897.51,2023-01-27,No
+1679,Priya Patel,Male,18,New Delhi,71814.36,1227.84,2023-05-24,No
+1135,Arjun Gupta,Male,30,New Delhi,68576.55,2230.04,2024-08-27,Yes
+1350,Karthik Patel,Female,44,New Delhi,47885.44,2982.25,2024-07-31,No
+1367,Karthik Sharma,Female,39,Chennai,68065.22,1326.84,2024-01-02,No
+1321,Meera Nair,Female,47,Bengaluru,63357.19,1745.92,2023-08-04,No
+2045,Karthik Gupta,Female,27,Chennai,73336.07,2267.46,2024-02-18,Yes
+1700,Vikram Rao,Male,18,New Delhi,66125.29,1890.9,2023-08-29,No
+1553,Rohan Rao,Female,36,Bengaluru,90669.11,1743.45,2023-05-27,Yes
+1158,Rohan Nair,Female,50,New Delhi,52233.96,2136.57,2024-09-11,No
+1140,Priya Iyer,Female,21,Mumbai,40685.69,1903.63,2024-08-02,Yes
+1312,Meera Patel,Male,42,Chennai,77695.56,1419.43,2024-02-12,Yes
+1328,Karthik Rao,Female,18,New Delhi,80382.0,1517.0,2023-05-24,Yes
+1916,Priya Gupta,Female,33,Chennai,94004.29,2623.24,2023-04-17,Yes
+2079,Karthik Gupta,Female,46,New Delhi,104310.26,1561.28,2024-12-08,No
+1286,Priya Sharma,Female,33,Chennai,60739.77,1619.72,2024-09-16,Yes
+2174,Arjun Iyer,Female,35,New Delhi,76212.01,2414.64,2023-03-01,Yes
+1065,Ananya Patel,Female,26,New Delhi,71871.7,1966.54,2023-04-13,No
+1377,Rohan Sharma,Female,34,Bengaluru,56935.34,1696.97,2023-12-07,Yes
+1745,Sneha Gupta,Male,29,New Delhi,64917.65,2107.71,2023-01-21,Yes
+1671,Arjun Sharma,Female,33,Bengaluru,61143.24,1129.99,2023-03-19,Yes
+1920,Diya Nair,Male,41,Mumbai,73688.28,1199.26,2023-09-24,No
+1363,Karthik Patel,Female,45,New Delhi,52129.78,1875.55,2023-01-22,Yes
+1096,Sneha Iyer,Male,33,New Delhi,96291.08,1872.06,2024-08-02,No
+1184,Aarav Sharma,Female,46,New Delhi,19802.64,2836.08,2024-01-12,Yes
+1962,Aarav Nair,Female,33,Mumbai,56268.25,1122.83,2024-02-25,No
+2159,Diya Verma,Female,32,New Delhi,97988.79,2347.34,2024-10-17,No
+1163,Vikram Iyer,Female,29,Mumbai,18000.0,1076.66,2024-01-05,Yes
+1461,Karthik Iyer,Female,28,Mumbai,54878.42,1533.81,2023-09-06,No
+1221,Vikram Patel,Male,26,New Delhi,65875.45,1214.79,2023-01-26,No
+2007,Arjun Reddy,Female,42,New Delhi,34149.84,1858.48,2023-04-14,Yes
+1156,Ananya Patel,Male,18,New Delhi,61143.24,2076.01,2023-08-05,No
+1631,Arjun Rao,Male,24,Bengaluru,80475.66,2090.25,2024-01-06,Yes
+1704,Arjun Verma,Male,26,Mumbai,78273.17,1420.08,2023-10-04,No
+1618,Vikram Reddy,Male,23,New Delhi,70750.8,2350.2,2023-12-28,No
+1722,Ananya Rao,Male,35,Mumbai,30066.26,2274.67,2024-05-31,No
+1199,Karthik Verma,Male,58,Bengaluru,43447.09,1893.66,2023-08-24,No
+1572,Aarav Sharma,Female,30,New Delhi,54983.5,1895.18,2024-02-28,Yes
+2011,Priya Rao,Female,18,New Delhi,61143.24,1591.33,2023-02-03,No
+2049,Ananya Sharma,Male,22,Mumbai,75758.7,1848.2,2023-11-24,No
+1939,Meera Reddy,Female,40,Bengaluru,61143.24,983.87,2023-06-26,No
+1344,Karthik Gupta,Male,24,Chennai,60704.03,2631.02,2023-12-09,Yes
+1243,Karthik Reddy,Male,29,Mumbai,64292.52,1810.62,2023-02-20,Yes
+1259,Rohan Rao,Female,38,Bengaluru,82546.65,2595.67,2024-11-13,Yes
+1923,Ananya Reddy,Female,27,New Delhi,90522.8,1133.18,2023-10-01,Yes
+2144,Vikram Iyer,Male,18,Chennai,61143.24,1483.24,2023-09-19,Yes
+2060,Ananya Patel,Female,36,Bengaluru,49512.27,2089.05,2023-11-14,No
+2190,Rohan Iyer,Female,52,Mumbai,23765.14,1933.57,2024-12-15,Yes
+1423,Karthik Reddy,Male,25,Mumbai,31248.8,2241.72,2023-11-01,No
+1624,Priya Iyer,Male,34,Bengaluru,87659.74,2353.5,2023-05-17,Yes
+1254,Aarav Reddy,Female,27,Mumbai,33520.99,1388.33,2024-09-10,No
+2054,Diya Iyer,Male,35,Mumbai,61143.24,2388.97,2023-06-22,Yes
+2029,Karthik Nair,Female,18,Chennai,65152.69,1777.1,2023-08-26,Yes
+1309,Priya Reddy,Male,53,Mumbai,53677.89,1834.1,2024-04-09,No
+1850,Karthik Patel,Male,33,Bengaluru,64849.35,3444.15,2024-10-27,No
+1561,Vikram Sharma,Female,40,New Delhi,45726.4,1858.48,2023-11-09,Yes
+1802,Karthik Reddy,Female,26,New Delhi,50565.79,2369.47,2023-08-24,No
+1886,Ananya Patel,Female,37,Chennai,71946.82,2588.84,2024-09-14,Yes
+1178,Arjun Verma,Female,31,New Delhi,68147.16,1841.98,2024-06-15,No
+2121,Sneha Patel,Male,54,Mumbai,97832.42,1267.13,2023-02-26,No
+1926,Vikram Nair,Male,22,Mumbai,73893.9,1974.03,2023-03-24,No
+1265,Diya Verma,Female,42,Mumbai,44543.59,1740.65,2023-10-13,Yes
+1987,Sneha Rao,Female,33,New Delhi,67058.17,1759.26,2024-09-21,No
+1980,Sneha Sharma,Male,34,Mumbai,75512.6,1900.17,2023-04-16,No
+1088,Arjun Gupta,Male,52,Bengaluru,93121.92,2692.72,2023-03-31,No
+2098,Ananya Reddy,Female,43,Chennai,30056.27,1793.05,2023-05-24,No
+2067,Rohan Verma,Female,48,Mumbai,71550.14,1315.8,2024-01-29,No
+1447,Meera Nair,Female,29,Bengaluru,62467.32,608.26,2023-11-14,Yes
+1808,Aarav Gupta,Female,18,New Delhi,77168.37,1285.78,2024-06-07,Yes
+1660,Priya Rao,Female,44,Mumbai,48127.77,1828.51,2023-09-18,No
+1614,Diya Verma,Female,45,Chennai,103174.1,915.36,2023-07-13,Yes
+2178,Sneha Sharma,Female,21,Mumbai,43671.92,1375.11,2023-02-23,Yes
+1803,Priya Nair,Female,47,Mumbai,38439.36,1822.01,2023-02-28,No
+1266,Ananya Verma,Male,36,New Delhi,40666.68,494.41,2024-01-15,No
+1059,Arjun Patel,Female,37,Chennai,74029.87,1423.21,2023-10-28,No
+1605,Priya Reddy,Male,44,Bengaluru,47114.61,1847.01,2023-10-12,No
+1754,Meera Reddy,Male,60,Mumbai,18000.0,1789.55,2024-07-24,No
+1706,Arjun Sharma,Male,31,Mumbai,58921.42,1033.68,2024-01-24,No
+1552,Karthik Rao,Male,40,Bengaluru,71413.92,1168.67,2024-10-01,No
+1358,Ananya Patel,Male,41,Chennai,50392.51,2061.07,2024-11-12,No
+1673,Karthik Iyer,Male,41,New Delhi,29453.07,2114.6,2023-01-17,Yes
+1788,Vikram Nair,Male,18,Bengaluru,93015.62,1713.31,2024-09-03,Yes
+1905,Aarav Iyer,Female,31,Chennai,83884.93,1570.41,2023-08-23,Yes
+1793,Vikram Reddy,Male,41,New Delhi,33107.6,1858.48,2023-01-28,No
+1705,Diya Patel,Male,33,New Delhi,61143.24,1439.03,2023-10-29,No
+1772,Sneha Verma,Female,32,New Delhi,43900.07,3304.35,2024-09-16,No
+1083,Meera Gupta,Female,23,Mumbai,88301.22,2025.2,2023-06-27,Yes
+1129,Sneha Patel,Female,26,New Delhi,86870.74,1747.74,2024-01-28,Yes
+1667,Meera Gupta,Female,38,New Delhi,62925.16,1646.71,2024-08-14,Yes
+2156,Aarav Iyer,Male,36,Chennai,61143.24,1899.2,2024-10-08,No
+1971,Diya Rao,Male,18,Bengaluru,48446.98,1339.19,2023-08-26,Yes
+1755,Sneha Gupta,Male,32,Bengaluru,71266.12,1116.09,2023-03-10,Yes
+1260,Rohan Reddy,Female,30,Chennai,53176.0,1298.19,2024-06-13,No
+1573,Karthik Sharma,Male,33,Mumbai,23856.13,2402.36,2023-05-30,No
+2034,Sneha Sharma,Female,22,Mumbai,69608.39,2141.93,2023-01-29,No
+1948,Ananya Reddy,Female,50,Mumbai,47869.63,1718.04,2023-01-17,Yes
+1598,Diya Rao,Female,53,Bengaluru,70645.54,1293.6,2023-11-25,Yes
+1138,Diya Patel,Female,26,Chennai,18000.0,995.63,2023-06-02,Yes
+1292,Sneha Reddy,Male,49,Chennai,44160.09,2450.16,2024-08-17,No
+1997,Vikram Reddy,Female,38,Chennai,57012.75,1787.74,2023-08-15,Yes
+1141,Vikram Nair,Male,48,Chennai,43976.75,2893.82,2024-04-25,No
+1588,Meera Verma,Female,31,Mumbai,66542.22,1553.43,2023-07-02,No
+1541,Diya Rao,Female,30,New Delhi,84091.24,1322.87,2024-10-03,No
+1430,Karthik Gupta,Male,31,New Delhi,67420.04,2459.41,2024-11-14,Yes
+1139,Vikram Sharma,Female,33,Chennai,61143.24,1291.44,2023-06-01,Yes
+1415,Diya Nair,Male,35,New Delhi,70781.9,2176.55,2023-06-20,Yes
+1906,Meera Gupta,Female,33,Chennai,31461.76,1941.94,2023-07-27,No
+1224,Ananya Iyer,Female,35,Bengaluru,51911.91,1869.25,2024-09-01,Yes
+1371,Priya Gupta,Female,53,Mumbai,75834.87,1504.55,2024-09-12,Yes
+1274,Priya Rao,Male,29,Chennai,63816.86,2552.95,2023-04-26,Yes
+1651,Diya Rao,Male,24,New Delhi,58611.55,2049.51,2023-03-08,Yes
+1644,Karthik Rao,Female,33,Chennai,73860.39,1858.48,2023-08-29,No
+1739,Sneha Reddy,Female,38,New Delhi,84879.29,395.61,2023-12-24,No
+1617,Vikram Verma,Male,40,Chennai,28591.63,2640.25,2023-10-24,No
+1738,Vikram Patel,Male,38,Chennai,65940.9,2510.47,2023-11-26,Yes
+1613,Karthik Verma,Male,20,New Delhi,78973.2,1106.3,2023-06-14,No
+1717,Priya Sharma,Male,35,Mumbai,57528.38,744.09,2023-05-13,No
+1924,Vikram Patel,Female,29,Mumbai,49633.99,1403.88,2024-01-10,Yes
+1610,Diya Iyer,Male,37,New Delhi,61143.24,2121.22,2023-04-09,Yes
+1620,Arjun Iyer,Female,34,Mumbai,87505.0,2350.64,2023-02-03,Yes
+1654,Priya Verma,Female,28,Bengaluru,60993.13,2946.83,2024-08-14,Yes
+2127,Vikram Patel,Female,32,Mumbai,48356.36,1769.57,2023-12-21,No
+1858,Vikram Iyer,Male,46,New Delhi,53757.78,1858.48,2024-09-24,No
+1602,Meera Sharma,Female,51,New Delhi,61143.24,1345.14,2024-11-20,Yes
+2096,Karthik Patel,Male,44,Mumbai,60891.65,2915.68,2024-07-29,Yes
+1908,Diya Patel,Male,36,New Delhi,64375.23,2176.66,2023-04-23,Yes
+1983,Arjun Gupta,Male,41,Mumbai,82998.21,1644.76,2023-02-27,No
+1039,Ananya Gupta,Male,34,Bengaluru,69450.03,2852.05,2023-06-19,Yes
+1030,Arjun Nair,Male,35,Chennai,68331.62,1882.96,2024-06-13,Yes
+1242,Diya Reddy,Male,47,New Delhi,61143.24,1644.06,2024-11-07,No
+1701,Sneha Rao,Female,39,New Delhi,61143.24,1567.45,2023-03-15,Yes
+1136,Rohan Sharma,Female,55,New Delhi,39896.0,1275.55,2023-01-20,Yes
+1310,Priya Rao,Male,41,Mumbai,47032.59,748.65,2024-05-04,Yes
+2037,Ananya Rao,Female,45,Mumbai,31980.82,1568.73,2023-09-06,No
+2198,Rohan Gupta,Female,46,Mumbai,61143.24,1987.4,2023-09-06,No
+2097,Meera Reddy,Female,37,New Delhi,61143.24,1415.02,2024-03-21,Yes
+1003,Sneha Rao,Male,38,Mumbai,69429.19,2117.11,2024-10-26,No
+1111,Vikram Sharma,Female,40,Bengaluru,44005.18,1204.22,2024-02-06,No
+1677,Priya Iyer,Male,32,Chennai,53334.08,1962.2,2023-07-18,Yes
+2073,Karthik Reddy,Male,45,New Delhi,42907.53,597.14,2023-10-08,No
+1453,Meera Sharma,Female,39,New Delhi,46915.65,2573.1,2023-08-14,No
+1885,Diya Sharma,Female,51,New Delhi,42882.07,1844.91,2024-04-16,Yes
+2019,Meera Reddy,Male,33,Mumbai,51671.25,2105.37,2024-07-06,No
+1522,Meera Rao,Male,55,New Delhi,54391.71,1437.07,2023-10-18,No
+1314,Vikram Reddy,Female,40,Chennai,53651.59,2138.61,2024-01-27,Yes
+1989,Sneha Patel,Male,18,Chennai,29170.32,1848.55,2023-07-15,No
+1319,Diya Rao,Male,18,New Delhi,67380.53,2269.11,2023-10-14,No
+1438,Vikram Verma,Male,20,Chennai,38983.22,2099.08,2023-05-16,No
+1847,Ananya Patel,Male,37,New Delhi,70375.22,2446.66,2023-02-07,No
+1005,Karthik Gupta,Male,36,Bengaluru,64100.34,1985.59,2023-06-22,Yes
+1100,Sneha Sharma,Male,18,Bengaluru,61778.25,1713.0,2023-08-14,No
+1548,Aarav Verma,Male,33,Bengaluru,34350.47,1143.72,2023-09-04,No
+1527,Vikram Gupta,Female,24,New Delhi,63268.93,1464.97,2023-12-19,Yes
+1873,Vikram Gupta,Male,18,Bengaluru,38480.07,1955.79,2024-05-16,No
+2107,Ananya Rao,Male,40,Bengaluru,62360.3,2210.76,2024-01-20,No
+1439,Diya Reddy,Male,37,New Delhi,84244.09,1858.48,2024-04-14,No
+1986,Arjun Gupta,Male,38,New Delhi,56170.03,2442.8,2024-03-27,No
+1227,Vikram Sharma,Male,21,Mumbai,83398.11,2237.92,2023-01-03,Yes
+1942,Rohan Iyer,Male,25,Mumbai,77559.0,1113.2,2024-04-01,Yes
+1566,Rohan Patel,Male,38,Chennai,66223.63,863.8,2023-03-31,Yes
+2006,Arjun Rao,Female,18,Chennai,36322.76,2200.38,2023-10-19,Yes
+1875,Rohan Gupta,Male,33,Mumbai,61538.49,2198.34,2024-07-25,No
+1066,Meera Verma,Female,48,New Delhi,84463.1,1693.44,2024-04-13,Yes
+1067,Karthik Patel,Male,55,Chennai,40820.94,1330.77,2024-11-23,No
+2001,Rohan Patel,Female,33,Mumbai,54239.13,1117.31,2024-04-11,No
+1211,Diya Iyer,Male,45,Chennai,67217.94,1947.48,2024-01-30,Yes
+1012,Rohan Verma,Male,23,New Delhi,55897.4,2370.99,2024-05-21,Yes
+2083,Meera Gupta,Male,33,New Delhi,61143.24,2165.74,2023-09-01,No
+1695,Rohan Rao,Female,44,Chennai,61143.24,1530.95,2024-07-04,No
+1299,Arjun Verma,Female,23,Chennai,44776.94,2747.18,2024-01-01,No
+1485,Priya Nair,Female,32,New Delhi,69449.25,1576.05,2023-02-05,Yes
+1816,Sneha Nair,Female,35,Bengaluru,54521.13,1259.43,2023-06-14,Yes
+2116,Rohan Nair,Male,18,Mumbai,43235.74,570.09,2023-11-12,No
+1494,Karthik Iyer,Female,32,New Delhi,75250.6,886.08,2023-03-22,No
+2008,Ananya Sharma,Female,21,Chennai,61143.24,2230.12,2023-03-29,No
+2180,Rohan Nair,Female,18,Mumbai,38820.78,1359.3,2024-05-23,No
+1405,Ananya Iyer,Male,56,Mumbai,63412.1,1811.77,2023-03-19,Yes
+2074,Diya Iyer,Male,32,New Delhi,61412.71,2536.05,2023-10-10,Yes
+1732,Rohan Reddy,Female,34,Mumbai,39756.57,2267.09,2023-11-22,No
+2162,Ananya Gupta,Male,27,New Delhi,54533.35,2654.26,2024-05-13,No
+1714,Karthik Verma,Male,57,Mumbai,30287.29,1635.38,2023-02-14,Yes
+1710,Priya Gupta,Female,33,Mumbai,71662.71,3444.15,2024-04-08,No
+2084,Vikram Gupta,Male,51,New Delhi,54025.67,1557.35,2024-05-16,No
+1273,Priya Sharma,Female,46,New Delhi,86421.74,1388.11,2023-08-02,No
+1362,Ananya Iyer,Female,29,New Delhi,61143.24,2571.37,2023-10-27,Yes
+1237,Meera Nair,Female,35,Mumbai,76124.4,2389.91,2023-02-19,Yes
+1479,Arjun Iyer,Female,36,New Delhi,61143.24,1801.18,2024-02-24,Yes
+1002,Priya Iyer,Female,43,Bengaluru,61143.24,1735.39,2024-05-19,Yes
+1006,Ananya Nair,Female,18,Bengaluru,56245.92,1558.37,2023-12-31,No
+2031,Arjun Sharma,Female,38,Mumbai,51973.59,1829.66,2024-02-25,No
+1311,Ananya Reddy,Female,22,Mumbai,69046.93,1605.94,2023-12-09,No
+2068,Vikram Rao,Male,47,Chennai,85570.65,2266.24,2023-03-26,Yes
+2140,Arjun Nair,Male,19,Bengaluru,59628.62,1978.55,2023-02-11,No
+1534,Diya Iyer,Male,37,Bengaluru,64786.26,305.56,2024-08-14,No
+1818,Sneha Verma,Female,23,New Delhi,78528.19,1640.16,2023-08-01,Yes
+2113,Karthik Rao,Female,22,Bengaluru,61699.42,2066.2,2023-04-04,Yes
+1215,Meera Verma,Male,22,New Delhi,52017.7,2514.21,2024-03-14,Yes
+1532,Rohan Rao,Female,42,Mumbai,53182.66,726.2,2023-11-20,No
+1027,Arjun Reddy,Male,33,Chennai,46216.51,1791.56,2024-11-24,No
+1428,Aarav Gupta,Female,54,New Delhi,40118.19,1645.78,2023-05-29,No
+1692,Vikram Gupta,Male,21,Mumbai,53303.15,1579.19,2024-08-09,Yes
+1842,Ananya Iyer,Female,29,New Delhi,71448.03,1159.57,2023-12-23,Yes
+1721,Vikram Rao,Female,52,Mumbai,43923.78,1265.89,2023-12-27,No
+1523,Rohan Reddy,Male,21,New Delhi,61245.48,1891.82,2024-02-28,Yes
+1936,Diya Nair,Female,30,Bengaluru,44127.58,1655.12,2024-08-21,Yes
+2110,Priya Gupta,Male,33,Mumbai,46787.02,1905.13,2024-05-10,No
+1354,Vikram Patel,Male,26,Chennai,68654.71,2264.42,2024-09-02,Yes
+2090,Arjun Rao,Male,18,Bengaluru,38821.68,2441.8,2024-04-30,Yes
+1597,Arjun Iyer,Male,18,New Delhi,68891.68,1233.22,2023-12-28,Yes
+1256,Diya Verma,Male,31,Chennai,70596.99,2339.41,2023-07-17,Yes
+1291,Arjun Patel,Female,59,Mumbai,73518.85,2763.52,2024-08-22,No
+1025,Diya Patel,Female,36,Mumbai,65178.32,1177.68,2024-06-04,No
+1336,Vikram Patel,Female,33,New Delhi,51487.47,1923.86,2023-11-17,No
+1549,Ananya Verma,Male,30,Bengaluru,58378.58,3113.02,2024-10-23,Yes
+1047,Sneha Nair,Male,26,New Delhi,75489.81,1673.37,2023-03-28,Yes
+1318,Aarav Reddy,Female,29,New Delhi,54430.85,1519.05,2024-01-22,Yes
+1106,Meera Patel,Male,31,New Delhi,63362.84,3444.15,2023-05-12,No
+1865,Sneha Nair,Male,49,Bengaluru,59477.57,682.0,2023-08-31,Yes
+1055,Ananya Patel,Female,49,New Delhi,63647.36,2210.08,2024-09-04,Yes
+1213,Vikram Iyer,Female,49,New Delhi,53777.42,1912.9,2023-08-23,Yes
+1120,Rohan Reddy,Male,35,New Delhi,104310.26,3444.15,2024-05-18,No
+1851,Vikram Gupta,Male,38,Mumbai,69761.3,2144.81,2024-06-08,No
+1478,Diya Rao,Female,55,Mumbai,49969.26,2411.05,2024-11-08,Yes
+1994,Ananya Iyer,Female,35,Chennai,86851.36,2601.02,2024-09-18,No
+1072,Arjun Nair,Female,22,Mumbai,18569.95,3444.15,2024-07-15,Yes
+1410,Arjun Nair,Female,33,Chennai,98397.96,1878.71,2024-01-10,No
+1649,Sneha Patel,Male,18,New Delhi,82421.58,2324.73,2023-01-16,Yes
+1806,Vikram Sharma,Male,18,Chennai,68326.37,1814.96,2024-10-29,Yes
+1545,Karthik Nair,Male,35,Mumbai,19565.23,3016.14,2024-12-08,No
+1432,Priya Nair,Female,30,Chennai,79258.52,2613.83,2023-07-24,No
+1490,Priya Patel,Male,50,Bengaluru,80387.79,2207.95,2023-09-07,No
+1967,Rohan Iyer,Female,44,Mumbai,86440.0,1208.3,2024-09-08,Yes
+1848,Aarav Reddy,Female,22,Bengaluru,89156.33,1682.25,2024-07-24,Yes
+1596,Karthik Iyer,Male,46,Mumbai,50852.29,2215.99,2024-01-08,No
+1780,Vikram Gupta,Male,44,Bengaluru,43078.83,1617.82,2023-10-09,Yes
+1583,Priya Rao,Male,24,Bengaluru,50349.0,2156.86,2023-08-24,Yes
+1543,Priya Verma,Male,38,Bengaluru,53945.65,1585.83,2024-12-13,No
+1325,Arjun Iyer,Female,35,Mumbai,21629.1,1030.24,2023-04-05,Yes
+1554,Vikram Verma,Male,33,New Delhi,73063.59,2628.2,2024-11-21,No
+2000,Meera Reddy,Male,38,New Delhi,88470.33,2614.95,2024-02-03,No
+1316,Ananya Nair,Female,46,Chennai,74160.92,2197.4,2024-05-07,Yes
+1666,Meera Patel,Male,43,Bengaluru,92706.93,3088.94,2024-10-20,Yes
+2196,Sneha Reddy,Female,27,New Delhi,89624.98,2666.14,2023-03-19,No
+1570,Karthik Reddy,Female,33,Mumbai,62099.56,1338.93,2024-03-16,Yes
+1736,Priya Iyer,Female,47,Mumbai,88080.81,3444.15,2023-06-26,Yes
+2063,Priya Rao,Female,27,Bengaluru,61143.24,3114.78,2024-07-06,Yes
+2042,Rohan Patel,Female,33,Bengaluru,48127.89,1096.67,2023-10-13,No
+1590,Aarav Patel,Female,47,Bengaluru,77915.38,2222.96,2023-09-29,Yes
+1060,Sneha Rao,Female,49,New Delhi,54034.36,2752.13,2024-08-24,Yes
+1433,Priya Reddy,Female,36,Mumbai,41745.98,1250.16,2023-05-06,No
+1777,Diya Sharma,Male,34,Chennai,56795.04,2148.33,2023-01-14,No
+1092,Vikram Sharma,Female,46,New Delhi,59619.88,1078.59,2023-04-18,No
+1930,Rohan Patel,Male,53,Mumbai,78308.19,1589.08,2024-02-08,Yes
+1464,Karthik Patel,Male,30,Bengaluru,75963.54,350.46,2023-09-03,Yes
+1351,Aarav Gupta,Male,28,Chennai,76061.26,2502.64,2024-05-17,No
+2010,Priya Iyer,Female,48,Mumbai,86289.56,1122.11,2023-10-03,No
+1280,Karthik Rao,Female,34,Mumbai,25430.85,1981.26,2024-01-06,Yes
+1497,Karthik Nair,Female,36,Bengaluru,63187.7,1562.06,2024-07-09,No
+2002,Priya Gupta,Male,49,Chennai,78085.4,1527.04,2024-11-01,Yes
+1359,Meera Rao,Female,44,Bengaluru,62707.64,2331.62,2023-03-29,Yes
+1901,Priya Verma,Male,33,New Delhi,47236.5,2837.17,2024-10-23,Yes
+1591,Meera Reddy,Female,34,Bengaluru,57044.43,2077.63,2024-07-15,Yes
+1910,Diya Nair,Female,18,Mumbai,44417.45,3444.15,2023-09-16,Yes
+1774,Rohan Verma,Male,49,New Delhi,60136.84,2949.99,2024-06-23,Yes
+1481,Priya Iyer,Male,39,Bengaluru,61143.24,1359.87,2024-01-07,No
+1536,Karthik Gupta,Female,25,Mumbai,78196.86,2354.22,2024-05-09,No
+1781,Meera Gupta,Female,20,Mumbai,43397.08,944.72,2023-11-22,Yes
+1182,Rohan Reddy,Male,36,Mumbai,58081.68,1612.04,2024-04-03,No
+2047,Meera Nair,Male,33,Mumbai,60672.92,1728.62,2023-04-07,No
+1903,Ananya Sharma,Male,35,Chennai,60693.43,1807.48,2024-10-02,Yes
+1110,Aarav Nair,Male,33,Bengaluru,37434.65,1691.38,2024-09-24,No
+1370,Diya Patel,Female,30,Mumbai,58805.41,1616.14,2024-01-14,Yes
+1458,Vikram Reddy,Female,38,New Delhi,52251.19,2204.7,2023-02-25,No
+1239,Vikram Gupta,Male,44,Chennai,65574.42,2153.42,2024-09-04,No
+2065,Arjun Sharma,Female,21,New Delhi,38633.14,1858.48,2024-10-02,Yes
+1678,Karthik Nair,Female,18,Bengaluru,66030.07,2850.33,2023-01-12,Yes
+1931,Vikram Patel,Male,36,Bengaluru,63410.06,1748.58,2023-07-22,Yes
+1204,Vikram Patel,Male,33,Chennai,69964.18,1661.26,2023-10-08,No
+1888,Meera Rao,Female,40,New Delhi,84413.47,3163.29,2023-06-18,Yes
+1872,Karthik Nair,Female,27,Chennai,80565.44,2766.38,2023-10-10,Yes
+1261,Aarav Sharma,Female,48,Chennai,66705.57,2362.37,2024-11-11,No
+1538,Ananya Reddy,Female,53,Chennai,51040.68,1954.29,2023-07-30,Yes
+1713,Sneha Nair,Female,44,New Delhi,51913.67,2823.74,2023-08-27,Yes
+2193,Priya Sharma,Female,23,Bengaluru,61143.24,1506.86,2024-04-20,Yes
+1339,Aarav Verma,Female,20,Mumbai,103958.44,2358.06,2023-08-17,Yes
+1718,Aarav Gupta,Female,33,Mumbai,46810.61,2235.8,2023-06-30,Yes
+1716,Meera Reddy,Female,35,New Delhi,61143.24,2023.49,2023-07-14,Yes
+1836,Meera Gupta,Male,18,Mumbai,60368.15,1083.91,2024-01-22,Yes
+1183,Aarav Nair,Female,66,Mumbai,30014.24,2050.89,2023-07-04,Yes
+1137,Aarav Rao,Female,26,New Delhi,49864.18,1408.35,2023-06-25,Yes
+2061,Vikram Patel,Female,35,Chennai,104310.26,1253.33,2023-04-20,No
+1879,Ananya Nair,Male,28,New Delhi,57650.52,2506.46,2024-02-05,No
+1080,Priya Iyer,Female,23,Bengaluru,45527.19,1725.32,2024-07-22,Yes
+1542,Vikram Gupta,Male,40,Mumbai,30938.57,305.56,2023-06-07,Yes
+1857,Sneha Rao,Female,31,New Delhi,60159.76,1836.1,2024-08-25,Yes
+2188,Rohan Verma,Female,18,Mumbai,25590.04,1893.31,2023-03-24,Yes
+1029,Aarav Gupta,Male,29,New Delhi,59591.19,3444.15,2024-01-25,No
+1783,Rohan Sharma,Male,24,Bengaluru,57735.84,1591.41,2023-01-26,Yes
+1471,Arjun Verma,Male,22,New Delhi,60305.82,2162.26,2023-12-25,No
+1982,Priya Nair,Male,19,Mumbai,51882.71,1618.9,2024-11-18,Yes
+1165,Karthik Gupta,Female,50,Chennai,59944.22,3275.75,2024-07-08,No
+1248,Priya Reddy,Female,23,New Delhi,44015.39,1872.82,2024-04-23,No
+1307,Diya Sharma,Female,32,New Delhi,63216.0,1921.26,2024-01-15,Yes
+1909,Meera Gupta,Male,18,Chennai,66980.64,2868.0,2024-12-11,Yes
+2160,Sneha Nair,Male,31,New Delhi,71551.97,2123.88,2023-10-26,Yes
+1334,Diya Sharma,Female,18,Bengaluru,43673.88,2179.36,2023-10-26,No
+1097,Vikram Reddy,Female,26,Bengaluru,79441.96,1625.66,2023-12-30,Yes
+2120,Vikram Gupta,Male,26,Mumbai,61143.24,2124.85,2023-10-27,Yes
+2066,Priya Nair,Female,25,New Delhi,45911.32,1606.36,2024-02-04,Yes
+1868,Diya Gupta,Male,34,Chennai,38914.2,1722.94,2024-10-15,Yes
+2015,Rohan Nair,Male,18,New Delhi,65728.48,2077.27,2023-07-21,No
+1741,Sneha Reddy,Female,33,Chennai,61452.31,2896.56,2024-03-26,No
+1785,Ananya Verma,Female,36,New Delhi,87939.38,1578.57,2023-02-15,No
+2125,Vikram Nair,Male,41,New Delhi,104310.26,1364.96,2023-05-10,No
+1302,Rohan Sharma,Female,26,Mumbai,74439.13,2740.31,2024-02-02,No
+2009,Rohan Rao,Female,30,New Delhi,49575.37,2401.08,2024-05-20,Yes
+1388,Sneha Sharma,Female,18,Chennai,87262.47,1638.64,2024-04-10,Yes
+1235,Priya Patel,Male,33,Mumbai,62967.55,513.28,2023-09-04,Yes
+1876,Karthik Sharma,Female,43,Mumbai,73201.32,1044.99,2023-03-04,No
+1767,Ananya Rao,Female,45,New Delhi,48137.69,1791.22,2024-12-09,No
+1305,Meera Sharma,Male,39,New Delhi,64621.35,2093.8,2024-06-24,No
+1832,Meera Reddy,Male,18,New Delhi,63028.3,1974.44,2023-11-29,No
+1993,Meera Patel,Male,33,Mumbai,91525.09,2895.6,2023-03-20,No
+1249,Ananya Sharma,Male,28,Chennai,58816.53,1906.3,2023-07-28,Yes
+1862,Ananya Gupta,Female,42,New Delhi,57201.39,3444.15,2024-12-09,Yes
+1071,Ananya Gupta,Female,49,Bengaluru,54068.26,1869.91,2024-11-16,No
+1094,Sneha Nair,Female,37,Mumbai,41082.57,537.67,2024-09-25,No
+1589,Karthik Patel,Male,29,Chennai,37953.49,2085.45,2023-08-27,Yes
+1033,Vikram Patel,Male,31,Mumbai,64746.13,2762.33,2024-08-23,Yes
+1844,Priya Gupta,Male,33,New Delhi,68316.43,1754.37,2024-05-12,No
+1448,Arjun Gupta,Male,39,New Delhi,53807.89,1701.53,2023-11-02,No
+1445,Priya Gupta,Male,47,Mumbai,70455.09,1892.22,2023-10-05,No
+1963,Meera Rao,Male,34,Mumbai,63730.29,2100.61,2024-09-21,Yes
+1630,Arjun Verma,Female,36,Chennai,77562.41,1636.97,2023-11-18,No
+1798,Rohan Gupta,Female,39,New Delhi,93695.86,2173.84,2023-03-10,Yes
+1077,Arjun Reddy,Female,19,New Delhi,77044.54,2066.6,2023-09-07,Yes
+1084,Diya Iyer,Female,31,New Delhi,67006.59,1948.03,2024-11-02,Yes
+1582,Arjun Rao,Female,51,Chennai,48308.97,1851.33,2024-03-04,No
+1082,Sneha Patel,Male,20,New Delhi,33857.4,2275.16,2024-01-02,Yes
+1457,Priya Sharma,Female,18,New Delhi,44672.65,1757.41,2024-04-01,No
+1796,Karthik Rao,Female,34,Chennai,54698.43,1565.04,2024-05-12,No
+1436,Rohan Iyer,Male,18,Bengaluru,61143.24,1856.41,2024-09-08,No
+1890,Diya Gupta,Male,33,Mumbai,60928.99,2508.84,2023-09-26,No
+1965,Ananya Gupta,Female,27,Mumbai,67859.34,3107.76,2024-09-09,Yes
+1404,Rohan Patel,Female,37,New Delhi,60696.58,1472.81,2023-06-08,Yes
+2085,Sneha Nair,Male,35,New Delhi,79205.0,1858.48,2024-12-05,Yes
+1668,Arjun Reddy,Male,34,Chennai,46423.2,2294.31,2023-02-09,Yes
+1889,Ananya Verma,Male,45,Mumbai,42174.54,1204.5,2023-01-25,No
+1104,Sneha Iyer,Male,38,New Delhi,72000.48,1464.26,2024-09-24,No
+1823,Sneha Reddy,Female,41,New Delhi,61143.24,2135.34,2023-12-29,No
+1650,Diya Sharma,Male,18,Chennai,48751.86,1858.48,2023-11-12,No
+1062,Sneha Iyer,Female,36,Chennai,58773.92,1692.91,2024-07-25,Yes
+1281,Vikram Patel,Female,32,Chennai,59942.2,1916.41,2023-01-01,No
+1711,Rohan Verma,Female,40,Mumbai,104310.26,2235.91,2024-09-05,No
+1238,Karthik Gupta,Male,33,Chennai,56965.82,1532.52,2024-08-01,No
+1223,Priya Nair,Male,30,New Delhi,63884.42,2901.88,2023-09-08,Yes
+1145,Aarav Patel,Female,27,Mumbai,91161.27,2075.49,2023-01-03,No
+2161,Meera Iyer,Female,30,New Delhi,86703.98,2955.76,2023-07-26,No
+1373,Vikram Patel,Female,29,New Delhi,64727.73,2191.16,2024-01-14,No
+1118,Vikram Reddy,Male,28,Chennai,61974.93,2461.4,2023-09-19,No
+1869,Karthik Verma,Male,18,Mumbai,48569.83,907.97,2023-01-27,Yes
+1250,Vikram Sharma,Male,29,Bengaluru,76227.08,2457.34,2024-07-30,Yes
+2199,Ananya Sharma,Male,32,Mumbai,57448.19,774.45,2023-10-17,No
+1009,Aarav Iyer,Female,30,Bengaluru,70221.95,1439.61,2023-08-29,Yes
+1449,Meera Nair,Female,36,New Delhi,66222.72,2904.49,2024-08-10,No
+1947,Priya Verma,Female,49,New Delhi,58972.54,2420.28,2023-03-20,Yes
+1389,Ananya Rao,Male,55,New Delhi,97680.69,1878.84,2024-07-29,Yes
+1672,Priya Sharma,Male,41,Mumbai,18000.0,2609.27,2024-04-09,No
+1976,Ananya Iyer,Female,26,Mumbai,66055.92,1984.34,2024-07-10,No
+1557,Rohan Iyer,Male,36,Chennai,38329.02,972.6,2024-07-03,Yes
+1460,Vikram Rao,Male,32,Mumbai,22124.96,1713.85,2024-12-13,No
+2146,Priya Iyer,Male,36,Chennai,54043.72,1916.81,2023-02-17,Yes
+1144,Aarav Sharma,Female,41,Chennai,73704.48,2218.0,2024-12-15,No
+1501,Priya Nair,Male,18,Bengaluru,71518.89,2084.34,2023-03-14,No
+2149,Diya Verma,Male,31,Chennai,62707.16,1636.93,2023-04-28,No
+1539,Arjun Sharma,Female,51,Chennai,61143.24,2078.17,2024-05-19,No
+1177,Rohan Sharma,Female,25,Chennai,41357.02,1267.06,2024-11-22,No
+2142,Arjun Reddy,Female,33,Chennai,72881.73,3278.5,2023-08-09,No
+1628,Arjun Patel,Female,40,New Delhi,50608.82,1742.78,2023-03-17,Yes
+1652,Arjun Verma,Male,35,Bengaluru,53231.92,2874.23,2023-12-07,Yes
+1007,Ananya Reddy,Female,30,Chennai,64929.56,2213.46,2023-03-07,Yes
+1852,Arjun Gupta,Female,30,Chennai,50242.53,921.15,2024-02-13,No
+1914,Ananya Verma,Male,25,Bengaluru,44184.4,2608.96,2023-02-16,Yes
+1357,Ananya Sharma,Male,27,New Delhi,48023.46,3444.15,2023-04-06,No
+1329,Karthik Iyer,Female,28,Mumbai,95982.63,1849.31,2023-05-06,Yes
+1759,Karthik Rao,Female,33,New Delhi,53176.47,1636.89,2024-06-05,No
+1899,Rohan Rao,Male,48,New Delhi,36298.99,2869.3,2024-10-26,No
+1258,Vikram Gupta,Male,34,New Delhi,81888.93,2021.71,2024-06-13,No
+1941,Arjun Iyer,Male,41,New Delhi,59416.27,699.68,2023-01-27,No
+1966,Arjun Patel,Male,50,New Delhi,48124.41,1550.18,2023-05-29,Yes
+1984,Ananya Rao,Female,27,New Delhi,53419.52,1716.07,2024-05-22,No
+2106,Rohan Verma,Male,36,Mumbai,61143.24,2207.13,2024-11-06,Yes
+1898,Aarav Patel,Male,33,Mumbai,71515.1,2312.29,2023-01-03,Yes
+1525,Aarav Gupta,Female,28,New Delhi,51101.91,2792.11,2023-10-19,No
+1881,Sneha Iyer,Male,30,Chennai,53802.01,889.1,2024-03-10,No
+1707,Karthik Nair,Female,51,New Delhi,84596.88,1321.08,2023-11-25,No
+1811,Rohan Verma,Male,35,New Delhi,37390.17,2960.25,2024-02-10,No
+2183,Diya Rao,Male,31,New Delhi,67296.39,2173.13,2023-01-03,No
+1440,Rohan Nair,Male,18,Chennai,19884.53,1195.07,2023-11-09,No
+1531,Ananya Sharma,Male,37,Mumbai,61143.24,1389.27,2024-09-14,Yes
+1226,Vikram Gupta,Male,28,Mumbai,101854.75,1569.79,2023-09-21,No
+1228,Vikram Rao,Male,35,Chennai,61494.5,1440.61,2024-01-30,Yes
+2080,Priya Verma,Male,35,Chennai,58717.5,2638.16,2024-03-06,Yes
+1212,Vikram Gupta,Male,27,Bengaluru,40501.42,1190.03,2024-09-19,Yes
+1079,Vikram Iyer,Male,28,Mumbai,54354.07,2044.73,2024-11-03,Yes
+1148,Meera Rao,Male,40,Mumbai,75569.39,1694.32,2024-04-04,No
+1636,Meera Gupta,Female,18,Bengaluru,53271.8,2611.87,2023-06-27,No
+1762,Arjun Gupta,Male,30,Bengaluru,37342.82,2219.36,2024-11-04,Yes
+1634,Arjun Sharma,Male,20,New Delhi,58108.9,1912.87,2023-10-08,No
+1133,Vikram Reddy,Female,29,Mumbai,55455.5,1137.49,2023-09-25,Yes
+1845,Sneha Gupta,Female,43,Mumbai,64681.25,2339.08,2024-12-16,No
+1408,Rohan Sharma,Female,42,Bengaluru,61299.62,2249.97,2023-07-24,No
+1723,Arjun Patel,Female,39,New Delhi,99340.13,2771.02,2023-03-02,Yes
+1507,Rohan Gupta,Female,26,Mumbai,92487.79,1198.74,2023-01-25,Yes
+2092,Arjun Nair,Female,35,New Delhi,61143.24,1526.04,2024-03-11,No
+1504,Sneha Rao,Female,27,New Delhi,65818.05,2086.65,2024-12-08,Yes
+2136,Aarav Gupta,Female,34,Mumbai,47055.93,1076.53,2024-11-08,No
+1347,Meera Nair,Female,33,Mumbai,66616.86,2119.86,2023-12-02,No
+1386,Sneha Rao,Female,33,Chennai,55554.87,1164.38,2024-06-22,No
+1000,Karthik Iyer,Female,37,Bengaluru,43280.29,2315.28,2023-03-03,Yes
+1360,Aarav Reddy,Male,18,Mumbai,49183.03,2200.25,2023-05-21,No
+2176,Rohan Iyer,Female,48,Mumbai,64565.61,2488.25,2024-09-14,No
+1475,Priya Nair,Female,18,Mumbai,71730.97,3164.45,2023-08-17,Yes
+1839,Ananya Iyer,Female,18,Mumbai,38211.72,1708.57,2023-10-28,Yes
+1813,Diya Rao,Male,40,New Delhi,50855.53,2290.28,2024-11-19,Yes
+1172,Meera Gupta,Male,48,New Delhi,56326.86,650.59,2024-03-24,Yes
+1450,Ananya Patel,Male,37,New Delhi,57398.49,1628.33,2023-11-10,Yes
+1125,Priya Patel,Male,51,New Delhi,70902.02,2453.67,2023-08-19,No
+1731,Karthik Nair,Female,26,Bengaluru,64322.76,2014.56,2024-12-13,No
+1530,Vikram Sharma,Female,33,Bengaluru,50814.9,1447.54,2023-08-16,No
+1090,Aarav Reddy,Female,31,Chennai,42516.31,1756.35,2024-06-03,Yes
+1181,Aarav Patel,Male,51,New Delhi,42783.31,1815.94,2024-11-29,No
+1708,Rohan Sharma,Male,27,Bengaluru,65949.92,2424.47,2023-08-18,No
+1414,Aarav Patel,Female,34,Bengaluru,69243.93,1583.73,2024-09-09,No
+1251,Karthik Verma,Female,26,Mumbai,35259.88,1907.46,2024-10-29,Yes
+1069,Arjun Patel,Male,27,Mumbai,84940.05,1460.9,2024-01-25,Yes
+1131,Karthik Patel,Male,36,Chennai,79327.84,2019.04,2024-12-12,No
+1300,Ananya Nair,Female,18,New Delhi,85158.62,1337.38,2023-08-28,No
+2173,Arjun Rao,Male,19,Bengaluru,33792.98,1503.49,2023-08-19,No
+1326,Sneha Gupta,Female,46,Mumbai,61965.47,2038.15,2023-03-09,Yes
+1499,Aarav Rao,Female,25,New Delhi,59032.8,1312.55,2024-06-12,No
+1715,Sneha Gupta,Female,40,Mumbai,61143.24,3058.02,2024-05-15,No
+2022,Meera Patel,Female,35,New Delhi,58645.41,2379.5,2023-10-18,Yes
+1495,Arjun Patel,Male,32,Bengaluru,53496.08,1028.88,2023-10-15,Yes
+2158,Vikram Reddy,Male,33,Mumbai,37312.98,2266.5,2024-04-17,No
+1338,Vikram Reddy,Male,51,Mumbai,65995.69,2707.91,2024-07-31,No
+1421,Aarav Rao,Female,33,Mumbai,60186.0,2709.94,2023-06-09,Yes
+1164,Arjun Gupta,Female,37,Bengaluru,103864.04,2790.19,2023-12-22,No
+1028,Diya Rao,Male,65,Chennai,40911.8,1621.69,2023-09-15,No
+1516,Diya Iyer,Male,33,Bengaluru,57905.58,2160.75,2024-05-03,Yes
+1193,Vikram Sharma,Male,33,Chennai,66262.87,3029.8,2023-03-30,Yes
+1682,Aarav Verma,Female,51,Bengaluru,87918.98,2091.68,2023-01-17,Yes
+1841,Sneha Rao,Female,49,New Delhi,75550.12,1242.02,2023-08-21,Yes
+1169,Sneha Patel,Female,27,New Delhi,61591.67,1464.03,2024-08-20,No
+1764,Ananya Reddy,Male,33,New Delhi,55354.16,2281.52,2023-11-30,No
+1173,Vikram Gupta,Female,47,Bengaluru,58933.01,526.49,2023-12-04,Yes
+1518,Arjun Nair,Female,24,Mumbai,18109.93,1554.19,2024-07-26,No
+1996,Ananya Rao,Male,38,Bengaluru,71564.9,2940.51,2023-05-25,Yes
+1756,Priya Reddy,Male,40,New Delhi,93910.22,2209.56,2024-08-23,Yes
+1491,Ananya Verma,Male,46,Bengaluru,60540.07,1549.42,2023-07-24,No
+1073,Sneha Iyer,Male,21,Bengaluru,72432.1,2175.19,2023-11-20,No
+2041,Sneha Verma,Female,57,Mumbai,36381.34,2648.95,2024-11-04,No
+1587,Vikram Gupta,Female,35,Chennai,71205.18,2053.11,2023-01-26,Yes
+1657,Priya Gupta,Male,22,New Delhi,61143.24,2139.23,2024-10-16,No
+1234,Diya Gupta,Male,39,New Delhi,58471.92,1637.87,2024-11-11,Yes
+1214,Rohan Verma,Female,45,Mumbai,47902.76,1145.11,2024-05-15,No
+1162,Meera Verma,Female,44,New Delhi,73783.87,2312.21,2024-05-29,No
+1132,Rohan Iyer,Female,18,New Delhi,40632.73,1624.78,2024-12-11,Yes
+1838,Karthik Verma,Female,30,New Delhi,27962.11,1488.82,2023-06-07,No
+1843,Priya Sharma,Male,18,Bengaluru,42096.1,2323.27,2023-12-17,No
+2018,Aarav Sharma,Female,18,Bengaluru,89987.51,1858.48,2023-01-10,Yes
+1185,Vikram Rao,Female,37,Mumbai,81521.27,1858.48,2024-12-03,Yes
+1041,Vikram Patel,Female,32,Chennai,68901.09,2469.89,2024-02-04,No
+1108,Sneha Gupta,Male,37,Bengaluru,18000.0,2087.39,2024-08-11,Yes
+1921,Karthik Sharma,Male,44,Bengaluru,38831.89,1774.52,2023-08-08,No
+1568,Arjun Gupta,Male,46,Mumbai,54788.68,1203.12,2023-02-25,No
+1953,Rohan Patel,Male,35,Mumbai,93021.39,2595.07,2024-04-12,Yes
+2053,Vikram Sharma,Male,28,Mumbai,101062.23,2890.0,2023-07-19,No
+2197,Sneha Nair,Female,39,Mumbai,85174.32,2207.41,2024-04-30,No
+1483,Sneha Patel,Male,20,Chennai,42511.28,2094.65,2023-11-03,No
+1468,Sneha Nair,Female,32,New Delhi,104310.26,2026.78,2024-02-04,No
+1024,Vikram Verma,Male,34,New Delhi,61143.24,1646.84,2023-06-04,No
+2099,Vikram Gupta,Female,28,New Delhi,30346.27,1751.72,2023-02-18,Yes
+1730,Arjun Verma,Female,51,New Delhi,61852.84,1858.48,2023-05-11,Yes
+1812,Diya Verma,Female,38,Bengaluru,61143.24,2233.85,2023-07-12,Yes
+2189,Diya Sharma,Female,22,New Delhi,70249.06,1858.48,2024-06-08,No
+1366,Aarav Sharma,Male,40,Bengaluru,81751.9,2309.59,2023-12-16,Yes
+1911,Karthik Verma,Male,35,Bengaluru,50617.33,2633.36,2023-02-19,Yes
+2093,Ananya Rao,Female,21,New Delhi,31409.42,1847.4,2024-03-23,Yes
+1383,Priya Verma,Female,28,Bengaluru,34113.37,1533.28,2023-12-14,No
+1454,Ananya Gupta,Female,50,New Delhi,79415.91,1650.99,2024-03-15,Yes
+1264,Sneha Reddy,Female,33,Chennai,104310.26,2367.41,2023-08-30,Yes
+1820,Meera Iyer,Female,19,Bengaluru,69685.09,2412.0,2024-12-20,Yes
+1232,Sneha Rao,Male,20,Mumbai,82861.09,3444.15,2024-05-03,No
+1444,Priya Reddy,Male,18,New Delhi,36184.0,1381.56,2023-10-27,No
+1395,Sneha Iyer,Female,36,Bengaluru,87934.63,1824.09,2024-06-08,No
+2081,Aarav Patel,Female,31,New Delhi,78605.15,630.53,2024-08-01,Yes
+1176,Diya Rao,Male,29,Chennai,37233.56,1460.41,2024-04-28,No
+1018,Priya Rao,Male,20,Mumbai,44627.9,1400.36,2024-01-29,No
+2091,Sneha Sharma,Male,42,Mumbai,74758.57,3246.18,2023-06-23,No
+1760,Rohan Reddy,Female,23,New Delhi,41366.58,1578.7,2024-05-21,Yes
+1900,Meera Gupta,Male,33,Mumbai,58435.4,490.63,2023-08-16,Yes
+1595,Priya Sharma,Female,39,Bengaluru,71568.55,1239.52,2023-11-12,No
+1061,Vikram Sharma,Male,38,Mumbai,33816.34,1858.48,2023-05-20,Yes
+1272,Arjun Nair,Female,18,New Delhi,67233.2,1630.16,2024-04-12,Yes
+2168,Vikram Patel,Female,26,Mumbai,69384.23,1798.84,2024-07-08,No
+1278,Rohan Sharma,Male,27,Chennai,28837.08,661.71,2024-05-20,No
+2132,Priya Sharma,Male,31,New Delhi,57603.74,2109.13,2023-11-22,Yes
+1694,Arjun Gupta,Male,33,Chennai,42944.53,557.54,2023-09-25,No
+1368,Rohan Reddy,Female,33,New Delhi,55333.33,2062.04,2023-02-27,No
+1961,Aarav Nair,Male,42,New Delhi,62632.71,1980.03,2024-03-10,Yes
+1887,Aarav Sharma,Female,33,New Delhi,58569.88,1383.11,2024-08-11,Yes
+1932,Aarav Reddy,Male,23,New Delhi,69179.87,2762.44,2024-07-12,Yes
+1904,Arjun Gupta,Male,18,Mumbai,51474.75,1536.44,2024-12-08,No
+1834,Arjun Sharma,Male,41,Mumbai,72912.14,994.25,2024-03-21,Yes
+1547,Arjun Iyer,Female,22,Mumbai,47391.2,849.02,2023-11-08,Yes
+2004,Priya Nair,Male,51,Chennai,70879.1,2962.63,2023-03-26,No
+1688,Priya Gupta,Female,18,Mumbai,68518.25,1167.22,2023-11-12,Yes
+1456,Karthik Patel,Female,26,New Delhi,64909.92,3213.29,2024-07-16,Yes
+1393,Sneha Rao,Male,40,Mumbai,23524.99,1711.85,2024-01-11,No
+1675,Priya Nair,Male,50,New Delhi,69875.32,1959.3,2023-12-07,Yes
+1988,Meera Patel,Female,38,Bengaluru,62145.76,903.51,2023-05-08,No
+1728,Priya Rao,Male,47,New Delhi,57278.34,1289.24,2023-02-28,Yes
+1419,Karthik Iyer,Female,31,Mumbai,58785.7,2220.11,2023-03-27,Yes
+1375,Aarav Nair,Female,32,Chennai,49940.09,2553.87,2024-09-04,Yes
+1412,Ananya Iyer,Male,33,Mumbai,50346.62,1680.13,2023-11-19,Yes
+1074,Meera Sharma,Male,40,Mumbai,30847.91,1951.92,2023-12-23,Yes
+2164,Priya Iyer,Male,41,Mumbai,84661.59,1009.25,2023-02-13,Yes
+1935,Vikram Nair,Male,48,New Delhi,40768.87,1637.87,2024-08-06,Yes
+1500,Ananya Verma,Female,18,Chennai,49477.78,1227.59,2024-12-16,No
+1867,Diya Sharma,Female,45,Bengaluru,59609.66,1419.4,2023-08-15,No
+1616,Priya Iyer,Female,18,New Delhi,61387.53,2653.49,2024-01-27,No
+1114,Priya Reddy,Male,35,Chennai,76827.56,1813.24,2023-10-17,Yes
+1417,Aarav Iyer,Male,38,New Delhi,104310.26,2687.11,2024-03-21,Yes
+1601,Rohan Iyer,Female,42,Bengaluru,85937.72,652.45,2023-09-12,No
+1604,Meera Sharma,Male,18,Chennai,60552.83,1435.68,2024-03-11,Yes
+1089,Aarav Nair,Male,34,New Delhi,38552.26,1818.26,2024-10-27,No
+2191,Ananya Reddy,Female,26,Bengaluru,66403.21,1046.84,2024-11-22,Yes
+1753,Ananya Iyer,Female,24,Bengaluru,42310.75,2112.28,2024-07-07,No
+1498,Ananya Verma,Male,33,Mumbai,84860.77,1519.38,2024-07-14,Yes
+1950,Diya Iyer,Female,28,Chennai,82863.74,1606.5,2024-09-16,Yes
+2194,Priya Patel,Male,18,New Delhi,51930.95,1743.76,2024-05-22,No
+1011,Rohan Reddy,Female,23,Bengaluru,69195.94,1288.6,2023-11-26,No
+1396,Vikram Nair,Female,40,Mumbai,40571.29,1950.15,2023-03-24,Yes
+1814,Diya Nair,Female,26,New Delhi,84597.34,3444.15,2024-04-19,Yes
+1555,Ananya Gupta,Female,57,Mumbai,84330.74,2336.74,2024-06-09,Yes
+1042,Sneha Reddy,Female,43,Chennai,62205.67,2673.96,2023-01-04,No
+1167,Rohan Gupta,Male,33,Mumbai,21312.53,3444.15,2024-06-11,Yes
+1416,Karthik Reddy,Male,26,New Delhi,63434.11,3444.15,2023-10-06,No
+1576,Rohan Reddy,Female,19,Chennai,61978.94,2165.73,2023-08-30,Yes
+1267,Diya Patel,Male,33,Chennai,70646.02,3419.78,2023-09-08,No
+1874,Priya Sharma,Female,41,Mumbai,42482.97,1668.54,2024-04-30,Yes
+1426,Sneha Gupta,Male,44,Chennai,70030.54,2425.08,2024-04-28,No
+1690,Vikram Verma,Male,33,Chennai,56157.26,1410.72,2023-11-30,No
+1544,Rohan Iyer,Female,19,Mumbai,97585.56,1475.13,2023-09-18,Yes
+2165,Priya Patel,Female,39,New Delhi,59094.82,1444.49,2023-05-28,Yes
+1674,Diya Verma,Male,29,New Delhi,36751.57,2838.86,2023-01-02,No
+1689,Sneha Reddy,Male,36,Bengaluru,38791.97,1642.28,2023-05-01,No
+1159,Aarav Reddy,Male,47,Mumbai,56168.27,1723.48,2024-11-02,No
+1958,Karthik Nair,Male,37,Bengaluru,89042.4,1858.48,2023-02-10,Yes
+1257,Meera Patel,Female,40,New Delhi,78351.08,1858.48,2023-10-14,No
+1918,Vikram Rao,Male,39,Bengaluru,41992.72,1011.55,2024-07-06,No
+1335,Meera Rao,Male,25,New Delhi,62509.88,858.03,2023-04-18,Yes
+1015,Sneha Iyer,Female,31,New Delhi,35525.49,1220.34,2023-12-03,No
+1977,Diya Verma,Male,18,New Delhi,70987.75,1644.67,2023-07-03,No
+1324,Arjun Iyer,Male,20,Bengaluru,71182.5,2798.17,2024-01-06,Yes
+1768,Meera Gupta,Female,29,New Delhi,42106.31,757.49,2023-06-24,No
+1607,Diya Nair,Female,42,New Delhi,67527.95,1809.31,2024-09-03,Yes
+2094,Rohan Nair,Female,49,New Delhi,58986.37,1793.78,2023-06-14,No
+2105,Aarav Rao,Male,18,Chennai,29061.26,1774.4,2023-01-16,No
+1222,Aarav Patel,Female,31,Bengaluru,57749.66,1394.68,2023-04-06,No
+1179,Aarav Patel,Male,47,Mumbai,59245.53,2191.13,2024-07-06,Yes
+1099,Rohan Sharma,Male,19,Mumbai,54675.01,1487.38,2023-11-24,No
+1757,Rohan Sharma,Male,22,New Delhi,88879.43,2978.79,2023-08-28,No
+1521,Rohan Gupta,Male,33,Bengaluru,72033.14,1778.28,2024-06-21,Yes
+1761,Meera Verma,Male,18,New Delhi,70276.95,413.19,2024-08-22,Yes
+1022,Meera Rao,Male,49,Mumbai,45894.91,2248.86,2023-08-19,Yes
+1356,Karthik Rao,Female,38,New Delhi,77041.07,1779.37,2023-07-27,Yes
+1733,Karthik Reddy,Male,22,Chennai,30698.23,1309.01,2024-06-13,No
+2032,Ananya Patel,Female,22,Mumbai,58794.8,1610.75,2023-11-05,Yes
+2153,Aarav Iyer,Male,27,New Delhi,18554.98,2944.52,2023-06-14,Yes
+1611,Rohan Iyer,Male,42,Mumbai,38178.34,1853.07,2023-11-23,No
+2058,Ananya Gupta,Female,26,New Delhi,61143.24,2309.79,2023-05-24,Yes
+1340,Rohan Patel,Female,33,New Delhi,26473.71,2507.4,2024-07-10,Yes
+1431,Priya Nair,Female,30,New Delhi,52516.64,1697.79,2023-03-17,No
+1846,Sneha Iyer,Female,22,New Delhi,65255.54,378.26,2024-07-29,No
+1217,Aarav Verma,Female,33,Bengaluru,56288.84,940.96,2024-05-25,No
+1203,Sneha Rao,Male,33,Mumbai,66929.16,1663.53,2024-01-23,No
+2072,Vikram Verma,Female,21,Mumbai,75122.31,1841.15,2024-04-13,Yes
+1999,Meera Reddy,Male,39,New Delhi,26153.02,1207.53,2023-01-16,No
+1093,Karthik Reddy,Male,27,Bengaluru,67606.15,1600.76,2023-04-26,Yes
+1864,Diya Reddy,Male,29,New Delhi,66313.86,1630.48,2024-02-20,No
+1068,Sneha Gupta,Female,29,New Delhi,32268.34,1055.74,2024-01-01,No
+1970,Arjun Patel,Male,18,New Delhi,67371.37,1236.84,2024-09-12,No
+1284,Karthik Iyer,Female,30,Bengaluru,51173.71,2908.2,2023-11-27,Yes
+1696,Arjun Gupta,Male,25,New Delhi,40760.51,1723.3,2023-11-18,Yes
+1085,Arjun Rao,Female,33,Chennai,28522.96,1911.4,2023-07-22,Yes
+1434,Ananya Verma,Female,33,Mumbai,56263.88,1744.86,2024-07-23,Yes
+1861,Priya Iyer,Female,29,New Delhi,83239.38,1524.58,2024-09-26,Yes
+1153,Aarav Rao,Male,25,Mumbai,78486.75,1782.33,2023-10-07,Yes
+1075,Priya Rao,Female,37,New Delhi,46357.15,1959.99,2024-09-26,No
+1789,Karthik Sharma,Male,45,Chennai,65765.64,2733.55,2023-08-09,No
+1580,Sneha Reddy,Female,36,Chennai,63464.98,1269.31,2023-11-17,No
+1446,Vikram Iyer,Male,47,Bengaluru,61089.43,2660.91,2024-06-10,No
+1703,Meera Iyer,Male,45,New Delhi,50815.22,1462.19,2023-08-13,Yes
+1188,Vikram Verma,Female,60,Bengaluru,42197.56,1786.35,2024-04-19,No
+1271,Sneha Gupta,Female,26,Chennai,72596.66,1573.44,2024-03-23,No
+1236,Priya Iyer,Female,42,New Delhi,60284.86,1559.85,2024-02-11,No
+1487,Sneha Rao,Female,36,Chennai,99650.04,2058.47,2024-05-29,No
+1559,Meera Sharma,Male,38,New Delhi,52610.83,1686.06,2023-06-01,Yes
+1117,Karthik Verma,Female,29,New Delhi,22756.22,1872.36,2023-08-10,No
+1637,Arjun Rao,Female,18,New Delhi,89348.98,305.56,2024-08-10,Yes
+2118,Priya Nair,Female,34,Bengaluru,72942.91,3066.1,2023-07-24,Yes
+1801,Sneha Nair,Female,30,Chennai,45578.27,2058.66,2024-10-07,No
+1750,Diya Nair,Female,32,New Delhi,71173.71,1694.55,2024-12-04,No
+1512,Diya Sharma,Male,26,Mumbai,87766.59,1858.48,2023-05-04,No
+1633,Diya Rao,Female,31,Mumbai,61143.24,2029.08,2024-06-24,No
+1849,Rohan Iyer,Female,33,Mumbai,66148.81,1399.59,2023-10-10,Yes
+2055,Karthik Nair,Female,35,Chennai,58177.91,1858.48,2024-03-25,No
+1925,Diya Reddy,Female,33,Mumbai,61143.24,1993.99,2023-07-12,No
+1126,Vikram Iyer,Female,41,Mumbai,37595.35,1357.35,2024-11-05,No
+1790,Diya Reddy,Female,55,New Delhi,33506.8,2847.97,2023-11-21,No
+1829,Karthik Sharma,Female,49,New Delhi,74113.77,1569.22,2024-04-28,No
+1116,Rohan Iyer,Male,34,Chennai,61143.24,1641.16,2023-07-21,No
+1473,Diya Verma,Male,59,Chennai,61479.05,2088.29,2024-11-03,No
+1740,Ananya Patel,Male,21,Bengaluru,41458.13,1704.74,2023-09-11,Yes
+2050,Meera Reddy,Male,33,Chennai,80881.63,1279.61,2024-01-14,Yes
+1057,Priya Iyer,Male,30,New Delhi,26165.38,923.06,2023-10-26,Yes
+1603,Sneha Patel,Female,46,New Delhi,42917.23,2343.35,2024-06-25,Yes
+1786,Meera Rao,Male,27,Chennai,68476.86,1934.48,2023-07-30,Yes
+1830,Vikram Sharma,Male,33,New Delhi,86048.87,2901.95,2023-01-26,Yes
+1119,Meera Rao,Male,35,Mumbai,48278.18,1317.29,2023-10-18,No
+1656,Ananya Rao,Male,28,New Delhi,36905.91,2284.64,2024-03-27,Yes
+1978,Priya Sharma,Male,34,New Delhi,39757.88,1108.56,2024-07-23,No
+1998,Karthik Nair,Male,18,Mumbai,59883.3,1128.7,2024-05-22,No
+1105,Arjun Reddy,Female,18,New Delhi,56277.68,1312.46,2023-02-23,No
+1635,Sneha Reddy,Female,42,Mumbai,54966.12,1783.53,2023-07-30,Yes
+1369,Diya Nair,Female,37,Chennai,91014.39,1545.91,2023-09-27,Yes
+1268,Meera Sharma,Female,33,Chennai,59934.0,2837.61,2023-04-21,No
+1655,Priya Patel,Female,29,Mumbai,82248.79,1234.14,2024-09-06,Yes
+1819,Diya Iyer,Female,34,Mumbai,95079.42,1670.41,2023-04-21,No
+1822,Priya Verma,Male,40,New Delhi,69581.22,1515.24,2023-09-23,Yes
+1046,Aarav Rao,Female,29,Chennai,71381.01,1685.18,2023-01-04,Yes
+1349,Meera Sharma,Female,28,Mumbai,53525.21,2308.38,2024-07-12,No
+1773,Vikram Reddy,Male,18,New Delhi,57741.1,1977.51,2024-06-23,No
+1195,Aarav Iyer,Female,18,Mumbai,50071.37,3042.23,2023-03-05,Yes
+1102,Ananya Gupta,Male,34,Chennai,56388.57,2500.59,2023-09-27,No
+1004,Karthik Iyer,Female,32,Mumbai,46877.18,1338.82,2024-02-11,Yes
+1619,Vikram Nair,Female,33,Bengaluru,66845.34,1192.06,2024-01-02,Yes
+1571,Aarav Patel,Male,22,Bengaluru,61946.01,2482.09,2024-11-10,Yes
+1052,Vikram Rao,Female,34,Mumbai,64883.43,2517.27,2024-03-18,No
+1263,Karthik Nair,Male,18,New Delhi,88458.87,1955.07,2023-11-22,Yes
+2134,Sneha Gupta,Male,26,New Delhi,44462.12,1908.07,2023-04-22,No
+1443,Aarav Iyer,Male,36,Chennai,69113.12,2050.31,2024-02-01,No
+2036,Arjun Reddy,Female,22,New Delhi,59493.37,1976.18,2023-08-31,Yes
+1782,Sneha Rao,Male,22,New Delhi,62706.1,1882.77,2023-05-02,No
+1837,Priya Iyer,Female,40,New Delhi,78336.72,1376.22,2024-11-25,No
+1919,Arjun Sharma,Female,18,Chennai,84526.29,2668.71,2024-04-16,Yes
+1691,Diya Iyer,Female,48,New Delhi,49020.88,1680.36,2023-11-20,Yes
+1304,Arjun Nair,Female,31,Chennai,85163.16,665.95,2024-01-19,Yes
+1341,Ananya Patel,Male,44,Mumbai,51799.17,1458.8,2024-06-20,Yes
+1940,Diya Nair,Female,35,New Delhi,61143.24,1349.68,2023-06-16,Yes
+1313,Arjun Rao,Female,53,New Delhi,76862.85,2327.34,2023-05-26,Yes
+1149,Priya Rao,Female,42,New Delhi,49847.95,2100.45,2024-05-23,No
+1124,Ananya Sharma,Male,33,Mumbai,57019.4,1480.42,2023-06-25,No
+2103,Priya Iyer,Male,45,Mumbai,18000.0,1729.1,2023-10-06,Yes
+1574,Rohan Reddy,Female,47,New Delhi,62702.81,2107.56,2024-12-15,Yes
+1697,Ananya Iyer,Female,37,Chennai,50541.75,1895.0,2023-02-17,Yes
+1664,Aarav Verma,Female,35,Bengaluru,62404.65,1056.78,2024-06-01,No
+1050,Sneha Nair,Male,28,Mumbai,42744.46,1858.48,2024-01-26,No
+1933,Diya Reddy,Male,33,New Delhi,65358.69,1434.94,2023-12-29,No
+1726,Meera Verma,Female,43,Mumbai,63312.65,1228.57,2023-11-01,Yes
+1799,Ananya Iyer,Female,34,Mumbai,81099.62,1423.14,2024-11-17,No
+1833,Aarav Iyer,Male,29,Bengaluru,53673.58,2616.0,2024-05-01,Yes
+1353,Ananya Verma,Male,20,New Delhi,68003.88,1965.02,2023-07-04,Yes
+2195,Karthik Nair,Male,35,Mumbai,35333.27,1567.84,2024-10-30,Yes
+1142,Vikram Reddy,Male,18,Chennai,79411.39,2790.41,2023-04-10,Yes
+1470,Meera Iyer,Male,45,New Delhi,70208.22,1024.38,2023-12-28,Yes
+2003,Ananya Sharma,Female,22,New Delhi,66711.43,1013.25,2023-01-20,Yes
+1653,Rohan Rao,Female,61,Bengaluru,67713.39,1922.39,2024-03-26,Yes
+1399,Karthik Reddy,Male,19,Chennai,34273.62,1780.46,2024-10-21,Yes
+1973,Arjun Iyer,Male,19,Mumbai,55783.44,1260.88,2024-12-01,No
+1992,Priya Gupta,Male,40,Bengaluru,41272.92,2036.05,2023-03-24,Yes
+1320,Rohan Sharma,Female,61,New Delhi,45525.94,2458.02,2023-10-18,No
+1019,Diya Rao,Male,32,Mumbai,61266.27,1444.03,2023-05-11,No
+1684,Vikram Nair,Female,32,New Delhi,48814.93,1601.38,2024-12-05,No
+1035,Ananya Patel,Female,40,New Delhi,93181.61,2580.0,2023-11-28,No
+1824,Aarav Rao,Female,33,Mumbai,53946.46,2624.41,2023-09-11,No
+1902,Ananya Iyer,Female,53,Mumbai,50991.28,2323.74,2023-05-13,No
+1505,Diya Gupta,Female,30,New Delhi,104310.26,1343.45,2024-08-29,Yes
+1827,Sneha Verma,Female,18,New Delhi,48851.61,1676.44,2024-04-28,Yes
+2112,Sneha Sharma,Female,40,Bengaluru,57777.26,1693.65,2024-05-11,No
+1407,Meera Iyer,Male,49,Mumbai,79428.42,3349.04,2023-09-24,No
+1817,Priya Gupta,Male,35,Mumbai,73713.31,1809.36,2023-05-01,No
+1866,Rohan Reddy,Female,21,Bengaluru,54564.45,1870.84,2024-10-24,Yes
+1537,Rohan Rao,Female,36,New Delhi,75557.82,1087.24,2024-03-07,No
+1758,Ananya Reddy,Female,30,Mumbai,53616.54,1648.4,2024-04-29,Yes
+2111,Priya Reddy,Male,30,New Delhi,61143.24,1571.21,2023-03-08,No
+1968,Meera Sharma,Female,29,Mumbai,65822.6,1100.75,2023-07-13,Yes
+1038,Karthik Sharma,Female,34,New Delhi,40101.92,1433.89,2024-01-10,No
+1175,Ananya Patel,Male,49,Bengaluru,57740.14,745.94,2024-12-17,Yes
+1245,Meera Reddy,Male,40,Bengaluru,84449.81,3444.15,2024-02-25,No
+1810,Meera Iyer,Male,35,Mumbai,39477.7,1794.16,2024-04-25,Yes
+2033,Rohan Verma,Female,33,New Delhi,81497.29,2219.46,2024-06-16,Yes
+1784,Rohan Rao,Female,33,Mumbai,44370.9,1013.82,2024-07-28,Yes
+1489,Priya Sharma,Male,35,Bengaluru,45201.94,1575.67,2024-11-23,No
+1154,Ananya Rao,Male,39,Mumbai,55228.18,1535.59,2024-09-19,No
+1638,Aarav Patel,Female,40,Mumbai,54589.83,695.94,2024-09-19,Yes
+1662,Priya Sharma,Female,24,New Delhi,57052.63,2333.37,2023-03-07,Yes
+1853,Karthik Verma,Male,31,Mumbai,44453.92,1604.56,2024-07-17,Yes
+1287,Aarav Verma,Male,32,New Delhi,80821.52,1313.49,2023-12-24,No
+1625,Ananya Rao,Female,18,Chennai,70193.65,1984.52,2023-07-29,Yes
+2169,Karthik Sharma,Female,26,Chennai,61143.24,1548.19,2023-12-03,Yes
+1685,Rohan Verma,Male,28,New Delhi,43065.3,1858.48,2023-02-26,No
+2143,Karthik Verma,Female,28,Chennai,102487.63,2107.91,2023-01-04,Yes
+1946,Arjun Patel,Female,36,Bengaluru,61770.39,1497.34,2024-11-13,Yes
+1569,Aarav Reddy,Female,46,Mumbai,76770.79,2626.27,2023-09-13,Yes
+2186,Arjun Sharma,Male,30,Mumbai,58879.4,3159.15,2023-08-18,Yes
+1734,Ananya Patel,Female,30,Bengaluru,93030.09,2260.53,2023-12-28,No
+1792,Diya Verma,Male,30,New Delhi,43204.0,1897.18,2023-09-17,Yes
+1017,Rohan Rao,Female,22,New Delhi,31855.71,1548.49,2023-03-27,Yes
+1127,Diya Verma,Male,35,Mumbai,63421.8,2552.88,2023-08-23,Yes
+1322,Diya Rao,Male,27,Mumbai,76151.59,2455.11,2023-08-26,No
+1255,Vikram Verma,Male,45,Chennai,61143.24,2055.84,2024-02-08,Yes
+2187,Arjun Reddy,Male,41,New Delhi,65348.31,2527.5,2024-02-02,Yes
+1927,Ananya Verma,Female,35,Bengaluru,38724.5,1209.37,2023-11-07,No
+1190,Sneha Nair,Male,26,New Delhi,56949.19,919.58,2024-10-22,Yes
+1115,Priya Rao,Female,29,Bengaluru,75612.47,2084.88,2024-09-30,Yes
+1964,Rohan Sharma,Female,33,Bengaluru,104310.26,1729.25,2023-02-24,No
+1606,Karthik Nair,Female,35,New Delhi,61143.24,1649.17,2024-10-21,Yes
+1180,Karthik Patel,Female,28,Bengaluru,37044.04,975.82,2024-01-15,No
+1301,Sneha Patel,Female,22,New Delhi,61143.24,1634.62,2023-03-07,No
+1496,Diya Rao,Female,30,Mumbai,72998.04,3444.15,2024-06-20,No
+1348,Ananya Nair,Male,47,New Delhi,46570.82,1858.48,2023-04-29,Yes
+2075,Ananya Sharma,Female,40,Mumbai,63818.23,1911.95,2023-01-04,No
+1036,Karthik Rao,Female,26,Bengaluru,79812.51,1119.45,2024-03-06,Yes
+1744,Aarav Reddy,Female,50,Mumbai,61143.24,1565.87,2024-07-03,No
+2030,Karthik Nair,Female,19,Chennai,18000.0,1806.51,2023-01-18,No
+1517,Meera Reddy,Female,38,New Delhi,61143.24,1858.48,2024-07-11,Yes
+1372,Vikram Gupta,Female,22,Mumbai,58091.41,2021.95,2023-09-25,Yes
+1045,Arjun Nair,Male,26,Chennai,64488.35,2321.28,2024-05-05,Yes
+1476,Rohan Nair,Female,34,New Delhi,67411.07,2193.4,2023-06-17,No
+1157,Priya Verma,Female,30,Bengaluru,59036.28,763.7,2023-05-21,No
+2087,Rohan Gupta,Male,36,New Delhi,62981.24,2142.47,2024-06-25,Yes
+1171,Vikram Rao,Male,55,New Delhi,64382.24,1892.11,2023-01-11,Yes
+1016,Ananya Reddy,Female,18,Mumbai,66818.81,1345.98,2024-01-28,No
+1511,Rohan Verma,Male,42,New Delhi,42987.59,2047.38,2023-05-09,Yes
+1048,Arjun Sharma,Male,32,Mumbai,86364.55,1907.12,2023-03-03,Yes
+1191,Aarav Verma,Female,36,Mumbai,59454.88,1858.48,2024-09-16,No
+1546,Sneha Verma,Male,27,Mumbai,75645.44,1446.74,2023-08-12,No
+1515,Arjun Iyer,Male,51,Bengaluru,68474.81,2136.68,2024-04-06,Yes
+1658,Priya Rao,Female,38,Mumbai,68150.44,1612.75,2023-08-14,Yes
+2048,Diya Nair,Female,18,Bengaluru,58902.03,1063.09,2024-03-15,No
+1828,Ananya Iyer,Female,20,Bengaluru,58943.29,1269.05,2024-09-12,No
+2043,Arjun Sharma,Male,18,New Delhi,70448.14,1853.98,2024-12-03,Yes
+1480,Ananya Rao,Male,25,Bengaluru,65998.38,1833.29,2024-08-06,No
+1959,Ananya Iyer,Male,35,Mumbai,65496.54,1858.48,2024-07-18,Yes
+2171,Rohan Sharma,Male,25,New Delhi,46623.79,1940.35,2024-03-03,No
+1283,Aarav Sharma,Female,40,Mumbai,66480.44,2475.37,2024-09-20,No
+2069,Aarav Sharma,Male,35,New Delhi,61143.24,961.07,2023-12-24,No
+1797,Ananya Iyer,Male,46,New Delhi,61143.24,3101.32,2023-04-24,Yes
+2150,Diya Rao,Female,31,New Delhi,53559.81,2109.65,2024-04-20,No
+1225,Aarav Rao,Male,19,Bengaluru,69033.05,2188.1,2023-08-22,Yes
+1026,Diya Nair,Male,33,New Delhi,51367.27,2045.68,2024-04-22,No
+1282,Ananya Gupta,Male,26,New Delhi,75787.2,1377.57,2024-02-01,Yes
+2192,Rohan Nair,Female,22,New Delhi,61143.24,1259.81,2024-08-01,No
+1437,Diya Verma,Male,18,Mumbai,42334.02,2108.77,2024-04-25,No
+1364,Meera Gupta,Female,47,Mumbai,102213.68,2471.14,2023-08-01,Yes
+1229,Arjun Rao,Male,33,Mumbai,35507.38,2200.4,2023-10-25,Yes
+1037,Meera Nair,Female,42,Chennai,33703.28,1808.49,2024-11-22,Yes
+1669,Vikram Gupta,Male,33,Chennai,63048.76,1935.41,2024-09-25,Yes
+1749,Sneha Gupta,Male,33,Mumbai,81875.3,1484.13,2024-05-28,No
+1374,Meera Rao,Male,33,New Delhi,43838.61,1574.78,2024-11-06,No
+1469,Arjun Patel,Male,18,New Delhi,54873.48,2751.8,2024-03-10,No
+1882,Arjun Reddy,Male,33,New Delhi,45828.07,2744.37,2023-08-29,No
+2163,Ananya Patel,Female,43,Chennai,79942.27,1687.85,2023-02-20,Yes
+1687,Diya Patel,Female,42,New Delhi,67220.9,1899.29,2024-04-15,No
+1032,Meera Iyer,Female,18,Bengaluru,78693.89,2131.74,2023-06-22,Yes
+1639,Arjun Sharma,Female,18,New Delhi,62795.42,2093.92,2024-07-20,Yes
+2078,Aarav Sharma,Female,34,New Delhi,50607.9,1503.99,2023-10-16,No
+1194,Meera Gupta,Male,41,Mumbai,59962.97,1222.14,2023-05-03,Yes
+2147,Karthik Nair,Female,45,Bengaluru,75684.9,2325.76,2024-04-30,No
+2155,Priya Iyer,Male,55,Bengaluru,62134.63,1265.55,2023-03-10,Yes
+1895,Rohan Patel,Female,18,Chennai,42234.16,1553.67,2024-02-06,Yes
+1503,Sneha Iyer,Male,34,New Delhi,48164.43,1696.93,2024-01-09,Yes
+1915,Vikram Gupta,Female,29,Chennai,83870.07,3444.15,2023-03-20,No
+2040,Sneha Patel,Female,23,New Delhi,82631.41,305.56,2024-11-16,Yes
+2185,Sneha Rao,Female,46,New Delhi,86928.32,1595.27,2023-01-22,Yes
+1800,Karthik Reddy,Female,33,New Delhi,69389.93,1988.64,2024-12-01,No
+1579,Karthik Verma,Male,41,Bengaluru,65082.33,967.97,2024-09-12,Yes
+1160,Arjun Sharma,Male,39,New Delhi,54460.72,3232.43,2024-04-14,Yes
+2179,Arjun Verma,Female,26,Mumbai,29224.41,1858.48,2024-09-01,Yes
+1680,Ananya Reddy,Male,34,Chennai,46382.77,1242.79,2023-01-05,No
+1956,Meera Nair,Female,30,New Delhi,67939.92,2310.91,2023-09-05,No
+1821,Rohan Iyer,Female,30,Chennai,92138.47,1858.48,2023-03-12,No
+2057,Diya Patel,Male,28,Chennai,55601.6,1497.39,2023-11-24,Yes
+1877,Rohan Iyer,Female,33,Mumbai,61143.24,1674.52,2024-09-26,No
+1913,Meera Iyer,Male,41,Chennai,37123.61,1972.34,2023-08-20,No
+1152,Vikram Reddy,Male,63,New Delhi,58151.52,1355.31,2023-04-07,No
+2138,Meera Reddy,Male,37,Mumbai,30479.91,1154.15,2024-01-22,No
+1509,Priya Gupta,Male,42,New Delhi,49381.27,2842.97,2023-07-11,Yes
+1103,Diya Nair,Male,32,Mumbai,90588.97,1464.23,2023-10-22,Yes
+1586,Rohan Rao,Male,33,Mumbai,104310.26,1182.12,2024-11-20,No
+2101,Sneha Gupta,Male,20,New Delhi,65850.36,683.55,2024-06-01,Yes
+1053,Vikram Sharma,Female,18,New Delhi,41887.09,1565.62,2023-08-04,No
+1151,Meera Nair,Male,42,Mumbai,28196.2,1183.65,2024-01-04,Yes
+1403,Rohan Verma,Male,32,Bengaluru,86863.02,2889.49,2024-07-03,Yes
+1207,Sneha Iyer,Female,51,Mumbai,46230.02,1709.6,2024-02-23,No
+2177,Rohan Rao,Male,18,Mumbai,31079.56,1647.62,2023-03-11,Yes
+1008,Rohan Patel,Female,19,New Delhi,41600.83,1279.94,2024-09-08,Yes
+2014,Sneha Sharma,Male,21,Chennai,41874.49,2870.35,2023-04-10,No
+1452,Priya Reddy,Female,26,New Delhi,39440.51,2006.99,2023-05-25,No
+1253,Rohan Verma,Female,33,New Delhi,60376.54,1290.45,2023-07-18,Yes
+1896,Sneha Rao,Female,24,Chennai,31850.97,1631.57,2023-08-30,Yes
+2089,Diya Rao,Female,33,New Delhi,62205.05,1626.62,2023-08-27,No
+1880,Arjun Nair,Male,36,New Delhi,58584.61,1735.45,2024-06-05,No
+2175,Vikram Sharma,Male,38,New Delhi,63238.47,2342.61,2024-10-13,No
+1623,Karthik Gupta,Male,38,Chennai,69242.58,1858.48,2023-07-12,No
+1345,Diya Reddy,Male,39,Bengaluru,78001.7,3444.15,2023-02-14,No
+2070,Vikram Reddy,Male,22,Bengaluru,65036.02,2553.21,2023-06-26,Yes
+1262,Vikram Gupta,Female,38,Chennai,102218.95,1682.35,2023-07-10,Yes
+1150,Karthik Rao,Female,25,Chennai,51906.43,1836.21,2024-07-23,Yes
+1472,Vikram Verma,Female,22,Chennai,52804.21,2104.16,2024-01-01,Yes
+1640,Meera Rao,Female,30,Bengaluru,62132.93,1954.62,2024-12-03,No
+2172,Sneha Verma,Male,38,New Delhi,48485.63,1000.29,2023-01-06,No
+1550,Diya Verma,Female,31,New Delhi,33272.77,2219.08,2024-07-29,Yes
+1928,Karthik Reddy,Female,30,Bengaluru,41774.8,1897.0,2024-07-05,Yes
+1488,Diya Reddy,Female,33,Mumbai,61052.98,2230.09,2024-08-04,No
+2122,Meera Patel,Male,35,New Delhi,34319.0,2249.75,2024-08-25,No
+1146,Priya Iyer,Male,36,New Delhi,38124.87,1835.6,2024-12-12,Yes
+1402,Aarav Nair,Male,44,Bengaluru,57451.0,1718.84,2024-05-28,Yes
+1954,Priya Nair,Female,42,Mumbai,42033.34,2455.73,2024-11-28,No
+2167,Arjun Nair,Female,30,Mumbai,48409.47,1745.02,2024-04-17,Yes
+1659,Karthik Nair,Male,61,Bengaluru,54958.44,1516.0,2023-08-09,No
+1463,Rohan Sharma,Male,18,Bengaluru,71906.21,2356.98,2024-10-11,Yes
+1186,Ananya Gupta,Female,28,Chennai,61143.24,924.89,2023-08-11,Yes
+1608,Ananya Sharma,Female,30,Bengaluru,61143.24,2465.34,2023-04-25,Yes
+1143,Priya Gupta,Female,53,New Delhi,53319.82,2469.59,2024-11-28,Yes
+1751,Ananya Gupta,Female,34,Bengaluru,58737.98,1650.58,2024-07-03,Yes
+1981,Aarav Iyer,Female,30,Mumbai,37641.16,1987.16,2024-01-19,Yes
+1197,Arjun Iyer,Female,35,Chennai,55004.6,2765.98,2024-07-29,Yes
+1883,Rohan Sharma,Female,43,New Delhi,61143.24,2093.06,2024-11-15,No
+1279,Karthik Rao,Male,29,Mumbai,85805.08,2260.41,2024-07-09,No
+1293,Meera Nair,Female,37,Mumbai,73235.32,1333.38,2023-02-18,No
+1400,Arjun Gupta,Male,44,Mumbai,55971.22,2385.12,2023-04-17,No
+1122,Meera Sharma,Female,33,New Delhi,41936.89,1707.84,2023-11-21,No
+1202,Vikram Verma,Male,18,New Delhi,44298.51,2276.41,2024-02-06,Yes
+1835,Karthik Sharma,Female,31,Mumbai,60750.33,1358.31,2024-04-20,No
+1246,Sneha Sharma,Female,20,Mumbai,68030.76,1882.05,2023-12-10,Yes
+2182,Vikram Reddy,Female,39,Bengaluru,52883.41,2495.0,2024-09-12,Yes
+2170,Sneha Gupta,Female,27,Bengaluru,57967.09,441.25,2023-11-03,Yes
+1384,Meera Reddy,Female,24,New Delhi,57315.88,697.89,2023-11-05,No
+1854,Vikram Verma,Female,42,Bengaluru,70479.21,2020.93,2023-01-26,No
+1219,Rohan Sharma,Male,51,Mumbai,61400.69,1129.6,2024-07-19,No
+1641,Sneha Reddy,Female,37,Chennai,58648.92,1449.01,2024-09-24,No
+1001,Karthik Nair,Male,24,Mumbai,77829.16,2332.23,2024-07-16,No
+1112,Aarav Iyer,Female,36,Mumbai,75240.5,1858.48,2024-02-25,No
+1698,Diya Reddy,Female,56,Mumbai,85870.32,704.8,2023-09-27,Yes
+1951,Diya Patel,Female,33,Mumbai,76211.29,2277.95,2024-08-24,Yes
+1441,Aarav Iyer,Male,41,Mumbai,73925.47,906.17,2023-06-24,Yes
+1663,Karthik Sharma,Female,39,New Delhi,51064.48,827.58,2024-03-20,Yes
+2137,Arjun Nair,Male,38,Mumbai,45841.27,2277.22,2023-09-13,No
+1317,Karthik Nair,Male,23,Chennai,46600.52,1917.4,2024-06-24,Yes
+1648,Diya Verma,Male,19,New Delhi,23163.97,1870.04,2023-05-06,Yes
+1709,Diya Rao,Male,30,Chennai,50328.47,1881.96,2023-07-24,No
+1972,Sneha Rao,Female,35,New Delhi,56881.67,2099.08,2023-01-19,No
+1627,Arjun Iyer,Female,20,Chennai,60827.09,2885.57,2024-08-27,No
+1632,Arjun Nair,Male,42,New Delhi,58626.81,1234.63,2024-11-07,Yes
+2148,Ananya Sharma,Female,24,New Delhi,49076.71,1816.95,2024-11-30,No
+1795,Karthik Sharma,Male,42,Chennai,62753.38,2774.77,2024-09-22,Yes
+1645,Rohan Sharma,Male,40,Bengaluru,62365.54,1233.14,2024-03-17,No
+2012,Diya Reddy,Male,18,New Delhi,24793.75,2493.55,2023-07-20,No
+1556,Diya Patel,Male,22,Mumbai,83542.7,1913.43,2024-07-06,Yes
+1681,Vikram Gupta,Female,32,Mumbai,73044.54,1021.43,2023-10-12,No
+1577,Aarav Rao,Female,51,Mumbai,80762.4,1765.97,2023-02-08,No
+2109,Meera Iyer,Male,18,New Delhi,64117.94,2197.38,2024-11-25,No
+1524,Diya Sharma,Male,22,Mumbai,30321.64,879.62,2024-10-23,No
+2059,Priya Patel,Female,32,Bengaluru,97662.74,2005.75,2024-06-08,Yes
+1540,Rohan Sharma,Male,54,Chennai,55870.89,1858.48,2024-12-01,No
+1748,Sneha Verma,Female,40,Mumbai,50688.12,305.56,2023-12-28,Yes
+2151,Aarav Patel,Female,28,Bengaluru,77948.92,1105.52,2023-03-08,Yes
+1484,Meera Gupta,Female,23,Mumbai,61143.24,305.56,2024-01-04,No
+1095,Meera Verma,Female,38,Mumbai,90105.89,1150.78,2024-07-14,Yes
+2020,Aarav Patel,Female,26,New Delhi,69118.16,2276.88,2024-02-08,No
+1563,Ananya Rao,Female,35,Bengaluru,72109.91,2548.59,2023-06-16,Yes
+1742,Priya Patel,Female,26,Mumbai,63160.44,2239.45,2023-01-21,No
+1863,Karthik Nair,Male,30,New Delhi,80505.22,706.41,2024-05-24,No
+1891,Meera Gupta,Male,39,New Delhi,47370.55,2320.61,2024-07-28,No
+2038,Karthik Nair,Female,31,Chennai,77775.29,1512.66,2023-08-07,No
+1206,Meera Iyer,Female,39,Mumbai,57305.09,1858.48,2023-10-17,Yes
+1392,Ananya Reddy,Male,48,Mumbai,27872.27,2731.07,2024-04-10,Yes
+1794,Sneha Nair,Male,35,Mumbai,50091.58,2766.26,2023-10-08,No
+1870,Priya Reddy,Female,21,New Delhi,75354.74,2357.18,2024-04-17,No
+1397,Arjun Patel,Female,18,Bengaluru,50738.77,2516.95,2024-02-13,Yes
+1766,Vikram Rao,Female,54,Bengaluru,61141.8,2946.42,2024-11-06,Yes
+2141,Sneha Rao,Male,27,Mumbai,45740.06,1213.69,2023-11-19,No
+2028,Diya Gupta,Male,29,Chennai,61144.69,2752.24,2024-07-11,Yes
+1642,Sneha Reddy,Male,28,New Delhi,32375.58,2087.39,2024-03-10,No
+1612,Rohan Gupta,Female,42,Mumbai,85169.06,3444.15,2024-02-21,No
+1960,Diya Nair,Male,37,Bengaluru,98972.01,2134.11,2023-06-16,Yes
+1725,Karthik Reddy,Female,34,New Delhi,37131.57,1737.64,2023-07-31,No
+1683,Karthik Rao,Male,57,New Delhi,60886.1,1016.48,2024-07-16,No
+1098,Rohan Verma,Male,38,New Delhi,27134.6,2263.28,2024-06-07,Yes
+1804,Meera Reddy,Female,31,Chennai,59525.95,2109.44,2023-08-05,Yes
+1406,Rohan Sharma,Male,33,Chennai,86251.82,2966.61,2023-08-03,No
+1502,Sneha Nair,Female,37,Mumbai,23151.51,1826.96,2023-04-01,Yes
+2071,Sneha Nair,Female,31,New Delhi,61143.24,1823.57,2023-11-01,Yes
+2056,Karthik Nair,Female,51,Mumbai,61143.24,1612.72,2023-01-08,No
+1929,Priya Sharma,Female,19,New Delhi,69350.33,1168.2,2023-05-10,No
+1779,Vikram Sharma,Male,18,Mumbai,57845.49,1858.48,2023-08-09,Yes
+1200,Sneha Nair,Female,20,Mumbai,77158.29,3444.15,2024-08-22,Yes
+1134,Priya Gupta,Male,35,New Delhi,68591.77,2108.83,2023-04-27,Yes
+2051,Aarav Sharma,Male,34,New Delhi,59668.45,1754.71,2024-11-21,Yes
+1040,Priya Iyer,Male,43,Bengaluru,51723.01,2354.53,2024-06-09,Yes
+2017,Sneha Sharma,Female,35,Bengaluru,41873.25,1912.48,2024-07-26,Yes
+1230,Karthik Reddy,Male,29,New Delhi,64047.47,2306.84,2024-05-29,Yes
+1378,Vikram Iyer,Male,42,Chennai,35571.25,1705.93,2023-03-21,No
+1288,Diya Gupta,Female,42,Mumbai,61179.95,1858.48,2023-03-15,Yes
+1418,Meera Verma,Female,26,Mumbai,59018.29,1191.53,2023-05-21,Yes
+1391,Arjun Iyer,Female,23,New Delhi,57900.22,2328.77,2024-01-25,No
+1592,Meera Patel,Female,31,New Delhi,46113.54,2058.22,2024-07-26,Yes
+2086,Rohan Verma,Male,42,New Delhi,90259.92,1858.48,2024-08-07,No
+1647,Karthik Iyer,Female,35,Chennai,61143.24,1860.39,2023-12-05,No
+2152,Vikram Sharma,Female,18,New Delhi,48206.58,2177.2,2024-11-13,No
+1520,Meera Gupta,Male,30,New Delhi,75628.13,2388.6,2023-11-10,No
+1064,Meera Sharma,Male,28,New Delhi,46001.65,1806.18,2024-12-19,Yes
+1014,Ananya Rao,Female,43,New Delhi,68423.68,2757.25,2023-05-07,Yes
+2064,Arjun Gupta,Female,39,New Delhi,47117.58,1647.99,2024-09-25,No
+1492,Ananya Iyer,Female,31,Bengaluru,41337.75,1905.14,2024-04-28,No
+1379,Meera Patel,Female,43,Chennai,47497.07,1636.0,2024-10-10,Yes
+1187,Ananya Nair,Male,48,Mumbai,71653.35,1610.91,2023-07-02,No
+1763,Sneha Sharma,Female,50,Mumbai,47992.86,2767.74,2023-02-21,Yes
+1216,Ananya Sharma,Female,28,Chennai,69838.25,1366.13,2023-05-18,No
+1791,Diya Patel,Female,42,Mumbai,50066.61,1097.92,2024-04-18,No
+2076,Arjun Rao,Female,44,Bengaluru,60578.46,1537.38,2024-10-20,No
+1878,Rohan Iyer,Male,27,Mumbai,70624.24,2728.75,2023-11-03,Yes
+1337,Karthik Gupta,Female,59,New Delhi,60384.85,2808.04,2024-08-16,No
+1719,Sneha Reddy,Male,34,Mumbai,68894.24,1343.55,2024-03-04,No
+1295,Ananya Verma,Female,23,Mumbai,58463.03,2362.85,2024-06-16,No
+2016,Karthik Patel,Female,18,Mumbai,53929.58,2733.99,2024-11-28,No
+1455,Arjun Verma,Male,23,Mumbai,50411.17,2243.52,2024-03-04,No
+1815,Diya Gupta,Male,34,New Delhi,52561.22,1344.72,2024-01-15,Yes
+1269,Priya Sharma,Female,30,Mumbai,76226.13,899.62,2023-04-12,No
+1995,Karthik Gupta,Female,33,New Delhi,82399.64,2881.75,2023-06-09,Yes
+1201,Vikram Rao,Female,52,Mumbai,82151.01,2034.09,2024-10-31,Yes
+1161,Ananya Patel,Female,44,Mumbai,62504.4,1715.32,2023-03-31,No
+1729,Diya Nair,Male,46,New Delhi,76104.89,2730.07,2024-01-28,No
+1401,Ananya Reddy,Male,26,New Delhi,90898.7,2500.35,2024-01-08,Yes
+1702,Karthik Rao,Female,35,Chennai,88827.95,1334.55,2023-04-09,Yes
+2129,Priya Nair,Male,28,Bengaluru,74534.66,1461.2,2023-03-16,Yes
+1565,Aarav Verma,Male,38,Mumbai,81394.61,1637.18,2024-11-14,No
+2021,Priya Reddy,Female,53,New Delhi,36134.55,2699.58,2023-08-01,Yes
+2025,Ananya Rao,Female,18,Mumbai,70856.11,2507.08,2023-02-20,Yes
+2104,Aarav Reddy,Female,18,Mumbai,61143.24,2583.29,2023-12-05,No
+1205,Rohan Iyer,Female,44,Bengaluru,26849.32,626.22,2024-06-06,No
+1034,Priya Patel,Female,37,Mumbai,93092.3,899.01,2023-12-30,Yes
+1775,Vikram Reddy,Female,18,Mumbai,18000.0,2638.9,2024-10-28,Yes
+1508,Meera Iyer,Male,37,Chennai,37285.09,1553.31,2024-08-04,Yes
+1091,Rohan Verma,Female,44,Bengaluru,81066.03,2486.02,2024-08-27,No
+1897,Karthik Rao,Male,18,Mumbai,78167.09,1398.26,2023-06-03,Yes
+1564,Arjun Gupta,Female,38,New Delhi,69019.28,2020.89,2024-05-09,No
+1776,Rohan Verma,Female,29,Mumbai,62205.64,1225.64,2023-07-12,Yes
+1241,Meera Rao,Female,35,New Delhi,104081.21,1615.62,2023-12-24,Yes
+1013,Ananya Gupta,Female,28,Bengaluru,66188.17,1863.55,2023-11-04,Yes
+1315,Vikram Verma,Female,35,Mumbai,62194.44,1815.01,2023-07-19,No
+1600,Arjun Gupta,Male,30,Mumbai,86317.84,2292.1,2023-12-31,Yes
+1387,Vikram Nair,Male,32,New Delhi,81157.62,1243.37,2024-06-18,No
+1166,Sneha Verma,Female,33,New Delhi,79793.96,1874.96,2023-02-02,Yes
+1840,Karthik Gupta,Female,36,New Delhi,65720.42,953.29,2023-03-13,Yes
+1020,Priya Nair,Male,35,Chennai,59864.51,2027.21,2023-05-12,Yes
+1646,Arjun Nair,Male,33,Bengaluru,68891.22,3443.6,2024-09-01,Yes
+2154,Diya Rao,Male,18,Bengaluru,59005.05,2074.94,2023-10-22,No
+1831,Aarav Reddy,Male,34,Bengaluru,72012.3,698.42,2024-07-05,No
+1562,Sneha Sharma,Male,21,Mumbai,61143.24,2060.55,2023-01-13,No
+1686,Ananya Verma,Female,39,New Delhi,91571.27,2069.33,2024-04-23,No
+1957,Meera Nair,Female,31,Mumbai,74869.13,2225.68,2024-03-12,Yes
+1189,Arjun Patel,Male,26,Mumbai,60392.23,859.21,2023-12-12,No
+1975,Priya Reddy,Female,42,Chennai,51695.44,1115.49,2024-09-03,Yes
+1699,Sneha Verma,Male,25,New Delhi,62614.84,305.56,2024-08-31,Yes
+1510,Rohan Rao,Male,47,New Delhi,48523.6,1906.6,2023-07-23,Yes
+2082,Arjun Sharma,Female,29,New Delhi,86031.46,1858.48,2023-05-22,Yes
+1474,Arjun Patel,Female,40,New Delhi,43940.29,2642.07,2024-01-08,No
+1856,Aarav Gupta,Male,26,Bengaluru,66792.01,2634.89,2024-01-17,No
+1747,Priya Rao,Male,47,Mumbai,61143.24,1660.48,2023-01-29,No
+1252,Vikram Iyer,Female,40,New Delhi,101345.55,2021.92,2023-12-18,Yes
+1021,Diya Iyer,Male,36,New Delhi,39959.56,1001.74,2023-01-23,No
+1459,Vikram Iyer,Male,32,New Delhi,66408.91,2509.38,2024-05-04,Yes
+2184,Arjun Reddy,Female,28,Chennai,79413.93,2021.46,2023-03-31,No
+1276,Ananya Iyer,Female,32,Mumbai,63262.04,2204.13,2024-12-14,Yes
+1955,Priya Iyer,Female,42,Mumbai,87123.9,2301.4,2023-06-05,No
+1385,Rohan Rao,Male,20,Chennai,74773.91,3444.15,2024-07-23,Yes
+1805,Karthik Sharma,Male,36,Bengaluru,35105.2,1778.86,2024-01-22,No
+1343,Priya Sharma,Male,33,Mumbai,60202.98,2204.55,2024-02-22,Yes
+1769,Ananya Iyer,Male,26,New Delhi,63173.04,3040.96,2024-06-08,No
+1130,Sneha Reddy,Male,18,Mumbai,25972.18,1513.23,2024-04-12,Yes
+1871,Priya Patel,Male,31,Bengaluru,18418.8,1662.81,2024-10-16,No
+2123,Karthik Nair,Male,33,New Delhi,35806.45,2202.75,2024-06-13,No
+1087,Aarav Nair,Male,47,Bengaluru,73436.68,2308.81,2024-08-15,Yes
+1330,Karthik Patel,Male,44,Chennai,49004.1,1989.06,2023-05-29,No
+1466,Aarav Gupta,Male,23,New Delhi,68420.83,2313.05,2023-08-10,Yes
+1121,Diya Nair,Female,49,Mumbai,53783.52,2551.99,2024-02-16,Yes
+2044,Aarav Nair,Male,18,Mumbai,75982.88,1835.63,2023-09-06,Yes
+2095,Ananya Patel,Female,30,Bengaluru,83363.74,2209.04,2024-02-01,No
+2130,Rohan Gupta,Male,43,Mumbai,35499.13,1673.12,2024-12-18,Yes
+1860,Vikram Sharma,Male,43,Chennai,61872.2,1513.85,2024-01-08,No
+2126,Vikram Sharma,Female,31,Mumbai,71408.96,1691.08,2023-06-17,No

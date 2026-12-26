@@ -1,0 +1,16 @@
+Feature,Coefficient
+Neighborhood_Industrial_Edge,-123184.06351533422
+Condition_Poor,-117182.81781817792
+Condition_Fair,-76785.74428048053
+Neighborhood_Suburb_South,-61712.62279936373
+Neighborhood_Suburb_North,-53221.77260198403
+Condition_Good,-41547.51602168138
+House_Age,-1181.3010021154
+Lot_Size_SqFt,2.822483343200375
+Area_SqFt,136.10367389792796
+School_Rating,12138.383562067067
+Garage_Cars,15175.88163598271
+Bedrooms,16452.357797809815
+Has_Pool,25383.792242929812
+Bathrooms,25845.413393406663
+Neighborhood_Waterfront,56718.34955114885

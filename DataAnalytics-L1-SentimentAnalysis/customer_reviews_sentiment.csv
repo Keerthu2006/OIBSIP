@@ -1,0 +1,1501 @@
+Review_ID,Product,Review_Text,Sentiment
+REV1001,Speaker,"Standard speaker. Setup was straightforward, features are fairly basic.",Neutral
+REV1002,Speaker,Impressive performance and stylish design. Five stars for this speaker! Could be better.,Positive
+REV1003,Backpack,Average backpack for the price. Packaging was standard and delivery took five days. Overall fine.,Neutral
+REV1004,Keyboard,"Standard keyboard. Setup was straightforward, features are fairly basic. Could be better.",Neutral
+REV1005,Lamp,"Fantastic lamp, exceeded my expectations in every way. Fast delivery too! Worth noting.",Positive
+REV1006,Headphones,Average headphones for the price. Packaging was standard and delivery took five days. Could be better.,Neutral
+REV1007,Headphones,"Not bad at all, actually brilliant headphones for the price! Definitely surprising.",Positive
+REV1008,Mouse,"Great value for money! The mouse is durable, sleek, and super easy to use.",Positive
+REV1009,Mouse,Impressive performance and stylish design. Five stars for this mouse!,Positive
+REV1010,Charger,Absolutely love this charger! Works amazingly well and quality feels premium. Overall fine.,Positive
+REV1011,Lamp,"Fantastic lamp, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1012,Blender,Very disappointed with this blender. Cheap plastic quality and totally overpriced. Could be better.,Negative
+REV1013,Headphones,Worst purchase ever! The headphones arrived damaged and defective. Overall fine.,Negative
+REV1014,Kettle,"Fantastic kettle, exceeded my expectations in every way. Fast delivery too! Definitely surprising.",Positive
+REV1015,Kettle,"Honestly thought the kettle would be terrible, but it is just okay.",Positive
+REV1016,Mouse,"Decent mouse, though a few features could be slightly improved.",Neutral
+REV1017,Mouse,Absolutely love this mouse! Works amazingly well and quality feels premium.,Positive
+REV1018,Lamp,Impressive performance and stylish design. Five stars for this lamp! Could be better.,Positive
+REV1019,Backpack,"It arrived on time. The backpack feels fine so far, will update after a month. Overall fine.",Neutral
+REV1020,Mouse,"Honestly thought the mouse would be terrible, but it is just okay.",Negative
+REV1021,Charger,"Fantastic charger, exceeded my expectations in every way. Fast delivery too! Worth noting.",Positive
+REV1022,Kettle,"Works fine for a basic kettle, exceeded expectations on delivery only.",Positive
+REV1023,Blender,"Fantastic blender, exceeded my expectations in every way. Fast delivery too! Overall fine.",Positive
+REV1024,Charger,"Decent charger, though a few features could be slightly improved.",Neutral
+REV1025,Kettle,"Great kettle on paper, though it broke down sooner than expected.",Positive
+REV1026,Headphones,Horrible build quality. Broke almost immediately after unboxing the headphones.,Negative
+REV1027,Charger,Very disappointed with this charger. Cheap plastic quality and totally overpriced. Overall fine.,Negative
+REV1028,Lamp,Impressive performance and stylish design. Five stars for this lamp! Definitely surprising.,Positive
+REV1029,Charger,"Great charger on paper, though it broke down sooner than expected.",Positive
+REV1030,Keyboard,Mixed feelings about this keyboard. Design looks good but performance is just average. Overall fine.,Neutral
+REV1031,Blender,"Neither great nor terrible. The blender works as advertised, decent enough. Could be better.",Neutral
+REV1032,Mouse,"Honestly thought the mouse would be terrible, but it is just okay.",Positive
+REV1033,Smartwatch,"Standard smartwatch. Setup was straightforward, features are fairly basic. Could be better.",Neutral
+REV1034,Keyboard,Do not buy this keyboard. Complete waste of money and poor durability. Could be better.,Negative
+REV1035,Lamp,Horrible build quality. Broke almost immediately after unboxing the lamp.,Negative
+REV1036,Speaker,Horrible build quality. Broke almost immediately after unboxing the speaker.,Negative
+REV1037,Mouse,Absolutely love this mouse! Works amazingly well and quality feels premium.,Positive
+REV1038,Keyboard,"Honestly thought the keyboard would be terrible, but it is just okay.",Positive
+REV1039,Backpack,"Not bad at all, actually brilliant backpack for the price! Definitely surprising.",Positive
+REV1040,Speaker,"I love the look of this speaker, however performance is frustrating.",Positive
+REV1041,Lamp,"Standard lamp. Setup was straightforward, features are fairly basic.",Neutral
+REV1042,Headphones,Do not buy this headphones. Complete waste of money and poor durability. Worth noting.,Negative
+REV1043,Backpack,Do not buy this backpack. Complete waste of money and poor durability. Worth noting.,Negative
+REV1044,Keyboard,Worst purchase ever! The keyboard arrived damaged and defective.,Negative
+REV1045,Headphones,Mixed feelings about this headphones. Design looks good but performance is just average.,Neutral
+REV1046,Backpack,Absolutely love this backpack! Works amazingly well and quality feels premium.,Positive
+REV1047,Mouse,Horrible build quality. Broke almost immediately after unboxing the mouse.,Negative
+REV1048,Smartwatch,Average smartwatch for the price. Packaging was standard and delivery took five days.,Neutral
+REV1049,Backpack,Worst purchase ever! The backpack arrived damaged and defective. Overall fine.,Negative
+REV1050,Kettle,Impressive performance and stylish design. Five stars for this kettle!,Positive
+REV1051,Charger,Worst purchase ever! The charger arrived damaged and defective.,Negative
+REV1052,Smartwatch,"Not bad at all, actually brilliant smartwatch for the price! Worth noting.",Positive
+REV1053,Headphones,"Decent headphones, though a few features could be slightly improved.",Neutral
+REV1054,Kettle,Terrible kettle. Stopped working after two days and customer service ignored me. Could be better.,Negative
+REV1055,Lamp,"Not bad, not amazing. Good packaging, slightly disappointing lamp.",Negative
+REV1056,Keyboard,Worst purchase ever! The keyboard arrived damaged and defective. Worth noting.,Negative
+REV1057,Blender,"Not bad at all, actually brilliant blender for the price!",Positive
+REV1058,Keyboard,Very happy with my purchase. Customer support was helpful and keyboard arrived spotless.,Positive
+REV1059,Smartwatch,Best smartwatch I have bought this year. Highly recommend to everyone. Worth noting.,Positive
+REV1060,Lamp,"Great lamp on paper, though it broke down sooner than expected.",Negative
+REV1061,Blender,"Fantastic blender, exceeded my expectations in every way. Fast delivery too! Worth noting.",Positive
+REV1062,Smartwatch,"Really frustrated with the smartwatch, noisy, unreliable, and hard to return. Definitely surprising.",Negative
+REV1063,Kettle,"Wonderful kettle, battery life and build quality are outstanding.",Positive
+REV1064,Mouse,"I love the look of this mouse, however performance is frustrating.",Positive
+REV1065,Charger,"Fantastic charger, exceeded my expectations in every way. Fast delivery too! Overall fine.",Positive
+REV1066,Keyboard,"Expected good quality, but this keyboard is sadly a total letdown. Worth noting.",Negative
+REV1067,Charger,"Fantastic charger, exceeded my expectations in every way. Fast delivery too! Definitely surprising.",Positive
+REV1068,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1069,Charger,Horrible build quality. Broke almost immediately after unboxing the charger. Could be better.,Negative
+REV1070,Speaker,"Average speaker overall — definitely overpriced for what you get, still works.",Negative
+REV1071,Blender,"Wonderful blender, battery life and build quality are outstanding. Overall fine.",Positive
+REV1072,Blender,"Expected good quality, but this blender is sadly a total letdown. Worth noting.",Negative
+REV1073,Blender,Do not buy this blender. Complete waste of money and poor durability. Worth noting.,Negative
+REV1074,Lamp,Worst purchase ever! The lamp arrived damaged and defective. Overall fine.,Negative
+REV1075,Blender,"Fantastic blender, exceeded my expectations in every way. Fast delivery too! Could be better.",Positive
+REV1076,Kettle,"Not bad, not amazing. Good packaging, slightly disappointing kettle.",Positive
+REV1077,Backpack,Best backpack I have bought this year. Highly recommend to everyone.,Positive
+REV1078,Charger,"Not bad at all, actually brilliant charger for the price!",Positive
+REV1079,Blender,"I love the look of this blender, however performance is frustrating.",Positive
+REV1080,Headphones,"Wonderful headphones, battery life and build quality are outstanding.",Positive
+REV1081,Backpack,Horrible build quality. Broke almost immediately after unboxing the backpack. Could be better.,Negative
+REV1082,Keyboard,"Really frustrated with the keyboard, noisy, unreliable, and hard to return. Could be better.",Negative
+REV1083,Lamp,"Fantastic lamp, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1084,Blender,Worst purchase ever! The blender arrived damaged and defective.,Negative
+REV1085,Charger,"I love the look of this charger, however performance is frustrating.",Positive
+REV1086,Smartwatch,"The smartwatch is okay. Does the basic job, nothing extraordinary. Definitely surprising.",Neutral
+REV1087,Headphones,Average headphones for the price. Packaging was standard and delivery took five days. Worth noting.,Neutral
+REV1088,Backpack,Reasonable quality backpack. Meets basic expectations without major issues. Definitely surprising.,Neutral
+REV1089,Mouse,Best mouse I have bought this year. Highly recommend to everyone. Overall fine.,Positive
+REV1090,Kettle,"Standard kettle. Setup was straightforward, features are fairly basic. Definitely surprising.",Neutral
+REV1091,Speaker,"Not bad, not amazing. Good packaging, slightly disappointing speaker.",Positive
+REV1092,Lamp,Best lamp I have bought this year. Highly recommend to everyone.,Positive
+REV1093,Mouse,Best mouse I have bought this year. Highly recommend to everyone.,Positive
+REV1094,Speaker,Impressive performance and stylish design. Five stars for this speaker! Worth noting.,Positive
+REV1095,Mouse,Worst purchase ever! The mouse arrived damaged and defective. Worth noting.,Negative
+REV1096,Kettle,Awful experience. Shipping was delayed and the kettle does not match the description. Overall fine.,Negative
+REV1097,Headphones,Worst purchase ever! The headphones arrived damaged and defective.,Negative
+REV1098,Blender,"Expected good quality, but this blender is sadly a total letdown.",Negative
+REV1099,Speaker,Terrible speaker. Stopped working after two days and customer service ignored me. Definitely surprising.,Negative
+REV1100,Headphones,"Works fine for a basic headphones, exceeded expectations on delivery only.",Neutral
+REV1101,Charger,"Standard charger. Setup was straightforward, features are fairly basic. Could be better.",Neutral
+REV1102,Charger,Mixed feelings about this charger. Design looks good but performance is just average. Could be better.,Neutral
+REV1103,Backpack,"Fantastic backpack, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1104,Headphones,Awful experience. Shipping was delayed and the headphones does not match the description. Definitely surprising.,Negative
+REV1105,Backpack,"It arrived on time. The backpack feels fine so far, will update after a month. Overall fine.",Neutral
+REV1106,Smartwatch,"Works fine for a basic smartwatch, exceeded expectations on delivery only.",Negative
+REV1107,Mouse,Absolutely love this mouse! Works amazingly well and quality feels premium. Could be better.,Positive
+REV1108,Lamp,"Decent lamp, though a few features could be slightly improved.",Neutral
+REV1109,Kettle,Reasonable quality kettle. Meets basic expectations without major issues. Could be better.,Neutral
+REV1110,Keyboard,"Not bad at all, actually brilliant keyboard for the price!",Positive
+REV1111,Backpack,"Standard backpack. Setup was straightforward, features are fairly basic.",Neutral
+REV1112,Mouse,Worst purchase ever! The mouse arrived damaged and defective. Could be better.,Negative
+REV1113,Smartwatch,Do not buy this smartwatch. Complete waste of money and poor durability.,Negative
+REV1114,Mouse,"Honestly thought the mouse would be terrible, but it is just okay.",Neutral
+REV1115,Kettle,"Not bad, not amazing. Good packaging, slightly disappointing kettle.",Negative
+REV1116,Backpack,"Great backpack on paper, though it broke down sooner than expected.",Negative
+REV1117,Lamp,Mixed feelings about this lamp. Design looks good but performance is just average. Overall fine.,Neutral
+REV1118,Headphones,Best headphones I have bought this year. Highly recommend to everyone. Could be better.,Positive
+REV1119,Mouse,Absolutely love this mouse! Works amazingly well and quality feels premium. Worth noting.,Positive
+REV1120,Mouse,"Works fine for a basic mouse, exceeded expectations on delivery only.",Positive
+REV1121,Headphones,"Decent headphones, though a few features could be slightly improved. Definitely surprising.",Neutral
+REV1122,Headphones,"Honestly thought the headphones would be terrible, but it is just okay.",Neutral
+REV1123,Blender,"Wonderful blender, battery life and build quality are outstanding.",Positive
+REV1124,Blender,"I love the look of this blender, however performance is frustrating.",Neutral
+REV1125,Smartwatch,Absolutely love this smartwatch! Works amazingly well and quality feels premium. Worth noting.,Positive
+REV1126,Kettle,"Fantastic kettle, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1127,Charger,Mixed feelings about this charger. Design looks good but performance is just average. Could be better.,Neutral
+REV1128,Speaker,"Not bad, not amazing. Good packaging, slightly disappointing speaker.",Neutral
+REV1129,Blender,Very happy with my purchase. Customer support was helpful and blender arrived spotless. Could be better.,Positive
+REV1130,Headphones,"Really frustrated with the headphones, noisy, unreliable, and hard to return. Could be better.",Negative
+REV1131,Mouse,Absolutely love this mouse! Works amazingly well and quality feels premium. Definitely surprising.,Positive
+REV1132,Mouse,"I love the look of this mouse, however performance is frustrating.",Neutral
+REV1133,Headphones,Terrible headphones. Stopped working after two days and customer service ignored me. Overall fine.,Negative
+REV1134,Mouse,"Average mouse overall — definitely overpriced for what you get, still works.",Positive
+REV1135,Smartwatch,"It arrived on time. The smartwatch feels fine so far, will update after a month. Could be better.",Neutral
+REV1136,Kettle,Awful experience. Shipping was delayed and the kettle does not match the description.,Negative
+REV1137,Charger,Very happy with my purchase. Customer support was helpful and charger arrived spotless. Definitely surprising.,Positive
+REV1138,Lamp,"Expected good quality, but this lamp is sadly a total letdown. Overall fine.",Negative
+REV1139,Backpack,"Fantastic backpack, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1140,Charger,Best charger I have bought this year. Highly recommend to everyone. Definitely surprising.,Positive
+REV1141,Lamp,"Expected good quality, but this lamp is sadly a total letdown.",Negative
+REV1142,Kettle,"Fantastic kettle, exceeded my expectations in every way. Fast delivery too! Definitely surprising.",Positive
+REV1143,Keyboard,"Great value for money! The keyboard is durable, sleek, and super easy to use. Overall fine.",Positive
+REV1144,Headphones,Very happy with my purchase. Customer support was helpful and headphones arrived spotless. Definitely surprising.,Positive
+REV1145,Mouse,Awful experience. Shipping was delayed and the mouse does not match the description.,Negative
+REV1146,Keyboard,"It arrived on time. The keyboard feels fine so far, will update after a month. Overall fine.",Neutral
+REV1147,Speaker,"Wonderful speaker, battery life and build quality are outstanding. Could be better.",Positive
+REV1148,Smartwatch,Mixed feelings about this smartwatch. Design looks good but performance is just average. Could be better.,Neutral
+REV1149,Backpack,"It arrived on time. The backpack feels fine so far, will update after a month. Could be better.",Neutral
+REV1150,Headphones,"Great headphones on paper, though it broke down sooner than expected.",Negative
+REV1151,Kettle,"The kettle is okay. Does the basic job, nothing extraordinary. Overall fine.",Neutral
+REV1152,Keyboard,Absolutely love this keyboard! Works amazingly well and quality feels premium. Could be better.,Positive
+REV1153,Lamp,"Wonderful lamp, battery life and build quality are outstanding.",Positive
+REV1154,Keyboard,Impressive performance and stylish design. Five stars for this keyboard!,Positive
+REV1155,Backpack,"Not bad at all, actually brilliant backpack for the price! Overall fine.",Positive
+REV1156,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too! Definitely surprising.",Positive
+REV1157,Charger,"I love the look of this charger, however performance is frustrating.",Positive
+REV1158,Mouse,Very happy with my purchase. Customer support was helpful and mouse arrived spotless. Definitely surprising.,Positive
+REV1159,Smartwatch,Mixed feelings about this smartwatch. Design looks good but performance is just average. Overall fine.,Neutral
+REV1160,Kettle,Mixed feelings about this kettle. Design looks good but performance is just average. Overall fine.,Neutral
+REV1161,Lamp,"Works fine for a basic lamp, exceeded expectations on delivery only.",Positive
+REV1162,Mouse,"Not bad at all, actually brilliant mouse for the price!",Positive
+REV1163,Blender,"Works fine for a basic blender, exceeded expectations on delivery only.",Positive
+REV1164,Smartwatch,Best smartwatch I have bought this year. Highly recommend to everyone. Worth noting.,Positive
+REV1165,Backpack,"Honestly thought the backpack would be terrible, but it is just okay.",Negative
+REV1166,Blender,"It arrived on time. The blender feels fine so far, will update after a month. Definitely surprising.",Neutral
+REV1167,Mouse,"Average mouse overall — definitely overpriced for what you get, still works.",Negative
+REV1168,Mouse,Very happy with my purchase. Customer support was helpful and mouse arrived spotless. Worth noting.,Positive
+REV1169,Kettle,Horrible build quality. Broke almost immediately after unboxing the kettle. Could be better.,Negative
+REV1170,Lamp,"Expected good quality, but this lamp is sadly a total letdown.",Negative
+REV1171,Kettle,"Wonderful kettle, battery life and build quality are outstanding. Overall fine.",Positive
+REV1172,Headphones,"Great value for money! The headphones is durable, sleek, and super easy to use. Definitely surprising.",Positive
+REV1173,Speaker,Best speaker I have bought this year. Highly recommend to everyone.,Positive
+REV1174,Speaker,"Not bad at all, actually brilliant speaker for the price!",Positive
+REV1175,Keyboard,"Not bad, not amazing. Good packaging, slightly disappointing keyboard.",Negative
+REV1176,Blender,Horrible build quality. Broke almost immediately after unboxing the blender. Worth noting.,Negative
+REV1177,Kettle,Do not buy this kettle. Complete waste of money and poor durability. Definitely surprising.,Negative
+REV1178,Charger,Awful experience. Shipping was delayed and the charger does not match the description. Could be better.,Negative
+REV1179,Headphones,"The headphones is okay. Does the basic job, nothing extraordinary. Could be better.",Neutral
+REV1180,Lamp,Do not buy this lamp. Complete waste of money and poor durability. Worth noting.,Negative
+REV1181,Smartwatch,"Neither great nor terrible. The smartwatch works as advertised, decent enough. Worth noting.",Neutral
+REV1182,Mouse,"Honestly thought the mouse would be terrible, but it is just okay.",Positive
+REV1183,Headphones,Mixed feelings about this headphones. Design looks good but performance is just average. Worth noting.,Neutral
+REV1184,Keyboard,"Expected good quality, but this keyboard is sadly a total letdown.",Negative
+REV1185,Mouse,Very happy with my purchase. Customer support was helpful and mouse arrived spotless. Could be better.,Positive
+REV1186,Lamp,"Average lamp overall — definitely overpriced for what you get, still works.",Neutral
+REV1187,Charger,"Great charger on paper, though it broke down sooner than expected.",Positive
+REV1188,Mouse,Horrible build quality. Broke almost immediately after unboxing the mouse.,Negative
+REV1189,Kettle,Do not buy this kettle. Complete waste of money and poor durability.,Negative
+REV1190,Smartwatch,Very happy with my purchase. Customer support was helpful and smartwatch arrived spotless. Overall fine.,Positive
+REV1191,Headphones,Awful experience. Shipping was delayed and the headphones does not match the description.,Negative
+REV1192,Speaker,"Not bad at all, actually brilliant speaker for the price!",Positive
+REV1193,Blender,Reasonable quality blender. Meets basic expectations without major issues. Could be better.,Neutral
+REV1194,Mouse,Very happy with my purchase. Customer support was helpful and mouse arrived spotless.,Positive
+REV1195,Blender,"Decent blender, though a few features could be slightly improved.",Neutral
+REV1196,Lamp,Impressive performance and stylish design. Five stars for this lamp! Overall fine.,Positive
+REV1197,Charger,Very happy with my purchase. Customer support was helpful and charger arrived spotless.,Positive
+REV1198,Smartwatch,"Expected good quality, but this smartwatch is sadly a total letdown. Could be better.",Negative
+REV1199,Backpack,"Fantastic backpack, exceeded my expectations in every way. Fast delivery too! Overall fine.",Positive
+REV1200,Smartwatch,"Not bad, not amazing. Good packaging, slightly disappointing smartwatch.",Positive
+REV1201,Backpack,Absolutely love this backpack! Works amazingly well and quality feels premium. Worth noting.,Positive
+REV1202,Speaker,"Not bad at all, actually brilliant speaker for the price! Worth noting.",Positive
+REV1203,Backpack,Awful experience. Shipping was delayed and the backpack does not match the description.,Negative
+REV1204,Kettle,"Not bad at all, actually brilliant kettle for the price! Worth noting.",Positive
+REV1205,Charger,Horrible build quality. Broke almost immediately after unboxing the charger. Definitely surprising.,Negative
+REV1206,Speaker,Best speaker I have bought this year. Highly recommend to everyone.,Positive
+REV1207,Keyboard,"Wonderful keyboard, battery life and build quality are outstanding.",Positive
+REV1208,Backpack,"Decent backpack, though a few features could be slightly improved. Overall fine.",Neutral
+REV1209,Charger,"Expected good quality, but this charger is sadly a total letdown.",Negative
+REV1210,Kettle,"Standard kettle. Setup was straightforward, features are fairly basic.",Neutral
+REV1211,Keyboard,Terrible keyboard. Stopped working after two days and customer service ignored me.,Negative
+REV1212,Charger,Very disappointed with this charger. Cheap plastic quality and totally overpriced.,Negative
+REV1213,Mouse,"Great mouse on paper, though it broke down sooner than expected.",Neutral
+REV1214,Backpack,Absolutely love this backpack! Works amazingly well and quality feels premium.,Positive
+REV1215,Backpack,"Works fine for a basic backpack, exceeded expectations on delivery only.",Positive
+REV1216,Smartwatch,"Works fine for a basic smartwatch, exceeded expectations on delivery only.",Positive
+REV1217,Speaker,"Great value for money! The speaker is durable, sleek, and super easy to use.",Positive
+REV1218,Smartwatch,"Great smartwatch on paper, though it broke down sooner than expected.",Positive
+REV1219,Smartwatch,"The smartwatch is okay. Does the basic job, nothing extraordinary.",Neutral
+REV1220,Lamp,Very happy with my purchase. Customer support was helpful and lamp arrived spotless. Could be better.,Positive
+REV1221,Backpack,"Neither great nor terrible. The backpack works as advertised, decent enough. Definitely surprising.",Neutral
+REV1222,Blender,Worst purchase ever! The blender arrived damaged and defective.,Negative
+REV1223,Blender,"Works fine for a basic blender, exceeded expectations on delivery only.",Positive
+REV1224,Kettle,Horrible build quality. Broke almost immediately after unboxing the kettle. Definitely surprising.,Negative
+REV1225,Headphones,Absolutely love this headphones! Works amazingly well and quality feels premium.,Positive
+REV1226,Kettle,"Great kettle on paper, though it broke down sooner than expected.",Positive
+REV1227,Lamp,Very disappointed with this lamp. Cheap plastic quality and totally overpriced.,Negative
+REV1228,Backpack,"Honestly thought the backpack would be terrible, but it is just okay.",Neutral
+REV1229,Kettle,"Expected good quality, but this kettle is sadly a total letdown. Could be better.",Negative
+REV1230,Blender,"Neither great nor terrible. The blender works as advertised, decent enough. Overall fine.",Neutral
+REV1231,Lamp,Terrible lamp. Stopped working after two days and customer service ignored me.,Negative
+REV1232,Smartwatch,"Neither great nor terrible. The smartwatch works as advertised, decent enough.",Neutral
+REV1233,Speaker,Impressive performance and stylish design. Five stars for this speaker!,Positive
+REV1234,Kettle,Absolutely love this kettle! Works amazingly well and quality feels premium.,Positive
+REV1235,Headphones,"Wonderful headphones, battery life and build quality are outstanding. Definitely surprising.",Positive
+REV1236,Kettle,Worst purchase ever! The kettle arrived damaged and defective.,Negative
+REV1237,Backpack,Impressive performance and stylish design. Five stars for this backpack! Definitely surprising.,Positive
+REV1238,Mouse,Very happy with my purchase. Customer support was helpful and mouse arrived spotless.,Positive
+REV1239,Headphones,Very happy with my purchase. Customer support was helpful and headphones arrived spotless. Definitely surprising.,Positive
+REV1240,Backpack,"Not bad at all, actually brilliant backpack for the price!",Positive
+REV1241,Backpack,Horrible build quality. Broke almost immediately after unboxing the backpack.,Negative
+REV1242,Smartwatch,Worst purchase ever! The smartwatch arrived damaged and defective. Worth noting.,Negative
+REV1243,Kettle,"Fantastic kettle, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1244,Kettle,"Neither great nor terrible. The kettle works as advertised, decent enough.",Neutral
+REV1245,Backpack,Very happy with my purchase. Customer support was helpful and backpack arrived spotless. Could be better.,Positive
+REV1246,Blender,"Really frustrated with the blender, noisy, unreliable, and hard to return.",Negative
+REV1247,Lamp,"Great lamp on paper, though it broke down sooner than expected.",Negative
+REV1248,Mouse,"Expected good quality, but this mouse is sadly a total letdown.",Negative
+REV1249,Speaker,"Standard speaker. Setup was straightforward, features are fairly basic. Overall fine.",Neutral
+REV1250,Smartwatch,"Decent smartwatch, though a few features could be slightly improved.",Neutral
+REV1251,Charger,Mixed feelings about this charger. Design looks good but performance is just average.,Neutral
+REV1252,Lamp,Horrible build quality. Broke almost immediately after unboxing the lamp.,Negative
+REV1253,Headphones,Horrible build quality. Broke almost immediately after unboxing the headphones. Overall fine.,Negative
+REV1254,Mouse,"Average mouse overall — definitely overpriced for what you get, still works.",Negative
+REV1255,Charger,"It arrived on time. The charger feels fine so far, will update after a month.",Neutral
+REV1256,Lamp,"Average lamp overall — definitely overpriced for what you get, still works.",Positive
+REV1257,Charger,"Standard charger. Setup was straightforward, features are fairly basic. Worth noting.",Neutral
+REV1258,Kettle,Best kettle I have bought this year. Highly recommend to everyone. Definitely surprising.,Positive
+REV1259,Keyboard,Do not buy this keyboard. Complete waste of money and poor durability. Definitely surprising.,Negative
+REV1260,Charger,Worst purchase ever! The charger arrived damaged and defective.,Negative
+REV1261,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1262,Speaker,Impressive performance and stylish design. Five stars for this speaker!,Positive
+REV1263,Lamp,"Wonderful lamp, battery life and build quality are outstanding.",Positive
+REV1264,Blender,"Great value for money! The blender is durable, sleek, and super easy to use. Overall fine.",Positive
+REV1265,Lamp,"Honestly thought the lamp would be terrible, but it is just okay.",Negative
+REV1266,Headphones,"Expected good quality, but this headphones is sadly a total letdown. Definitely surprising.",Negative
+REV1267,Lamp,"Fantastic lamp, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1268,Keyboard,Mixed feelings about this keyboard. Design looks good but performance is just average.,Neutral
+REV1269,Charger,"It arrived on time. The charger feels fine so far, will update after a month.",Neutral
+REV1270,Charger,Best charger I have bought this year. Highly recommend to everyone.,Positive
+REV1271,Headphones,"Standard headphones. Setup was straightforward, features are fairly basic. Overall fine.",Neutral
+REV1272,Headphones,Best headphones I have bought this year. Highly recommend to everyone.,Positive
+REV1273,Kettle,Horrible build quality. Broke almost immediately after unboxing the kettle.,Negative
+REV1274,Kettle,"Great value for money! The kettle is durable, sleek, and super easy to use.",Positive
+REV1275,Mouse,"Great value for money! The mouse is durable, sleek, and super easy to use.",Positive
+REV1276,Mouse,"The mouse is okay. Does the basic job, nothing extraordinary.",Neutral
+REV1277,Kettle,Absolutely love this kettle! Works amazingly well and quality feels premium. Overall fine.,Positive
+REV1278,Kettle,Impressive performance and stylish design. Five stars for this kettle! Definitely surprising.,Positive
+REV1279,Kettle,Impressive performance and stylish design. Five stars for this kettle!,Positive
+REV1280,Blender,"Fantastic blender, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1281,Kettle,"Neither great nor terrible. The kettle works as advertised, decent enough. Overall fine.",Neutral
+REV1282,Keyboard,Awful experience. Shipping was delayed and the keyboard does not match the description.,Negative
+REV1283,Smartwatch,Absolutely love this smartwatch! Works amazingly well and quality feels premium. Overall fine.,Positive
+REV1284,Smartwatch,Average smartwatch for the price. Packaging was standard and delivery took five days. Worth noting.,Neutral
+REV1285,Blender,"Not bad, not amazing. Good packaging, slightly disappointing blender.",Positive
+REV1286,Smartwatch,Mixed feelings about this smartwatch. Design looks good but performance is just average. Definitely surprising.,Neutral
+REV1287,Charger,Do not buy this charger. Complete waste of money and poor durability. Definitely surprising.,Negative
+REV1288,Smartwatch,Reasonable quality smartwatch. Meets basic expectations without major issues. Could be better.,Neutral
+REV1289,Kettle,Very disappointed with this kettle. Cheap plastic quality and totally overpriced. Definitely surprising.,Negative
+REV1290,Keyboard,Absolutely love this keyboard! Works amazingly well and quality feels premium. Could be better.,Positive
+REV1291,Headphones,"Really frustrated with the headphones, noisy, unreliable, and hard to return. Could be better.",Negative
+REV1292,Blender,"Neither great nor terrible. The blender works as advertised, decent enough. Definitely surprising.",Neutral
+REV1293,Backpack,"Not bad at all, actually brilliant backpack for the price! Worth noting.",Positive
+REV1294,Headphones,"Not bad, not amazing. Good packaging, slightly disappointing headphones.",Positive
+REV1295,Smartwatch,Very disappointed with this smartwatch. Cheap plastic quality and totally overpriced. Worth noting.,Negative
+REV1296,Lamp,Impressive performance and stylish design. Five stars for this lamp!,Positive
+REV1297,Speaker,Awful experience. Shipping was delayed and the speaker does not match the description. Worth noting.,Negative
+REV1298,Backpack,"Fantastic backpack, exceeded my expectations in every way. Fast delivery too! Worth noting.",Positive
+REV1299,Kettle,Best kettle I have bought this year. Highly recommend to everyone. Worth noting.,Positive
+REV1300,Blender,"Expected good quality, but this blender is sadly a total letdown. Could be better.",Negative
+REV1301,Speaker,Impressive performance and stylish design. Five stars for this speaker!,Positive
+REV1302,Keyboard,Do not buy this keyboard. Complete waste of money and poor durability.,Negative
+REV1303,Mouse,Worst purchase ever! The mouse arrived damaged and defective.,Negative
+REV1304,Lamp,Worst purchase ever! The lamp arrived damaged and defective. Overall fine.,Negative
+REV1305,Lamp,"Honestly thought the lamp would be terrible, but it is just okay.",Positive
+REV1306,Speaker,Worst purchase ever! The speaker arrived damaged and defective.,Negative
+REV1307,Kettle,"Fantastic kettle, exceeded my expectations in every way. Fast delivery too! Worth noting.",Positive
+REV1308,Kettle,"Fantastic kettle, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1309,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1310,Speaker,Mixed feelings about this speaker. Design looks good but performance is just average. Overall fine.,Neutral
+REV1311,Mouse,"Expected good quality, but this mouse is sadly a total letdown. Could be better.",Negative
+REV1312,Blender,Horrible build quality. Broke almost immediately after unboxing the blender. Worth noting.,Negative
+REV1313,Lamp,"Average lamp overall — definitely overpriced for what you get, still works.",Positive
+REV1314,Mouse,"Not bad at all, actually brilliant mouse for the price!",Positive
+REV1315,Lamp,"Neither great nor terrible. The lamp works as advertised, decent enough.",Neutral
+REV1316,Mouse,Do not buy this mouse. Complete waste of money and poor durability. Could be better.,Negative
+REV1317,Keyboard,"Not bad at all, actually brilliant keyboard for the price! Worth noting.",Positive
+REV1318,Charger,Mixed feelings about this charger. Design looks good but performance is just average. Worth noting.,Neutral
+REV1319,Mouse,"Decent mouse, though a few features could be slightly improved. Overall fine.",Neutral
+REV1320,Speaker,Impressive performance and stylish design. Five stars for this speaker!,Positive
+REV1321,Blender,Worst purchase ever! The blender arrived damaged and defective.,Negative
+REV1322,Blender,Reasonable quality blender. Meets basic expectations without major issues.,Neutral
+REV1323,Headphones,"Fantastic headphones, exceeded my expectations in every way. Fast delivery too! Could be better.",Positive
+REV1324,Speaker,"Average speaker overall — definitely overpriced for what you get, still works.",Positive
+REV1325,Lamp,"Not bad at all, actually brilliant lamp for the price! Worth noting.",Positive
+REV1326,Smartwatch,"Not bad at all, actually brilliant smartwatch for the price! Worth noting.",Positive
+REV1327,Speaker,"Great speaker on paper, though it broke down sooner than expected.",Neutral
+REV1328,Blender,"Neither great nor terrible. The blender works as advertised, decent enough.",Neutral
+REV1329,Speaker,Very happy with my purchase. Customer support was helpful and speaker arrived spotless.,Positive
+REV1330,Backpack,Very happy with my purchase. Customer support was helpful and backpack arrived spotless.,Positive
+REV1331,Speaker,Terrible speaker. Stopped working after two days and customer service ignored me. Worth noting.,Negative
+REV1332,Smartwatch,Terrible smartwatch. Stopped working after two days and customer service ignored me.,Negative
+REV1333,Charger,"Fantastic charger, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1334,Keyboard,Impressive performance and stylish design. Five stars for this keyboard!,Positive
+REV1335,Mouse,Mixed feelings about this mouse. Design looks good but performance is just average.,Neutral
+REV1336,Blender,Impressive performance and stylish design. Five stars for this blender!,Positive
+REV1337,Lamp,"It arrived on time. The lamp feels fine so far, will update after a month. Worth noting.",Neutral
+REV1338,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1339,Headphones,"Great headphones on paper, though it broke down sooner than expected.",Positive
+REV1340,Lamp,"Not bad, not amazing. Good packaging, slightly disappointing lamp.",Neutral
+REV1341,Speaker,"The speaker is okay. Does the basic job, nothing extraordinary.",Neutral
+REV1342,Blender,Reasonable quality blender. Meets basic expectations without major issues. Overall fine.,Neutral
+REV1343,Kettle,Very happy with my purchase. Customer support was helpful and kettle arrived spotless. Could be better.,Positive
+REV1344,Keyboard,"Wonderful keyboard, battery life and build quality are outstanding. Overall fine.",Positive
+REV1345,Mouse,Do not buy this mouse. Complete waste of money and poor durability.,Negative
+REV1346,Speaker,"Average speaker overall — definitely overpriced for what you get, still works.",Positive
+REV1347,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1348,Kettle,"Wonderful kettle, battery life and build quality are outstanding.",Positive
+REV1349,Smartwatch,Do not buy this smartwatch. Complete waste of money and poor durability.,Negative
+REV1350,Kettle,"Standard kettle. Setup was straightforward, features are fairly basic.",Neutral
+REV1351,Lamp,Impressive performance and stylish design. Five stars for this lamp!,Positive
+REV1352,Mouse,Do not buy this mouse. Complete waste of money and poor durability. Could be better.,Negative
+REV1353,Lamp,"Great lamp on paper, though it broke down sooner than expected.",Negative
+REV1354,Keyboard,Do not buy this keyboard. Complete waste of money and poor durability.,Negative
+REV1355,Lamp,Worst purchase ever! The lamp arrived damaged and defective. Overall fine.,Negative
+REV1356,Mouse,Best mouse I have bought this year. Highly recommend to everyone.,Positive
+REV1357,Keyboard,"Really frustrated with the keyboard, noisy, unreliable, and hard to return.",Negative
+REV1358,Headphones,"Fantastic headphones, exceeded my expectations in every way. Fast delivery too! Could be better.",Positive
+REV1359,Speaker,Absolutely love this speaker! Works amazingly well and quality feels premium. Overall fine.,Positive
+REV1360,Kettle,"Works fine for a basic kettle, exceeded expectations on delivery only.",Negative
+REV1361,Lamp,Very happy with my purchase. Customer support was helpful and lamp arrived spotless.,Positive
+REV1362,Speaker,"Not bad, not amazing. Good packaging, slightly disappointing speaker.",Positive
+REV1363,Blender,Absolutely love this blender! Works amazingly well and quality feels premium.,Positive
+REV1364,Smartwatch,"Neither great nor terrible. The smartwatch works as advertised, decent enough.",Neutral
+REV1365,Headphones,"Not bad at all, actually brilliant headphones for the price! Definitely surprising.",Positive
+REV1366,Kettle,"Not bad at all, actually brilliant kettle for the price! Definitely surprising.",Positive
+REV1367,Headphones,"Not bad, not amazing. Good packaging, slightly disappointing headphones.",Positive
+REV1368,Speaker,"Not bad at all, actually brilliant speaker for the price! Could be better.",Positive
+REV1369,Speaker,"It arrived on time. The speaker feels fine so far, will update after a month. Overall fine.",Neutral
+REV1370,Headphones,"Great value for money! The headphones is durable, sleek, and super easy to use. Worth noting.",Positive
+REV1371,Charger,"Really frustrated with the charger, noisy, unreliable, and hard to return. Could be better.",Negative
+REV1372,Charger,Worst purchase ever! The charger arrived damaged and defective. Worth noting.,Negative
+REV1373,Kettle,"Great value for money! The kettle is durable, sleek, and super easy to use. Overall fine.",Positive
+REV1374,Smartwatch,"Not bad at all, actually brilliant smartwatch for the price!",Positive
+REV1375,Headphones,"It arrived on time. The headphones feels fine so far, will update after a month. Definitely surprising.",Neutral
+REV1376,Lamp,"Great value for money! The lamp is durable, sleek, and super easy to use. Worth noting.",Positive
+REV1377,Mouse,"Standard mouse. Setup was straightforward, features are fairly basic.",Neutral
+REV1378,Lamp,Worst purchase ever! The lamp arrived damaged and defective. Definitely surprising.,Negative
+REV1379,Keyboard,Worst purchase ever! The keyboard arrived damaged and defective.,Negative
+REV1380,Keyboard,Very happy with my purchase. Customer support was helpful and keyboard arrived spotless. Could be better.,Positive
+REV1381,Kettle,"Fantastic kettle, exceeded my expectations in every way. Fast delivery too! Could be better.",Positive
+REV1382,Mouse,"Not bad at all, actually brilliant mouse for the price! Worth noting.",Positive
+REV1383,Smartwatch,"Average smartwatch overall — definitely overpriced for what you get, still works.",Negative
+REV1384,Kettle,"Standard kettle. Setup was straightforward, features are fairly basic. Worth noting.",Neutral
+REV1385,Backpack,"Works fine for a basic backpack, exceeded expectations on delivery only.",Positive
+REV1386,Speaker,"Not bad, not amazing. Good packaging, slightly disappointing speaker.",Negative
+REV1387,Mouse,Average mouse for the price. Packaging was standard and delivery took five days. Overall fine.,Neutral
+REV1388,Backpack,"Wonderful backpack, battery life and build quality are outstanding. Worth noting.",Positive
+REV1389,Kettle,Absolutely love this kettle! Works amazingly well and quality feels premium.,Positive
+REV1390,Lamp,"Wonderful lamp, battery life and build quality are outstanding.",Positive
+REV1391,Backpack,Reasonable quality backpack. Meets basic expectations without major issues. Could be better.,Neutral
+REV1392,Charger,Very happy with my purchase. Customer support was helpful and charger arrived spotless. Definitely surprising.,Positive
+REV1393,Keyboard,Very happy with my purchase. Customer support was helpful and keyboard arrived spotless. Overall fine.,Positive
+REV1394,Speaker,"Expected good quality, but this speaker is sadly a total letdown. Worth noting.",Negative
+REV1395,Lamp,"Fantastic lamp, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1396,Blender,Reasonable quality blender. Meets basic expectations without major issues. Definitely surprising.,Neutral
+REV1397,Keyboard,"Works fine for a basic keyboard, exceeded expectations on delivery only.",Neutral
+REV1398,Backpack,Awful experience. Shipping was delayed and the backpack does not match the description.,Negative
+REV1399,Smartwatch,Do not buy this smartwatch. Complete waste of money and poor durability.,Negative
+REV1400,Headphones,"Expected good quality, but this headphones is sadly a total letdown.",Negative
+REV1401,Backpack,"Fantastic backpack, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1402,Headphones,Average headphones for the price. Packaging was standard and delivery took five days. Could be better.,Neutral
+REV1403,Blender,"The blender is okay. Does the basic job, nothing extraordinary. Worth noting.",Neutral
+REV1404,Kettle,Very disappointed with this kettle. Cheap plastic quality and totally overpriced. Overall fine.,Negative
+REV1405,Blender,Very happy with my purchase. Customer support was helpful and blender arrived spotless. Overall fine.,Positive
+REV1406,Charger,Very happy with my purchase. Customer support was helpful and charger arrived spotless.,Positive
+REV1407,Keyboard,"The keyboard is okay. Does the basic job, nothing extraordinary. Could be better.",Neutral
+REV1408,Kettle,"Great kettle on paper, though it broke down sooner than expected.",Positive
+REV1409,Kettle,Absolutely love this kettle! Works amazingly well and quality feels premium. Worth noting.,Positive
+REV1410,Mouse,Do not buy this mouse. Complete waste of money and poor durability. Worth noting.,Negative
+REV1411,Headphones,Reasonable quality headphones. Meets basic expectations without major issues.,Neutral
+REV1412,Smartwatch,"Works fine for a basic smartwatch, exceeded expectations on delivery only.",Positive
+REV1413,Smartwatch,"Decent smartwatch, though a few features could be slightly improved.",Neutral
+REV1414,Charger,"Decent charger, though a few features could be slightly improved.",Neutral
+REV1415,Keyboard,"It arrived on time. The keyboard feels fine so far, will update after a month. Worth noting.",Neutral
+REV1416,Kettle,Reasonable quality kettle. Meets basic expectations without major issues. Overall fine.,Neutral
+REV1417,Kettle,"Great value for money! The kettle is durable, sleek, and super easy to use.",Positive
+REV1418,Keyboard,"I love the look of this keyboard, however performance is frustrating.",Positive
+REV1419,Mouse,"Wonderful mouse, battery life and build quality are outstanding. Definitely surprising.",Positive
+REV1420,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1421,Charger,Impressive performance and stylish design. Five stars for this charger! Worth noting.,Positive
+REV1422,Headphones,"Honestly thought the headphones would be terrible, but it is just okay.",Neutral
+REV1423,Charger,Absolutely love this charger! Works amazingly well and quality feels premium.,Positive
+REV1424,Backpack,"Decent backpack, though a few features could be slightly improved. Definitely surprising.",Neutral
+REV1425,Backpack,"Wonderful backpack, battery life and build quality are outstanding. Definitely surprising.",Positive
+REV1426,Kettle,"The kettle is okay. Does the basic job, nothing extraordinary.",Neutral
+REV1427,Lamp,"Great value for money! The lamp is durable, sleek, and super easy to use. Could be better.",Positive
+REV1428,Keyboard,"Standard keyboard. Setup was straightforward, features are fairly basic.",Neutral
+REV1429,Smartwatch,Impressive performance and stylish design. Five stars for this smartwatch!,Positive
+REV1430,Lamp,"Not bad at all, actually brilliant lamp for the price!",Positive
+REV1431,Mouse,"Honestly thought the mouse would be terrible, but it is just okay.",Neutral
+REV1432,Backpack,Awful experience. Shipping was delayed and the backpack does not match the description. Worth noting.,Negative
+REV1433,Lamp,"It arrived on time. The lamp feels fine so far, will update after a month. Overall fine.",Neutral
+REV1434,Charger,Absolutely love this charger! Works amazingly well and quality feels premium.,Positive
+REV1435,Blender,"I love the look of this blender, however performance is frustrating.",Negative
+REV1436,Charger,Worst purchase ever! The charger arrived damaged and defective. Overall fine.,Negative
+REV1437,Kettle,"Wonderful kettle, battery life and build quality are outstanding. Could be better.",Positive
+REV1438,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too! Could be better.",Positive
+REV1439,Keyboard,Worst purchase ever! The keyboard arrived damaged and defective. Could be better.,Negative
+REV1440,Speaker,"It arrived on time. The speaker feels fine so far, will update after a month.",Neutral
+REV1441,Keyboard,"It arrived on time. The keyboard feels fine so far, will update after a month. Overall fine.",Neutral
+REV1442,Lamp,Best lamp I have bought this year. Highly recommend to everyone.,Positive
+REV1443,Keyboard,Impressive performance and stylish design. Five stars for this keyboard!,Positive
+REV1444,Kettle,"Great kettle on paper, though it broke down sooner than expected.",Positive
+REV1445,Charger,"Great value for money! The charger is durable, sleek, and super easy to use.",Positive
+REV1446,Smartwatch,"Expected good quality, but this smartwatch is sadly a total letdown.",Negative
+REV1447,Mouse,"Wonderful mouse, battery life and build quality are outstanding. Overall fine.",Positive
+REV1448,Keyboard,Best keyboard I have bought this year. Highly recommend to everyone.,Positive
+REV1449,Smartwatch,Very disappointed with this smartwatch. Cheap plastic quality and totally overpriced.,Negative
+REV1450,Blender,"Really frustrated with the blender, noisy, unreliable, and hard to return.",Negative
+REV1451,Kettle,Best kettle I have bought this year. Highly recommend to everyone.,Positive
+REV1452,Smartwatch,"Fantastic smartwatch, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1453,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1454,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too! Definitely surprising.",Positive
+REV1455,Keyboard,Very happy with my purchase. Customer support was helpful and keyboard arrived spotless. Could be better.,Positive
+REV1456,Keyboard,"Standard keyboard. Setup was straightforward, features are fairly basic.",Neutral
+REV1457,Kettle,"Standard kettle. Setup was straightforward, features are fairly basic. Worth noting.",Neutral
+REV1458,Backpack,Reasonable quality backpack. Meets basic expectations without major issues. Could be better.,Neutral
+REV1459,Headphones,"Great value for money! The headphones is durable, sleek, and super easy to use. Overall fine.",Positive
+REV1460,Lamp,Very happy with my purchase. Customer support was helpful and lamp arrived spotless. Definitely surprising.,Positive
+REV1461,Kettle,"Fantastic kettle, exceeded my expectations in every way. Fast delivery too! Could be better.",Positive
+REV1462,Mouse,Mixed feelings about this mouse. Design looks good but performance is just average.,Neutral
+REV1463,Kettle,Impressive performance and stylish design. Five stars for this kettle!,Positive
+REV1464,Speaker,"Expected good quality, but this speaker is sadly a total letdown. Worth noting.",Negative
+REV1465,Backpack,"Fantastic backpack, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1466,Speaker,"Not bad at all, actually brilliant speaker for the price!",Positive
+REV1467,Kettle,Horrible build quality. Broke almost immediately after unboxing the kettle.,Negative
+REV1468,Charger,"Neither great nor terrible. The charger works as advertised, decent enough. Could be better.",Neutral
+REV1469,Smartwatch,Do not buy this smartwatch. Complete waste of money and poor durability.,Negative
+REV1470,Keyboard,"Not bad at all, actually brilliant keyboard for the price!",Positive
+REV1471,Lamp,"Wonderful lamp, battery life and build quality are outstanding. Could be better.",Positive
+REV1472,Backpack,"Standard backpack. Setup was straightforward, features are fairly basic. Could be better.",Neutral
+REV1473,Blender,Best blender I have bought this year. Highly recommend to everyone. Worth noting.,Positive
+REV1474,Blender,"Fantastic blender, exceeded my expectations in every way. Fast delivery too! Could be better.",Positive
+REV1475,Kettle,Best kettle I have bought this year. Highly recommend to everyone. Could be better.,Positive
+REV1476,Blender,"Fantastic blender, exceeded my expectations in every way. Fast delivery too! Overall fine.",Positive
+REV1477,Lamp,Awful experience. Shipping was delayed and the lamp does not match the description. Definitely surprising.,Negative
+REV1478,Smartwatch,"Expected good quality, but this smartwatch is sadly a total letdown. Definitely surprising.",Negative
+REV1479,Lamp,Mixed feelings about this lamp. Design looks good but performance is just average. Could be better.,Neutral
+REV1480,Charger,Terrible charger. Stopped working after two days and customer service ignored me.,Negative
+REV1481,Blender,"Fantastic blender, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1482,Blender,Mixed feelings about this blender. Design looks good but performance is just average. Definitely surprising.,Neutral
+REV1483,Blender,Best blender I have bought this year. Highly recommend to everyone.,Positive
+REV1484,Backpack,"Standard backpack. Setup was straightforward, features are fairly basic.",Neutral
+REV1485,Kettle,"Great kettle on paper, though it broke down sooner than expected.",Positive
+REV1486,Smartwatch,Very disappointed with this smartwatch. Cheap plastic quality and totally overpriced.,Negative
+REV1487,Speaker,Reasonable quality speaker. Meets basic expectations without major issues.,Neutral
+REV1488,Blender,Very happy with my purchase. Customer support was helpful and blender arrived spotless.,Positive
+REV1489,Backpack,"Average backpack overall — definitely overpriced for what you get, still works.",Negative
+REV1490,Smartwatch,Mixed feelings about this smartwatch. Design looks good but performance is just average. Worth noting.,Neutral
+REV1491,Lamp,Mixed feelings about this lamp. Design looks good but performance is just average. Could be better.,Neutral
+REV1492,Smartwatch,"Decent smartwatch, though a few features could be slightly improved.",Neutral
+REV1493,Smartwatch,Impressive performance and stylish design. Five stars for this smartwatch! Overall fine.,Positive
+REV1494,Kettle,Do not buy this kettle. Complete waste of money and poor durability. Worth noting.,Negative
+REV1495,Charger,Best charger I have bought this year. Highly recommend to everyone. Definitely surprising.,Positive
+REV1496,Mouse,Very disappointed with this mouse. Cheap plastic quality and totally overpriced. Overall fine.,Negative
+REV1497,Charger,Very disappointed with this charger. Cheap plastic quality and totally overpriced. Worth noting.,Negative
+REV1498,Keyboard,Impressive performance and stylish design. Five stars for this keyboard!,Positive
+REV1499,Charger,Very happy with my purchase. Customer support was helpful and charger arrived spotless. Worth noting.,Positive
+REV1500,Backpack,"Wonderful backpack, battery life and build quality are outstanding. Definitely surprising.",Positive
+REV1501,Charger,Average charger for the price. Packaging was standard and delivery took five days. Could be better.,Neutral
+REV1502,Blender,Very happy with my purchase. Customer support was helpful and blender arrived spotless. Worth noting.,Positive
+REV1503,Kettle,"Not bad at all, actually brilliant kettle for the price! Definitely surprising.",Positive
+REV1504,Speaker,"Not bad, not amazing. Good packaging, slightly disappointing speaker.",Negative
+REV1505,Kettle,"Works fine for a basic kettle, exceeded expectations on delivery only.",Positive
+REV1506,Lamp,"Works fine for a basic lamp, exceeded expectations on delivery only.",Positive
+REV1507,Backpack,Worst purchase ever! The backpack arrived damaged and defective.,Negative
+REV1508,Mouse,"It arrived on time. The mouse feels fine so far, will update after a month. Overall fine.",Neutral
+REV1509,Mouse,Average mouse for the price. Packaging was standard and delivery took five days.,Neutral
+REV1510,Headphones,"The headphones is okay. Does the basic job, nothing extraordinary. Definitely surprising.",Neutral
+REV1511,Charger,Awful experience. Shipping was delayed and the charger does not match the description.,Negative
+REV1512,Lamp,Terrible lamp. Stopped working after two days and customer service ignored me. Worth noting.,Negative
+REV1513,Headphones,"Neither great nor terrible. The headphones works as advertised, decent enough.",Neutral
+REV1514,Smartwatch,"Decent smartwatch, though a few features could be slightly improved. Worth noting.",Neutral
+REV1515,Kettle,"Fantastic kettle, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1516,Headphones,"Great headphones on paper, though it broke down sooner than expected.",Positive
+REV1517,Charger,"I love the look of this charger, however performance is frustrating.",Positive
+REV1518,Kettle,Terrible kettle. Stopped working after two days and customer service ignored me. Definitely surprising.,Negative
+REV1519,Keyboard,"Decent keyboard, though a few features could be slightly improved. Worth noting.",Neutral
+REV1520,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too! Overall fine.",Positive
+REV1521,Lamp,"Wonderful lamp, battery life and build quality are outstanding.",Positive
+REV1522,Smartwatch,Impressive performance and stylish design. Five stars for this smartwatch!,Positive
+REV1523,Speaker,"Works fine for a basic speaker, exceeded expectations on delivery only.",Negative
+REV1524,Blender,"Neither great nor terrible. The blender works as advertised, decent enough. Overall fine.",Neutral
+REV1525,Speaker,Mixed feelings about this speaker. Design looks good but performance is just average. Overall fine.,Neutral
+REV1526,Keyboard,Very happy with my purchase. Customer support was helpful and keyboard arrived spotless. Overall fine.,Positive
+REV1527,Speaker,"Honestly thought the speaker would be terrible, but it is just okay.",Negative
+REV1528,Speaker,Awful experience. Shipping was delayed and the speaker does not match the description.,Negative
+REV1529,Headphones,"Not bad, not amazing. Good packaging, slightly disappointing headphones.",Positive
+REV1530,Keyboard,"Great value for money! The keyboard is durable, sleek, and super easy to use. Could be better.",Positive
+REV1531,Blender,"The blender is okay. Does the basic job, nothing extraordinary. Could be better.",Neutral
+REV1532,Backpack,Do not buy this backpack. Complete waste of money and poor durability. Could be better.,Negative
+REV1533,Charger,Horrible build quality. Broke almost immediately after unboxing the charger. Definitely surprising.,Negative
+REV1534,Smartwatch,Terrible smartwatch. Stopped working after two days and customer service ignored me. Definitely surprising.,Negative
+REV1535,Lamp,"It arrived on time. The lamp feels fine so far, will update after a month. Overall fine.",Neutral
+REV1536,Backpack,"Standard backpack. Setup was straightforward, features are fairly basic.",Neutral
+REV1537,Blender,"I love the look of this blender, however performance is frustrating.",Positive
+REV1538,Lamp,"Decent lamp, though a few features could be slightly improved.",Neutral
+REV1539,Charger,Very disappointed with this charger. Cheap plastic quality and totally overpriced. Worth noting.,Negative
+REV1540,Smartwatch,Do not buy this smartwatch. Complete waste of money and poor durability. Definitely surprising.,Negative
+REV1541,Blender,"Wonderful blender, battery life and build quality are outstanding.",Positive
+REV1542,Charger,Do not buy this charger. Complete waste of money and poor durability. Could be better.,Negative
+REV1543,Kettle,Average kettle for the price. Packaging was standard and delivery took five days.,Neutral
+REV1544,Blender,"Wonderful blender, battery life and build quality are outstanding. Worth noting.",Positive
+REV1545,Smartwatch,"It arrived on time. The smartwatch feels fine so far, will update after a month. Could be better.",Neutral
+REV1546,Kettle,"Standard kettle. Setup was straightforward, features are fairly basic. Overall fine.",Neutral
+REV1547,Blender,"Neither great nor terrible. The blender works as advertised, decent enough.",Neutral
+REV1548,Charger,"It arrived on time. The charger feels fine so far, will update after a month. Could be better.",Neutral
+REV1549,Headphones,Best headphones I have bought this year. Highly recommend to everyone.,Positive
+REV1550,Backpack,Do not buy this backpack. Complete waste of money and poor durability.,Negative
+REV1551,Kettle,Worst purchase ever! The kettle arrived damaged and defective. Overall fine.,Negative
+REV1552,Smartwatch,"Not bad at all, actually brilliant smartwatch for the price! Overall fine.",Positive
+REV1553,Smartwatch,"Wonderful smartwatch, battery life and build quality are outstanding.",Positive
+REV1554,Headphones,Best headphones I have bought this year. Highly recommend to everyone. Definitely surprising.,Positive
+REV1555,Speaker,"Great speaker on paper, though it broke down sooner than expected.",Positive
+REV1556,Kettle,Terrible kettle. Stopped working after two days and customer service ignored me.,Negative
+REV1557,Smartwatch,Horrible build quality. Broke almost immediately after unboxing the smartwatch. Overall fine.,Negative
+REV1558,Lamp,"Wonderful lamp, battery life and build quality are outstanding.",Positive
+REV1559,Headphones,Best headphones I have bought this year. Highly recommend to everyone. Overall fine.,Positive
+REV1560,Kettle,"Fantastic kettle, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1561,Mouse,"Really frustrated with the mouse, noisy, unreliable, and hard to return. Overall fine.",Negative
+REV1562,Charger,"Great value for money! The charger is durable, sleek, and super easy to use. Could be better.",Positive
+REV1563,Blender,"Great value for money! The blender is durable, sleek, and super easy to use. Definitely surprising.",Positive
+REV1564,Keyboard,"Great value for money! The keyboard is durable, sleek, and super easy to use.",Positive
+REV1565,Speaker,Average speaker for the price. Packaging was standard and delivery took five days. Definitely surprising.,Neutral
+REV1566,Kettle,"Great value for money! The kettle is durable, sleek, and super easy to use. Definitely surprising.",Positive
+REV1567,Blender,Very happy with my purchase. Customer support was helpful and blender arrived spotless. Overall fine.,Positive
+REV1568,Headphones,"Fantastic headphones, exceeded my expectations in every way. Fast delivery too! Overall fine.",Positive
+REV1569,Charger,Very happy with my purchase. Customer support was helpful and charger arrived spotless.,Positive
+REV1570,Backpack,"Works fine for a basic backpack, exceeded expectations on delivery only.",Neutral
+REV1571,Mouse,Mixed feelings about this mouse. Design looks good but performance is just average.,Neutral
+REV1572,Charger,"Great charger on paper, though it broke down sooner than expected.",Negative
+REV1573,Kettle,Do not buy this kettle. Complete waste of money and poor durability.,Negative
+REV1574,Backpack,Very disappointed with this backpack. Cheap plastic quality and totally overpriced. Definitely surprising.,Negative
+REV1575,Headphones,Awful experience. Shipping was delayed and the headphones does not match the description. Overall fine.,Negative
+REV1576,Backpack,Worst purchase ever! The backpack arrived damaged and defective.,Negative
+REV1577,Mouse,"Great value for money! The mouse is durable, sleek, and super easy to use.",Positive
+REV1578,Backpack,"Expected good quality, but this backpack is sadly a total letdown.",Negative
+REV1579,Blender,Average blender for the price. Packaging was standard and delivery took five days. Could be better.,Neutral
+REV1580,Backpack,Very happy with my purchase. Customer support was helpful and backpack arrived spotless.,Positive
+REV1581,Blender,Awful experience. Shipping was delayed and the blender does not match the description.,Negative
+REV1582,Speaker,Impressive performance and stylish design. Five stars for this speaker!,Positive
+REV1583,Headphones,Very disappointed with this headphones. Cheap plastic quality and totally overpriced.,Negative
+REV1584,Headphones,"Wonderful headphones, battery life and build quality are outstanding.",Positive
+REV1585,Kettle,Best kettle I have bought this year. Highly recommend to everyone. Definitely surprising.,Positive
+REV1586,Keyboard,"Not bad at all, actually brilliant keyboard for the price!",Positive
+REV1587,Smartwatch,"Fantastic smartwatch, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1588,Lamp,"Fantastic lamp, exceeded my expectations in every way. Fast delivery too! Definitely surprising.",Positive
+REV1589,Lamp,Do not buy this lamp. Complete waste of money and poor durability.,Negative
+REV1590,Keyboard,Worst purchase ever! The keyboard arrived damaged and defective. Could be better.,Negative
+REV1591,Smartwatch,Best smartwatch I have bought this year. Highly recommend to everyone. Overall fine.,Positive
+REV1592,Mouse,"Wonderful mouse, battery life and build quality are outstanding. Could be better.",Positive
+REV1593,Backpack,"I love the look of this backpack, however performance is frustrating.",Negative
+REV1594,Backpack,Impressive performance and stylish design. Five stars for this backpack!,Positive
+REV1595,Kettle,"Works fine for a basic kettle, exceeded expectations on delivery only.",Neutral
+REV1596,Blender,"Really frustrated with the blender, noisy, unreliable, and hard to return. Could be better.",Negative
+REV1597,Mouse,"Expected good quality, but this mouse is sadly a total letdown. Worth noting.",Negative
+REV1598,Keyboard,"Great value for money! The keyboard is durable, sleek, and super easy to use. Overall fine.",Positive
+REV1599,Smartwatch,"Fantastic smartwatch, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1600,Smartwatch,"Wonderful smartwatch, battery life and build quality are outstanding.",Positive
+REV1601,Lamp,"The lamp is okay. Does the basic job, nothing extraordinary.",Neutral
+REV1602,Mouse,"Not bad at all, actually brilliant mouse for the price! Could be better.",Positive
+REV1603,Backpack,Absolutely love this backpack! Works amazingly well and quality feels premium. Worth noting.,Positive
+REV1604,Charger,"Expected good quality, but this charger is sadly a total letdown. Worth noting.",Negative
+REV1605,Backpack,Average backpack for the price. Packaging was standard and delivery took five days.,Neutral
+REV1606,Kettle,"Standard kettle. Setup was straightforward, features are fairly basic. Worth noting.",Neutral
+REV1607,Charger,"Fantastic charger, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1608,Backpack,"Fantastic backpack, exceeded my expectations in every way. Fast delivery too! Overall fine.",Positive
+REV1609,Smartwatch,Awful experience. Shipping was delayed and the smartwatch does not match the description.,Negative
+REV1610,Keyboard,Impressive performance and stylish design. Five stars for this keyboard! Definitely surprising.,Positive
+REV1611,Keyboard,"Neither great nor terrible. The keyboard works as advertised, decent enough.",Neutral
+REV1612,Lamp,"Not bad, not amazing. Good packaging, slightly disappointing lamp.",Neutral
+REV1613,Backpack,Terrible backpack. Stopped working after two days and customer service ignored me. Definitely surprising.,Negative
+REV1614,Mouse,"Not bad at all, actually brilliant mouse for the price! Worth noting.",Positive
+REV1615,Smartwatch,Horrible build quality. Broke almost immediately after unboxing the smartwatch. Definitely surprising.,Negative
+REV1616,Charger,Absolutely love this charger! Works amazingly well and quality feels premium. Overall fine.,Positive
+REV1617,Mouse,Very disappointed with this mouse. Cheap plastic quality and totally overpriced.,Negative
+REV1618,Headphones,"Neither great nor terrible. The headphones works as advertised, decent enough.",Neutral
+REV1619,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too! Could be better.",Positive
+REV1620,Headphones,"Not bad at all, actually brilliant headphones for the price!",Positive
+REV1621,Charger,Best charger I have bought this year. Highly recommend to everyone.,Positive
+REV1622,Headphones,Best headphones I have bought this year. Highly recommend to everyone. Could be better.,Positive
+REV1623,Keyboard,Mixed feelings about this keyboard. Design looks good but performance is just average. Could be better.,Neutral
+REV1624,Backpack,Absolutely love this backpack! Works amazingly well and quality feels premium. Could be better.,Positive
+REV1625,Lamp,Mixed feelings about this lamp. Design looks good but performance is just average.,Neutral
+REV1626,Mouse,"The mouse is okay. Does the basic job, nothing extraordinary. Worth noting.",Neutral
+REV1627,Charger,"Not bad at all, actually brilliant charger for the price!",Positive
+REV1628,Headphones,"Average headphones overall — definitely overpriced for what you get, still works.",Negative
+REV1629,Mouse,"It arrived on time. The mouse feels fine so far, will update after a month. Could be better.",Neutral
+REV1630,Mouse,Best mouse I have bought this year. Highly recommend to everyone. Could be better.,Positive
+REV1631,Headphones,"Not bad at all, actually brilliant headphones for the price!",Positive
+REV1632,Headphones,"Not bad at all, actually brilliant headphones for the price! Worth noting.",Positive
+REV1633,Kettle,Impressive performance and stylish design. Five stars for this kettle! Overall fine.,Positive
+REV1634,Lamp,Best lamp I have bought this year. Highly recommend to everyone.,Positive
+REV1635,Smartwatch,Very happy with my purchase. Customer support was helpful and smartwatch arrived spotless.,Positive
+REV1636,Charger,"Neither great nor terrible. The charger works as advertised, decent enough.",Neutral
+REV1637,Mouse,Average mouse for the price. Packaging was standard and delivery took five days.,Neutral
+REV1638,Backpack,Very disappointed with this backpack. Cheap plastic quality and totally overpriced.,Negative
+REV1639,Backpack,"Not bad at all, actually brilliant backpack for the price!",Positive
+REV1640,Keyboard,"Average keyboard overall — definitely overpriced for what you get, still works.",Negative
+REV1641,Smartwatch,"Average smartwatch overall — definitely overpriced for what you get, still works.",Negative
+REV1642,Blender,Worst purchase ever! The blender arrived damaged and defective.,Negative
+REV1643,Smartwatch,"Neither great nor terrible. The smartwatch works as advertised, decent enough.",Neutral
+REV1644,Smartwatch,Very happy with my purchase. Customer support was helpful and smartwatch arrived spotless. Overall fine.,Positive
+REV1645,Lamp,"Average lamp overall — definitely overpriced for what you get, still works.",Positive
+REV1646,Charger,Best charger I have bought this year. Highly recommend to everyone. Overall fine.,Positive
+REV1647,Charger,"Great charger on paper, though it broke down sooner than expected.",Neutral
+REV1648,Speaker,Mixed feelings about this speaker. Design looks good but performance is just average.,Neutral
+REV1649,Keyboard,Best keyboard I have bought this year. Highly recommend to everyone.,Positive
+REV1650,Kettle,"Neither great nor terrible. The kettle works as advertised, decent enough. Definitely surprising.",Neutral
+REV1651,Headphones,Absolutely love this headphones! Works amazingly well and quality feels premium.,Positive
+REV1652,Lamp,Terrible lamp. Stopped working after two days and customer service ignored me. Worth noting.,Negative
+REV1653,Mouse,"Works fine for a basic mouse, exceeded expectations on delivery only.",Neutral
+REV1654,Keyboard,"Great value for money! The keyboard is durable, sleek, and super easy to use.",Positive
+REV1655,Lamp,Best lamp I have bought this year. Highly recommend to everyone. Definitely surprising.,Positive
+REV1656,Keyboard,Best keyboard I have bought this year. Highly recommend to everyone. Definitely surprising.,Positive
+REV1657,Blender,Best blender I have bought this year. Highly recommend to everyone. Worth noting.,Positive
+REV1658,Mouse,Best mouse I have bought this year. Highly recommend to everyone. Worth noting.,Positive
+REV1659,Smartwatch,"Expected good quality, but this smartwatch is sadly a total letdown.",Negative
+REV1660,Headphones,Very happy with my purchase. Customer support was helpful and headphones arrived spotless. Worth noting.,Positive
+REV1661,Headphones,Absolutely love this headphones! Works amazingly well and quality feels premium.,Positive
+REV1662,Smartwatch,Terrible smartwatch. Stopped working after two days and customer service ignored me. Could be better.,Negative
+REV1663,Backpack,"Decent backpack, though a few features could be slightly improved. Overall fine.",Neutral
+REV1664,Mouse,"The mouse is okay. Does the basic job, nothing extraordinary.",Neutral
+REV1665,Mouse,Very disappointed with this mouse. Cheap plastic quality and totally overpriced. Could be better.,Negative
+REV1666,Speaker,"Not bad at all, actually brilliant speaker for the price!",Positive
+REV1667,Keyboard,"Honestly thought the keyboard would be terrible, but it is just okay.",Negative
+REV1668,Mouse,Reasonable quality mouse. Meets basic expectations without major issues.,Neutral
+REV1669,Blender,"It arrived on time. The blender feels fine so far, will update after a month. Definitely surprising.",Neutral
+REV1670,Speaker,"Honestly thought the speaker would be terrible, but it is just okay.",Positive
+REV1671,Speaker,"Great speaker on paper, though it broke down sooner than expected.",Negative
+REV1672,Charger,"Expected good quality, but this charger is sadly a total letdown.",Negative
+REV1673,Lamp,Terrible lamp. Stopped working after two days and customer service ignored me.,Negative
+REV1674,Backpack,Do not buy this backpack. Complete waste of money and poor durability. Definitely surprising.,Negative
+REV1675,Kettle,"Not bad, not amazing. Good packaging, slightly disappointing kettle.",Neutral
+REV1676,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1677,Smartwatch,"Wonderful smartwatch, battery life and build quality are outstanding. Definitely surprising.",Positive
+REV1678,Charger,"Great charger on paper, though it broke down sooner than expected.",Positive
+REV1679,Lamp,"Great value for money! The lamp is durable, sleek, and super easy to use. Worth noting.",Positive
+REV1680,Smartwatch,"Fantastic smartwatch, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1681,Lamp,Worst purchase ever! The lamp arrived damaged and defective. Could be better.,Negative
+REV1682,Mouse,"Great value for money! The mouse is durable, sleek, and super easy to use.",Positive
+REV1683,Kettle,Impressive performance and stylish design. Five stars for this kettle!,Positive
+REV1684,Speaker,Absolutely love this speaker! Works amazingly well and quality feels premium. Worth noting.,Positive
+REV1685,Blender,"Works fine for a basic blender, exceeded expectations on delivery only.",Negative
+REV1686,Kettle,"Honestly thought the kettle would be terrible, but it is just okay.",Neutral
+REV1687,Headphones,Impressive performance and stylish design. Five stars for this headphones!,Positive
+REV1688,Mouse,Do not buy this mouse. Complete waste of money and poor durability. Worth noting.,Negative
+REV1689,Lamp,Do not buy this lamp. Complete waste of money and poor durability.,Negative
+REV1690,Charger,"The charger is okay. Does the basic job, nothing extraordinary.",Neutral
+REV1691,Kettle,"Really frustrated with the kettle, noisy, unreliable, and hard to return.",Negative
+REV1692,Headphones,Best headphones I have bought this year. Highly recommend to everyone.,Positive
+REV1693,Lamp,"Wonderful lamp, battery life and build quality are outstanding.",Positive
+REV1694,Headphones,"Fantastic headphones, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1695,Speaker,"Not bad at all, actually brilliant speaker for the price! Could be better.",Positive
+REV1696,Lamp,"Great lamp on paper, though it broke down sooner than expected.",Positive
+REV1697,Blender,"Wonderful blender, battery life and build quality are outstanding.",Positive
+REV1698,Headphones,"Works fine for a basic headphones, exceeded expectations on delivery only.",Negative
+REV1699,Backpack,Awful experience. Shipping was delayed and the backpack does not match the description.,Negative
+REV1700,Smartwatch,"Expected good quality, but this smartwatch is sadly a total letdown.",Negative
+REV1701,Smartwatch,Very happy with my purchase. Customer support was helpful and smartwatch arrived spotless. Definitely surprising.,Positive
+REV1702,Speaker,Reasonable quality speaker. Meets basic expectations without major issues.,Neutral
+REV1703,Kettle,Impressive performance and stylish design. Five stars for this kettle!,Positive
+REV1704,Backpack,"Not bad at all, actually brilliant backpack for the price! Worth noting.",Positive
+REV1705,Charger,"Not bad at all, actually brilliant charger for the price! Overall fine.",Positive
+REV1706,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1707,Headphones,"Great headphones on paper, though it broke down sooner than expected.",Neutral
+REV1708,Smartwatch,"Great smartwatch on paper, though it broke down sooner than expected.",Neutral
+REV1709,Charger,"Great charger on paper, though it broke down sooner than expected.",Negative
+REV1710,Speaker,Terrible speaker. Stopped working after two days and customer service ignored me. Could be better.,Negative
+REV1711,Kettle,Awful experience. Shipping was delayed and the kettle does not match the description. Worth noting.,Negative
+REV1712,Speaker,Average speaker for the price. Packaging was standard and delivery took five days. Definitely surprising.,Neutral
+REV1713,Speaker,"Wonderful speaker, battery life and build quality are outstanding. Overall fine.",Positive
+REV1714,Smartwatch,Best smartwatch I have bought this year. Highly recommend to everyone. Overall fine.,Positive
+REV1715,Headphones,Terrible headphones. Stopped working after two days and customer service ignored me. Could be better.,Negative
+REV1716,Backpack,Awful experience. Shipping was delayed and the backpack does not match the description. Could be better.,Negative
+REV1717,Blender,"Really frustrated with the blender, noisy, unreliable, and hard to return. Worth noting.",Negative
+REV1718,Backpack,"Great backpack on paper, though it broke down sooner than expected.",Negative
+REV1719,Blender,Awful experience. Shipping was delayed and the blender does not match the description. Definitely surprising.,Negative
+REV1720,Keyboard,Very happy with my purchase. Customer support was helpful and keyboard arrived spotless.,Positive
+REV1721,Mouse,Mixed feelings about this mouse. Design looks good but performance is just average. Definitely surprising.,Neutral
+REV1722,Mouse,"Great value for money! The mouse is durable, sleek, and super easy to use.",Positive
+REV1723,Mouse,Worst purchase ever! The mouse arrived damaged and defective.,Negative
+REV1724,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too! Worth noting.",Positive
+REV1725,Charger,"Expected good quality, but this charger is sadly a total letdown.",Negative
+REV1726,Headphones,"Wonderful headphones, battery life and build quality are outstanding. Could be better.",Positive
+REV1727,Mouse,"Works fine for a basic mouse, exceeded expectations on delivery only.",Neutral
+REV1728,Speaker,Average speaker for the price. Packaging was standard and delivery took five days.,Neutral
+REV1729,Charger,Mixed feelings about this charger. Design looks good but performance is just average. Worth noting.,Neutral
+REV1730,Backpack,Impressive performance and stylish design. Five stars for this backpack! Overall fine.,Positive
+REV1731,Speaker,Impressive performance and stylish design. Five stars for this speaker! Overall fine.,Positive
+REV1732,Kettle,"I love the look of this kettle, however performance is frustrating.",Positive
+REV1733,Charger,Reasonable quality charger. Meets basic expectations without major issues. Definitely surprising.,Neutral
+REV1734,Speaker,"Not bad, not amazing. Good packaging, slightly disappointing speaker.",Negative
+REV1735,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1736,Smartwatch,"Not bad at all, actually brilliant smartwatch for the price!",Positive
+REV1737,Keyboard,Very happy with my purchase. Customer support was helpful and keyboard arrived spotless. Could be better.,Positive
+REV1738,Speaker,Mixed feelings about this speaker. Design looks good but performance is just average. Worth noting.,Neutral
+REV1739,Charger,Reasonable quality charger. Meets basic expectations without major issues. Overall fine.,Neutral
+REV1740,Speaker,Awful experience. Shipping was delayed and the speaker does not match the description.,Negative
+REV1741,Charger,"It arrived on time. The charger feels fine so far, will update after a month.",Neutral
+REV1742,Keyboard,Best keyboard I have bought this year. Highly recommend to everyone. Overall fine.,Positive
+REV1743,Backpack,Best backpack I have bought this year. Highly recommend to everyone.,Positive
+REV1744,Backpack,"Great value for money! The backpack is durable, sleek, and super easy to use.",Positive
+REV1745,Charger,Best charger I have bought this year. Highly recommend to everyone.,Positive
+REV1746,Lamp,Worst purchase ever! The lamp arrived damaged and defective.,Negative
+REV1747,Charger,Terrible charger. Stopped working after two days and customer service ignored me.,Negative
+REV1748,Lamp,Very happy with my purchase. Customer support was helpful and lamp arrived spotless. Definitely surprising.,Positive
+REV1749,Blender,Awful experience. Shipping was delayed and the blender does not match the description.,Negative
+REV1750,Keyboard,"Not bad, not amazing. Good packaging, slightly disappointing keyboard.",Positive
+REV1751,Speaker,"I love the look of this speaker, however performance is frustrating.",Neutral
+REV1752,Backpack,Worst purchase ever! The backpack arrived damaged and defective. Overall fine.,Negative
+REV1753,Blender,Horrible build quality. Broke almost immediately after unboxing the blender. Worth noting.,Negative
+REV1754,Smartwatch,"Honestly thought the smartwatch would be terrible, but it is just okay.",Neutral
+REV1755,Kettle,Best kettle I have bought this year. Highly recommend to everyone.,Positive
+REV1756,Kettle,Best kettle I have bought this year. Highly recommend to everyone.,Positive
+REV1757,Lamp,Impressive performance and stylish design. Five stars for this lamp! Worth noting.,Positive
+REV1758,Kettle,Terrible kettle. Stopped working after two days and customer service ignored me. Could be better.,Negative
+REV1759,Charger,"Not bad at all, actually brilliant charger for the price! Worth noting.",Positive
+REV1760,Lamp,"Standard lamp. Setup was straightforward, features are fairly basic. Overall fine.",Neutral
+REV1761,Lamp,"Great lamp on paper, though it broke down sooner than expected.",Negative
+REV1762,Smartwatch,"Really frustrated with the smartwatch, noisy, unreliable, and hard to return. Definitely surprising.",Negative
+REV1763,Keyboard,"Not bad at all, actually brilliant keyboard for the price! Overall fine.",Positive
+REV1764,Lamp,Average lamp for the price. Packaging was standard and delivery took five days. Overall fine.,Neutral
+REV1765,Keyboard,"Wonderful keyboard, battery life and build quality are outstanding. Worth noting.",Positive
+REV1766,Charger,"Neither great nor terrible. The charger works as advertised, decent enough.",Neutral
+REV1767,Charger,"It arrived on time. The charger feels fine so far, will update after a month. Definitely surprising.",Neutral
+REV1768,Backpack,Impressive performance and stylish design. Five stars for this backpack!,Positive
+REV1769,Backpack,"Great value for money! The backpack is durable, sleek, and super easy to use. Overall fine.",Positive
+REV1770,Speaker,Very disappointed with this speaker. Cheap plastic quality and totally overpriced. Overall fine.,Negative
+REV1771,Blender,"Wonderful blender, battery life and build quality are outstanding. Definitely surprising.",Positive
+REV1772,Mouse,Worst purchase ever! The mouse arrived damaged and defective. Worth noting.,Negative
+REV1773,Kettle,"Not bad at all, actually brilliant kettle for the price! Worth noting.",Positive
+REV1774,Mouse,Terrible mouse. Stopped working after two days and customer service ignored me. Worth noting.,Negative
+REV1775,Blender,"Wonderful blender, battery life and build quality are outstanding.",Positive
+REV1776,Lamp,"Standard lamp. Setup was straightforward, features are fairly basic. Overall fine.",Neutral
+REV1777,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too! Definitely surprising.",Positive
+REV1778,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too! Overall fine.",Positive
+REV1779,Keyboard,"Works fine for a basic keyboard, exceeded expectations on delivery only.",Neutral
+REV1780,Keyboard,Do not buy this keyboard. Complete waste of money and poor durability. Overall fine.,Negative
+REV1781,Lamp,Best lamp I have bought this year. Highly recommend to everyone. Definitely surprising.,Positive
+REV1782,Smartwatch,Do not buy this smartwatch. Complete waste of money and poor durability. Definitely surprising.,Negative
+REV1783,Mouse,Very happy with my purchase. Customer support was helpful and mouse arrived spotless. Could be better.,Positive
+REV1784,Headphones,Very happy with my purchase. Customer support was helpful and headphones arrived spotless. Could be better.,Positive
+REV1785,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1786,Smartwatch,"Expected good quality, but this smartwatch is sadly a total letdown.",Negative
+REV1787,Kettle,Average kettle for the price. Packaging was standard and delivery took five days.,Neutral
+REV1788,Backpack,"The backpack is okay. Does the basic job, nothing extraordinary. Worth noting.",Neutral
+REV1789,Kettle,Terrible kettle. Stopped working after two days and customer service ignored me.,Negative
+REV1790,Backpack,"Decent backpack, though a few features could be slightly improved. Overall fine.",Neutral
+REV1791,Kettle,Very happy with my purchase. Customer support was helpful and kettle arrived spotless. Definitely surprising.,Positive
+REV1792,Headphones,Average headphones for the price. Packaging was standard and delivery took five days. Could be better.,Neutral
+REV1793,Smartwatch,"Neither great nor terrible. The smartwatch works as advertised, decent enough. Overall fine.",Neutral
+REV1794,Lamp,"The lamp is okay. Does the basic job, nothing extraordinary. Overall fine.",Neutral
+REV1795,Backpack,"Decent backpack, though a few features could be slightly improved.",Neutral
+REV1796,Blender,Impressive performance and stylish design. Five stars for this blender!,Positive
+REV1797,Smartwatch,"Not bad at all, actually brilliant smartwatch for the price!",Positive
+REV1798,Smartwatch,Very happy with my purchase. Customer support was helpful and smartwatch arrived spotless. Overall fine.,Positive
+REV1799,Blender,Terrible blender. Stopped working after two days and customer service ignored me. Overall fine.,Negative
+REV1800,Headphones,"I love the look of this headphones, however performance is frustrating.",Negative
+REV1801,Backpack,Average backpack for the price. Packaging was standard and delivery took five days. Worth noting.,Neutral
+REV1802,Keyboard,Reasonable quality keyboard. Meets basic expectations without major issues.,Neutral
+REV1803,Charger,Terrible charger. Stopped working after two days and customer service ignored me.,Negative
+REV1804,Mouse,"I love the look of this mouse, however performance is frustrating.",Neutral
+REV1805,Kettle,"It arrived on time. The kettle feels fine so far, will update after a month. Definitely surprising.",Neutral
+REV1806,Backpack,Awful experience. Shipping was delayed and the backpack does not match the description. Could be better.,Negative
+REV1807,Charger,Absolutely love this charger! Works amazingly well and quality feels premium.,Positive
+REV1808,Backpack,"Standard backpack. Setup was straightforward, features are fairly basic.",Neutral
+REV1809,Kettle,"Neither great nor terrible. The kettle works as advertised, decent enough. Could be better.",Neutral
+REV1810,Smartwatch,"The smartwatch is okay. Does the basic job, nothing extraordinary. Definitely surprising.",Neutral
+REV1811,Keyboard,Terrible keyboard. Stopped working after two days and customer service ignored me.,Negative
+REV1812,Lamp,"Great lamp on paper, though it broke down sooner than expected.",Positive
+REV1813,Blender,Worst purchase ever! The blender arrived damaged and defective. Could be better.,Negative
+REV1814,Speaker,Awful experience. Shipping was delayed and the speaker does not match the description. Worth noting.,Negative
+REV1815,Backpack,"Works fine for a basic backpack, exceeded expectations on delivery only.",Positive
+REV1816,Blender,"Expected good quality, but this blender is sadly a total letdown.",Negative
+REV1817,Backpack,Awful experience. Shipping was delayed and the backpack does not match the description. Definitely surprising.,Negative
+REV1818,Keyboard,Mixed feelings about this keyboard. Design looks good but performance is just average. Definitely surprising.,Neutral
+REV1819,Headphones,"Honestly thought the headphones would be terrible, but it is just okay.",Negative
+REV1820,Blender,"Wonderful blender, battery life and build quality are outstanding.",Positive
+REV1821,Headphones,Absolutely love this headphones! Works amazingly well and quality feels premium.,Positive
+REV1822,Speaker,"Not bad, not amazing. Good packaging, slightly disappointing speaker.",Positive
+REV1823,Backpack,Best backpack I have bought this year. Highly recommend to everyone. Overall fine.,Positive
+REV1824,Mouse,"Neither great nor terrible. The mouse works as advertised, decent enough. Definitely surprising.",Neutral
+REV1825,Headphones,Mixed feelings about this headphones. Design looks good but performance is just average. Could be better.,Neutral
+REV1826,Blender,Very disappointed with this blender. Cheap plastic quality and totally overpriced. Overall fine.,Negative
+REV1827,Mouse,Very happy with my purchase. Customer support was helpful and mouse arrived spotless. Overall fine.,Positive
+REV1828,Mouse,"Decent mouse, though a few features could be slightly improved. Worth noting.",Neutral
+REV1829,Speaker,Very happy with my purchase. Customer support was helpful and speaker arrived spotless.,Positive
+REV1830,Keyboard,"Standard keyboard. Setup was straightforward, features are fairly basic. Could be better.",Neutral
+REV1831,Blender,"Not bad at all, actually brilliant blender for the price!",Positive
+REV1832,Headphones,"Wonderful headphones, battery life and build quality are outstanding. Definitely surprising.",Positive
+REV1833,Keyboard,"Great value for money! The keyboard is durable, sleek, and super easy to use.",Positive
+REV1834,Blender,"Expected good quality, but this blender is sadly a total letdown. Worth noting.",Negative
+REV1835,Lamp,"Expected good quality, but this lamp is sadly a total letdown.",Negative
+REV1836,Blender,"Honestly thought the blender would be terrible, but it is just okay.",Negative
+REV1837,Kettle,Absolutely love this kettle! Works amazingly well and quality feels premium. Definitely surprising.,Positive
+REV1838,Backpack,"Average backpack overall — definitely overpriced for what you get, still works.",Neutral
+REV1839,Speaker,"Not bad, not amazing. Good packaging, slightly disappointing speaker.",Positive
+REV1840,Blender,Absolutely love this blender! Works amazingly well and quality feels premium.,Positive
+REV1841,Keyboard,"I love the look of this keyboard, however performance is frustrating.",Positive
+REV1842,Smartwatch,Absolutely love this smartwatch! Works amazingly well and quality feels premium.,Positive
+REV1843,Keyboard,Do not buy this keyboard. Complete waste of money and poor durability.,Negative
+REV1844,Keyboard,"Great keyboard on paper, though it broke down sooner than expected.",Neutral
+REV1845,Kettle,"Not bad at all, actually brilliant kettle for the price! Definitely surprising.",Positive
+REV1846,Speaker,"Not bad, not amazing. Good packaging, slightly disappointing speaker.",Neutral
+REV1847,Charger,Very happy with my purchase. Customer support was helpful and charger arrived spotless.,Positive
+REV1848,Lamp,"Not bad at all, actually brilliant lamp for the price!",Positive
+REV1849,Charger,Best charger I have bought this year. Highly recommend to everyone. Worth noting.,Positive
+REV1850,Lamp,"Not bad at all, actually brilliant lamp for the price! Definitely surprising.",Positive
+REV1851,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too! Definitely surprising.",Positive
+REV1852,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1853,Kettle,"Wonderful kettle, battery life and build quality are outstanding. Worth noting.",Positive
+REV1854,Kettle,"Fantastic kettle, exceeded my expectations in every way. Fast delivery too! Definitely surprising.",Positive
+REV1855,Headphones,Do not buy this headphones. Complete waste of money and poor durability. Definitely surprising.,Negative
+REV1856,Keyboard,Impressive performance and stylish design. Five stars for this keyboard! Definitely surprising.,Positive
+REV1857,Blender,"Expected good quality, but this blender is sadly a total letdown. Definitely surprising.",Negative
+REV1858,Mouse,"Honestly thought the mouse would be terrible, but it is just okay.",Negative
+REV1859,Speaker,Absolutely love this speaker! Works amazingly well and quality feels premium. Could be better.,Positive
+REV1860,Blender,"Decent blender, though a few features could be slightly improved.",Neutral
+REV1861,Smartwatch,Best smartwatch I have bought this year. Highly recommend to everyone.,Positive
+REV1862,Charger,"The charger is okay. Does the basic job, nothing extraordinary. Could be better.",Neutral
+REV1863,Lamp,"Not bad at all, actually brilliant lamp for the price!",Positive
+REV1864,Keyboard,"Honestly thought the keyboard would be terrible, but it is just okay.",Positive
+REV1865,Blender,"Decent blender, though a few features could be slightly improved. Worth noting.",Neutral
+REV1866,Mouse,Very happy with my purchase. Customer support was helpful and mouse arrived spotless. Worth noting.,Positive
+REV1867,Backpack,"Fantastic backpack, exceeded my expectations in every way. Fast delivery too! Definitely surprising.",Positive
+REV1868,Blender,"Great value for money! The blender is durable, sleek, and super easy to use.",Positive
+REV1869,Smartwatch,"Standard smartwatch. Setup was straightforward, features are fairly basic. Could be better.",Neutral
+REV1870,Speaker,Horrible build quality. Broke almost immediately after unboxing the speaker. Definitely surprising.,Negative
+REV1871,Kettle,Horrible build quality. Broke almost immediately after unboxing the kettle.,Negative
+REV1872,Smartwatch,Terrible smartwatch. Stopped working after two days and customer service ignored me. Overall fine.,Negative
+REV1873,Headphones,Very disappointed with this headphones. Cheap plastic quality and totally overpriced. Definitely surprising.,Negative
+REV1874,Charger,Reasonable quality charger. Meets basic expectations without major issues. Worth noting.,Neutral
+REV1875,Backpack,"Really frustrated with the backpack, noisy, unreliable, and hard to return. Definitely surprising.",Negative
+REV1876,Kettle,"Works fine for a basic kettle, exceeded expectations on delivery only.",Positive
+REV1877,Speaker,"It arrived on time. The speaker feels fine so far, will update after a month.",Neutral
+REV1878,Mouse,Impressive performance and stylish design. Five stars for this mouse! Definitely surprising.,Positive
+REV1879,Keyboard,Absolutely love this keyboard! Works amazingly well and quality feels premium.,Positive
+REV1880,Blender,"Standard blender. Setup was straightforward, features are fairly basic. Definitely surprising.",Neutral
+REV1881,Kettle,Impressive performance and stylish design. Five stars for this kettle!,Positive
+REV1882,Headphones,"Great value for money! The headphones is durable, sleek, and super easy to use.",Positive
+REV1883,Backpack,Do not buy this backpack. Complete waste of money and poor durability.,Negative
+REV1884,Keyboard,"Wonderful keyboard, battery life and build quality are outstanding. Worth noting.",Positive
+REV1885,Speaker,Do not buy this speaker. Complete waste of money and poor durability.,Negative
+REV1886,Headphones,"Fantastic headphones, exceeded my expectations in every way. Fast delivery too! Worth noting.",Positive
+REV1887,Mouse,"I love the look of this mouse, however performance is frustrating.",Negative
+REV1888,Backpack,Impressive performance and stylish design. Five stars for this backpack!,Positive
+REV1889,Charger,"Standard charger. Setup was straightforward, features are fairly basic. Could be better.",Neutral
+REV1890,Smartwatch,"Standard smartwatch. Setup was straightforward, features are fairly basic. Definitely surprising.",Neutral
+REV1891,Charger,"Great value for money! The charger is durable, sleek, and super easy to use.",Positive
+REV1892,Headphones,"Really frustrated with the headphones, noisy, unreliable, and hard to return. Worth noting.",Negative
+REV1893,Lamp,"Really frustrated with the lamp, noisy, unreliable, and hard to return.",Negative
+REV1894,Blender,Very happy with my purchase. Customer support was helpful and blender arrived spotless.,Positive
+REV1895,Blender,"The blender is okay. Does the basic job, nothing extraordinary. Overall fine.",Neutral
+REV1896,Speaker,"Fantastic speaker, exceeded my expectations in every way. Fast delivery too!",Positive
+REV1897,Lamp,Absolutely love this lamp! Works amazingly well and quality feels premium. Could be better.,Positive
+REV1898,Headphones,"Really frustrated with the headphones, noisy, unreliable, and hard to return. Definitely surprising.",Negative
+REV1899,Keyboard,"Really frustrated with the keyboard, noisy, unreliable, and hard to return.",Negative
+REV1900,Blender,Absolutely love this blender! Works amazingly well and quality feels premium.,Positive
+REV1901,Mouse,Mixed feelings about this mouse. Design looks good but performance is just average.,Neutral
+REV1902,Mouse,Very happy with my purchase. Customer support was helpful and mouse arrived spotless.,Positive
+REV1903,Kettle,"Standard kettle. Setup was straightforward, features are fairly basic. Worth noting.",Neutral
+REV1904,Charger,"Great charger on paper, though it broke down sooner than expected.",Negative
+REV1905,Speaker,Best speaker I have bought this year. Highly recommend to everyone. Worth noting.,Positive
+REV1906,Charger,Impressive performance and stylish design. Five stars for this charger! Could be better.,Positive
+REV1907,Headphones,Horrible build quality. Broke almost immediately after unboxing the headphones. Definitely surprising.,Negative
+REV1908,Speaker,Best speaker I have bought this year. Highly recommend to everyone.,Positive
+REV1909,Keyboard,Impressive performance and stylish design. Five stars for this keyboard!,Positive
+REV1910,Lamp,"Really frustrated with the lamp, noisy, unreliable, and hard to return. Definitely surprising.",Negative
+REV1911,Charger,Best charger I have bought this year. Highly recommend to everyone. Worth noting.,Positive
+REV1912,Keyboard,Absolutely love this keyboard! Works amazingly well and quality feels premium.,Positive
+REV1913,Blender,"I love the look of this blender, however performance is frustrating.",Positive
+REV1914,Mouse,"Expected good quality, but this mouse is sadly a total letdown.",Negative
+REV1915,Charger,"Honestly thought the charger would be terrible, but it is just okay.",Positive
+REV1916,Mouse,"It arrived on time. The mouse feels fine so far, will update after a month.",Neutral
+REV1917,Headphones,"Standard headphones. Setup was straightforward, features are fairly basic. Definitely surprising.",Neutral
+REV1918,Smartwatch,"Honestly thought the smartwatch would be terrible, but it is just okay.",Neutral
+REV1919,Kettle,Terrible kettle. Stopped working after two days and customer service ignored me. Definitely surprising.,Negative
+REV1920,Blender,"Honestly thought the blender would be terrible, but it is just okay.",Neutral
+REV1921,Keyboard,"Not bad, not amazing. Good packaging, slightly disappointing keyboard.",Negative
+REV1922,Lamp,"Honestly thought the lamp would be terrible, but it is just okay.",Positive
+REV1923,Mouse,"Not bad at all, actually brilliant mouse for the price! Could be better.",Positive
+REV1924,Charger,"The charger is okay. Does the basic job, nothing extraordinary. Could be better.",Neutral
+REV1925,Headphones,"Average headphones overall — definitely overpriced for what you get, still works.",Negative
+REV1926,Backpack,Absolutely love this backpack! Works amazingly well and quality feels premium.,Positive
+REV1927,Charger,Awful experience. Shipping was delayed and the charger does not match the description. Worth noting.,Negative
+REV1928,Keyboard,Terrible keyboard. Stopped working after two days and customer service ignored me. Could be better.,Negative
+REV1929,Keyboard,Very happy with my purchase. Customer support was helpful and keyboard arrived spotless. Worth noting.,Positive
+REV1930,Kettle,"Great value for money! The kettle is durable, sleek, and super easy to use.",Positive
+REV1931,Headphones,"Fantastic headphones, exceeded my expectations in every way. Fast delivery too! Worth noting.",Positive
+REV1932,Backpack,Best backpack I have bought this year. Highly recommend to everyone. Definitely surprising.,Positive
+REV1933,Headphones,Very disappointed with this headphones. Cheap plastic quality and totally overpriced. Definitely surprising.,Negative
+REV1934,Blender,"I love the look of this blender, however performance is frustrating.",Positive
+REV1935,Backpack,"Not bad at all, actually brilliant backpack for the price!",Positive
+REV1936,Charger,"It arrived on time. The charger feels fine so far, will update after a month. Worth noting.",Neutral
+REV1937,Headphones,"Great headphones on paper, though it broke down sooner than expected.",Positive
+REV1938,Charger,Absolutely love this charger! Works amazingly well and quality feels premium.,Positive
+REV1939,Mouse,"Decent mouse, though a few features could be slightly improved.",Neutral
+REV1940,Blender,"Not bad, not amazing. Good packaging, slightly disappointing blender.",Negative
+REV1941,Headphones,Best headphones I have bought this year. Highly recommend to everyone. Overall fine.,Positive
+REV1942,Kettle,Very disappointed with this kettle. Cheap plastic quality and totally overpriced.,Negative
+REV1943,Charger,"Decent charger, though a few features could be slightly improved.",Neutral
+REV1944,Speaker,Very disappointed with this speaker. Cheap plastic quality and totally overpriced.,Negative
+REV1945,Keyboard,Terrible keyboard. Stopped working after two days and customer service ignored me.,Negative
+REV1946,Smartwatch,Average smartwatch for the price. Packaging was standard and delivery took five days.,Neutral
+REV1947,Speaker,"Not bad at all, actually brilliant speaker for the price! Definitely surprising.",Positive
+REV1948,Charger,"Works fine for a basic charger, exceeded expectations on delivery only.",Positive
+REV1949,Backpack,Very happy with my purchase. Customer support was helpful and backpack arrived spotless. Worth noting.,Positive
+REV1950,Smartwatch,"Expected good quality, but this smartwatch is sadly a total letdown.",Negative
+REV1951,Blender,"Honestly thought the blender would be terrible, but it is just okay.",Negative
+REV1952,Kettle,Best kettle I have bought this year. Highly recommend to everyone. Overall fine.,Positive
+REV1953,Headphones,Absolutely love this headphones! Works amazingly well and quality feels premium.,Positive
+REV1954,Headphones,Terrible headphones. Stopped working after two days and customer service ignored me.,Negative
+REV1955,Charger,"Wonderful charger, battery life and build quality are outstanding.",Positive
+REV1956,Smartwatch,Average smartwatch for the price. Packaging was standard and delivery took five days. Definitely surprising.,Neutral
+REV1957,Backpack,Horrible build quality. Broke almost immediately after unboxing the backpack.,Negative
+REV1958,Lamp,"Expected good quality, but this lamp is sadly a total letdown.",Negative
+REV1959,Lamp,Terrible lamp. Stopped working after two days and customer service ignored me.,Negative
+REV1960,Headphones,Absolutely love this headphones! Works amazingly well and quality feels premium. Definitely surprising.,Positive
+REV1961,Headphones,Absolutely love this headphones! Works amazingly well and quality feels premium. Overall fine.,Positive
+REV1962,Keyboard,Awful experience. Shipping was delayed and the keyboard does not match the description. Overall fine.,Negative
+REV1963,Headphones,"Expected good quality, but this headphones is sadly a total letdown. Worth noting.",Negative
+REV1964,Lamp,"Great lamp on paper, though it broke down sooner than expected.",Negative
+REV1965,Charger,"Wonderful charger, battery life and build quality are outstanding. Worth noting.",Positive
+REV1966,Keyboard,"Great keyboard on paper, though it broke down sooner than expected.",Negative
+REV1967,Lamp,"I love the look of this lamp, however performance is frustrating.",Positive
+REV1968,Kettle,Mixed feelings about this kettle. Design looks good but performance is just average. Could be better.,Neutral
+REV1969,Speaker,"Honestly thought the speaker would be terrible, but it is just okay.",Positive
+REV1970,Mouse,"Average mouse overall — definitely overpriced for what you get, still works.",Positive
+REV1971,Keyboard,"Wonderful keyboard, battery life and build quality are outstanding. Definitely surprising.",Positive
+REV1972,Backpack,"It arrived on time. The backpack feels fine so far, will update after a month. Worth noting.",Neutral
+REV1973,Lamp,"It arrived on time. The lamp feels fine so far, will update after a month.",Neutral
+REV1974,Lamp,"Honestly thought the lamp would be terrible, but it is just okay.",Neutral
+REV1975,Lamp,Best lamp I have bought this year. Highly recommend to everyone.,Positive
+REV1976,Backpack,Mixed feelings about this backpack. Design looks good but performance is just average. Overall fine.,Neutral
+REV1977,Mouse,"Wonderful mouse, battery life and build quality are outstanding.",Positive
+REV1978,Smartwatch,"Really frustrated with the smartwatch, noisy, unreliable, and hard to return. Could be better.",Negative
+REV1979,Kettle,"Really frustrated with the kettle, noisy, unreliable, and hard to return. Worth noting.",Negative
+REV1980,Headphones,"Great headphones on paper, though it broke down sooner than expected.",Positive
+REV1981,Keyboard,Awful experience. Shipping was delayed and the keyboard does not match the description. Overall fine.,Negative
+REV1982,Backpack,Horrible build quality. Broke almost immediately after unboxing the backpack. Worth noting.,Negative
+REV1983,Keyboard,"Wonderful keyboard, battery life and build quality are outstanding. Definitely surprising.",Positive
+REV1984,Speaker,Best speaker I have bought this year. Highly recommend to everyone.,Positive
+REV1985,Speaker,Absolutely love this speaker! Works amazingly well and quality feels premium. Worth noting.,Positive
+REV1986,Kettle,"Wonderful kettle, battery life and build quality are outstanding.",Positive
+REV1987,Backpack,"I love the look of this backpack, however performance is frustrating.",Positive
+REV1988,Charger,Absolutely love this charger! Works amazingly well and quality feels premium.,Positive
+REV1989,Lamp,Mixed feelings about this lamp. Design looks good but performance is just average. Overall fine.,Neutral
+REV1990,Blender,"Expected good quality, but this blender is sadly a total letdown. Worth noting.",Negative
+REV1991,Smartwatch,"Honestly thought the smartwatch would be terrible, but it is just okay.",Positive
+REV1992,Blender,"Works fine for a basic blender, exceeded expectations on delivery only.",Negative
+REV1993,Kettle,"Works fine for a basic kettle, exceeded expectations on delivery only.",Negative
+REV1994,Headphones,Impressive performance and stylish design. Five stars for this headphones! Could be better.,Positive
+REV1995,Headphones,"Standard headphones. Setup was straightforward, features are fairly basic. Worth noting.",Neutral
+REV1996,Kettle,Reasonable quality kettle. Meets basic expectations without major issues.,Neutral
+REV1997,Blender,"Average blender overall — definitely overpriced for what you get, still works.",Negative
+REV1998,Speaker,Very happy with my purchase. Customer support was helpful and speaker arrived spotless.,Positive
+REV1999,Speaker,"Fantastic speaker, exceeded my expectations in every way. Fast delivery too!",Positive
+REV2000,Mouse,Best mouse I have bought this year. Highly recommend to everyone. Worth noting.,Positive
+REV2001,Blender,Impressive performance and stylish design. Five stars for this blender!,Positive
+REV2002,Smartwatch,"Works fine for a basic smartwatch, exceeded expectations on delivery only.",Negative
+REV2003,Kettle,"Decent kettle, though a few features could be slightly improved. Overall fine.",Neutral
+REV2004,Charger,"Expected good quality, but this charger is sadly a total letdown. Could be better.",Negative
+REV2005,Headphones,Do not buy this headphones. Complete waste of money and poor durability.,Negative
+REV2006,Backpack,Very happy with my purchase. Customer support was helpful and backpack arrived spotless. Could be better.,Positive
+REV2007,Smartwatch,Absolutely love this smartwatch! Works amazingly well and quality feels premium. Worth noting.,Positive
+REV2008,Headphones,Impressive performance and stylish design. Five stars for this headphones!,Positive
+REV2009,Keyboard,Reasonable quality keyboard. Meets basic expectations without major issues. Overall fine.,Neutral
+REV2010,Headphones,Absolutely love this headphones! Works amazingly well and quality feels premium. Definitely surprising.,Positive
+REV2011,Mouse,"The mouse is okay. Does the basic job, nothing extraordinary.",Neutral
+REV2012,Blender,"Standard blender. Setup was straightforward, features are fairly basic.",Neutral
+REV2013,Headphones,Absolutely love this headphones! Works amazingly well and quality feels premium. Could be better.,Positive
+REV2014,Keyboard,Worst purchase ever! The keyboard arrived damaged and defective. Could be better.,Negative
+REV2015,Charger,"Wonderful charger, battery life and build quality are outstanding. Overall fine.",Positive
+REV2016,Keyboard,Very happy with my purchase. Customer support was helpful and keyboard arrived spotless. Could be better.,Positive
+REV2017,Kettle,"Neither great nor terrible. The kettle works as advertised, decent enough. Overall fine.",Neutral
+REV2018,Keyboard,Impressive performance and stylish design. Five stars for this keyboard! Worth noting.,Positive
+REV2019,Backpack,Very disappointed with this backpack. Cheap plastic quality and totally overpriced. Definitely surprising.,Negative
+REV2020,Mouse,Very disappointed with this mouse. Cheap plastic quality and totally overpriced.,Negative
+REV2021,Backpack,Very happy with my purchase. Customer support was helpful and backpack arrived spotless. Definitely surprising.,Positive
+REV2022,Backpack,"Wonderful backpack, battery life and build quality are outstanding. Could be better.",Positive
+REV2023,Mouse,"Not bad at all, actually brilliant mouse for the price!",Positive
+REV2024,Keyboard,Terrible keyboard. Stopped working after two days and customer service ignored me. Worth noting.,Negative
+REV2025,Mouse,Do not buy this mouse. Complete waste of money and poor durability. Could be better.,Negative
+REV2026,Lamp,Worst purchase ever! The lamp arrived damaged and defective. Definitely surprising.,Negative
+REV2027,Mouse,"Standard mouse. Setup was straightforward, features are fairly basic. Worth noting.",Neutral
+REV2028,Charger,Awful experience. Shipping was delayed and the charger does not match the description.,Negative
+REV2029,Backpack,"It arrived on time. The backpack feels fine so far, will update after a month. Worth noting.",Neutral
+REV2030,Backpack,"Great value for money! The backpack is durable, sleek, and super easy to use. Worth noting.",Positive
+REV2031,Lamp,"Great value for money! The lamp is durable, sleek, and super easy to use. Could be better.",Positive
+REV2032,Lamp,"Great lamp on paper, though it broke down sooner than expected.",Negative
+REV2033,Headphones,Very disappointed with this headphones. Cheap plastic quality and totally overpriced.,Negative
+REV2034,Mouse,"Wonderful mouse, battery life and build quality are outstanding.",Positive
+REV2035,Keyboard,"Not bad at all, actually brilliant keyboard for the price! Overall fine.",Positive
+REV2036,Kettle,Impressive performance and stylish design. Five stars for this kettle! Overall fine.,Positive
+REV2037,Charger,"Works fine for a basic charger, exceeded expectations on delivery only.",Negative
+REV2038,Lamp,Reasonable quality lamp. Meets basic expectations without major issues.,Neutral
+REV2039,Keyboard,Terrible keyboard. Stopped working after two days and customer service ignored me. Could be better.,Negative
+REV2040,Backpack,"Expected good quality, but this backpack is sadly a total letdown.",Negative
+REV2041,Backpack,Terrible backpack. Stopped working after two days and customer service ignored me. Worth noting.,Negative
+REV2042,Blender,"Not bad at all, actually brilliant blender for the price! Could be better.",Positive
+REV2043,Kettle,Very disappointed with this kettle. Cheap plastic quality and totally overpriced.,Negative
+REV2044,Charger,Average charger for the price. Packaging was standard and delivery took five days. Worth noting.,Neutral
+REV2045,Lamp,"Fantastic lamp, exceeded my expectations in every way. Fast delivery too! Could be better.",Positive
+REV2046,Mouse,"Average mouse overall — definitely overpriced for what you get, still works.",Positive
+REV2047,Speaker,Reasonable quality speaker. Meets basic expectations without major issues. Definitely surprising.,Neutral
+REV2048,Mouse,Mixed feelings about this mouse. Design looks good but performance is just average.,Neutral
+REV2049,Mouse,"Really frustrated with the mouse, noisy, unreliable, and hard to return. Overall fine.",Negative
+REV2050,Kettle,"Great value for money! The kettle is durable, sleek, and super easy to use.",Positive
+REV2051,Lamp,"Not bad at all, actually brilliant lamp for the price! Could be better.",Positive
+REV2052,Kettle,"Decent kettle, though a few features could be slightly improved.",Neutral
+REV2053,Headphones,Very happy with my purchase. Customer support was helpful and headphones arrived spotless. Overall fine.,Positive
+REV2054,Charger,"Fantastic charger, exceeded my expectations in every way. Fast delivery too!",Positive
+REV2055,Blender,"Fantastic blender, exceeded my expectations in every way. Fast delivery too!",Positive
+REV2056,Keyboard,"Expected good quality, but this keyboard is sadly a total letdown. Definitely surprising.",Negative
+REV2057,Lamp,Worst purchase ever! The lamp arrived damaged and defective. Could be better.,Negative
+REV2058,Keyboard,Average keyboard for the price. Packaging was standard and delivery took five days.,Neutral
+REV2059,Smartwatch,"Wonderful smartwatch, battery life and build quality are outstanding.",Positive
+REV2060,Backpack,Mixed feelings about this backpack. Design looks good but performance is just average. Definitely surprising.,Neutral
+REV2061,Blender,Absolutely love this blender! Works amazingly well and quality feels premium. Overall fine.,Positive
+REV2062,Backpack,Best backpack I have bought this year. Highly recommend to everyone.,Positive
+REV2063,Headphones,Average headphones for the price. Packaging was standard and delivery took five days. Overall fine.,Neutral
+REV2064,Backpack,"Great backpack on paper, though it broke down sooner than expected.",Positive
+REV2065,Kettle,"Average kettle overall — definitely overpriced for what you get, still works.",Positive
+REV2066,Mouse,Best mouse I have bought this year. Highly recommend to everyone.,Positive
+REV2067,Mouse,"Neither great nor terrible. The mouse works as advertised, decent enough. Worth noting.",Neutral
+REV2068,Keyboard,"Wonderful keyboard, battery life and build quality are outstanding.",Positive
+REV2069,Kettle,"Great value for money! The kettle is durable, sleek, and super easy to use. Overall fine.",Positive
+REV2070,Headphones,"Great value for money! The headphones is durable, sleek, and super easy to use. Worth noting.",Positive
+REV2071,Keyboard,Very disappointed with this keyboard. Cheap plastic quality and totally overpriced.,Negative
+REV2072,Blender,Absolutely love this blender! Works amazingly well and quality feels premium. Definitely surprising.,Positive
+REV2073,Kettle,Very happy with my purchase. Customer support was helpful and kettle arrived spotless.,Positive
+REV2074,Keyboard,"Neither great nor terrible. The keyboard works as advertised, decent enough.",Neutral
+REV2075,Blender,"Honestly thought the blender would be terrible, but it is just okay.",Negative
+REV2076,Headphones,Very disappointed with this headphones. Cheap plastic quality and totally overpriced. Could be better.,Negative
+REV2077,Lamp,"I love the look of this lamp, however performance is frustrating.",Positive
+REV2078,Keyboard,"Neither great nor terrible. The keyboard works as advertised, decent enough.",Neutral
+REV2079,Blender,"I love the look of this blender, however performance is frustrating.",Positive
+REV2080,Blender,"Really frustrated with the blender, noisy, unreliable, and hard to return.",Negative
+REV2081,Blender,"Great blender on paper, though it broke down sooner than expected.",Positive
+REV2082,Lamp,"Standard lamp. Setup was straightforward, features are fairly basic. Definitely surprising.",Neutral
+REV2083,Backpack,Terrible backpack. Stopped working after two days and customer service ignored me. Definitely surprising.,Negative
+REV2084,Keyboard,"Expected good quality, but this keyboard is sadly a total letdown. Could be better.",Negative
+REV2085,Smartwatch,Reasonable quality smartwatch. Meets basic expectations without major issues. Definitely surprising.,Neutral
+REV2086,Mouse,"Standard mouse. Setup was straightforward, features are fairly basic. Could be better.",Neutral
+REV2087,Kettle,Mixed feelings about this kettle. Design looks good but performance is just average.,Neutral
+REV2088,Speaker,Very disappointed with this speaker. Cheap plastic quality and totally overpriced. Overall fine.,Negative
+REV2089,Mouse,Reasonable quality mouse. Meets basic expectations without major issues. Definitely surprising.,Neutral
+REV2090,Blender,Awful experience. Shipping was delayed and the blender does not match the description. Worth noting.,Negative
+REV2091,Lamp,"It arrived on time. The lamp feels fine so far, will update after a month. Worth noting.",Neutral
+REV2092,Smartwatch,"Standard smartwatch. Setup was straightforward, features are fairly basic. Could be better.",Neutral
+REV2093,Mouse,"Standard mouse. Setup was straightforward, features are fairly basic. Overall fine.",Neutral
+REV2094,Smartwatch,"The smartwatch is okay. Does the basic job, nothing extraordinary.",Neutral
+REV2095,Blender,Worst purchase ever! The blender arrived damaged and defective. Could be better.,Negative
+REV2096,Keyboard,"Average keyboard overall — definitely overpriced for what you get, still works.",Positive
+REV2097,Backpack,Impressive performance and stylish design. Five stars for this backpack! Overall fine.,Positive
+REV2098,Lamp,Best lamp I have bought this year. Highly recommend to everyone.,Positive
+REV2099,Charger,"Great value for money! The charger is durable, sleek, and super easy to use.",Positive
+REV2100,Keyboard,"Honestly thought the keyboard would be terrible, but it is just okay.",Positive
+REV2101,Kettle,"It arrived on time. The kettle feels fine so far, will update after a month.",Neutral
+REV2102,Speaker,Worst purchase ever! The speaker arrived damaged and defective. Worth noting.,Negative
+REV2103,Speaker,"Really frustrated with the speaker, noisy, unreliable, and hard to return.",Negative
+REV2104,Lamp,"Average lamp overall — definitely overpriced for what you get, still works.",Negative
+REV2105,Mouse,"Not bad, not amazing. Good packaging, slightly disappointing mouse.",Neutral
+REV2106,Kettle,"Neither great nor terrible. The kettle works as advertised, decent enough. Overall fine.",Neutral
+REV2107,Smartwatch,"Works fine for a basic smartwatch, exceeded expectations on delivery only.",Neutral
+REV2108,Speaker,Impressive performance and stylish design. Five stars for this speaker! Definitely surprising.,Positive
+REV2109,Keyboard,Absolutely love this keyboard! Works amazingly well and quality feels premium. Overall fine.,Positive
+REV2110,Backpack,Horrible build quality. Broke almost immediately after unboxing the backpack. Definitely surprising.,Negative
+REV2111,Lamp,"Honestly thought the lamp would be terrible, but it is just okay.",Positive
+REV2112,Blender,Best blender I have bought this year. Highly recommend to everyone.,Positive
+REV2113,Lamp,Impressive performance and stylish design. Five stars for this lamp! Definitely surprising.,Positive
+REV2114,Charger,Reasonable quality charger. Meets basic expectations without major issues.,Neutral
+REV2115,Blender,Terrible blender. Stopped working after two days and customer service ignored me.,Negative
+REV2116,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too! Definitely surprising.",Positive
+REV2117,Speaker,Reasonable quality speaker. Meets basic expectations without major issues.,Neutral
+REV2118,Backpack,Best backpack I have bought this year. Highly recommend to everyone. Overall fine.,Positive
+REV2119,Smartwatch,Best smartwatch I have bought this year. Highly recommend to everyone. Definitely surprising.,Positive
+REV2120,Speaker,"Really frustrated with the speaker, noisy, unreliable, and hard to return.",Negative
+REV2121,Blender,Worst purchase ever! The blender arrived damaged and defective. Definitely surprising.,Negative
+REV2122,Speaker,"Great value for money! The speaker is durable, sleek, and super easy to use.",Positive
+REV2123,Kettle,Horrible build quality. Broke almost immediately after unboxing the kettle.,Negative
+REV2124,Speaker,"Neither great nor terrible. The speaker works as advertised, decent enough. Could be better.",Neutral
+REV2125,Backpack,Very disappointed with this backpack. Cheap plastic quality and totally overpriced. Overall fine.,Negative
+REV2126,Lamp,"Wonderful lamp, battery life and build quality are outstanding.",Positive
+REV2127,Blender,Very disappointed with this blender. Cheap plastic quality and totally overpriced.,Negative
+REV2128,Lamp,"Great lamp on paper, though it broke down sooner than expected.",Negative
+REV2129,Lamp,Absolutely love this lamp! Works amazingly well and quality feels premium.,Positive
+REV2130,Backpack,"Neither great nor terrible. The backpack works as advertised, decent enough.",Neutral
+REV2131,Blender,Very disappointed with this blender. Cheap plastic quality and totally overpriced.,Negative
+REV2132,Smartwatch,"Great smartwatch on paper, though it broke down sooner than expected.",Positive
+REV2133,Speaker,"Not bad, not amazing. Good packaging, slightly disappointing speaker.",Neutral
+REV2134,Smartwatch,"The smartwatch is okay. Does the basic job, nothing extraordinary.",Neutral
+REV2135,Mouse,Mixed feelings about this mouse. Design looks good but performance is just average. Overall fine.,Neutral
+REV2136,Blender,"The blender is okay. Does the basic job, nothing extraordinary.",Neutral
+REV2137,Kettle,"It arrived on time. The kettle feels fine so far, will update after a month.",Neutral
+REV2138,Lamp,Awful experience. Shipping was delayed and the lamp does not match the description. Could be better.,Negative
+REV2139,Charger,Terrible charger. Stopped working after two days and customer service ignored me.,Negative
+REV2140,Backpack,"Fantastic backpack, exceeded my expectations in every way. Fast delivery too! Could be better.",Positive
+REV2141,Kettle,Terrible kettle. Stopped working after two days and customer service ignored me.,Negative
+REV2142,Headphones,"Really frustrated with the headphones, noisy, unreliable, and hard to return. Overall fine.",Negative
+REV2143,Backpack,"The backpack is okay. Does the basic job, nothing extraordinary. Overall fine.",Neutral
+REV2144,Blender,"Standard blender. Setup was straightforward, features are fairly basic.",Neutral
+REV2145,Keyboard,Do not buy this keyboard. Complete waste of money and poor durability. Definitely surprising.,Negative
+REV2146,Lamp,"Fantastic lamp, exceeded my expectations in every way. Fast delivery too!",Positive
+REV2147,Keyboard,"Neither great nor terrible. The keyboard works as advertised, decent enough. Overall fine.",Neutral
+REV2148,Mouse,"Average mouse overall — definitely overpriced for what you get, still works.",Negative
+REV2149,Speaker,"It arrived on time. The speaker feels fine so far, will update after a month.",Neutral
+REV2150,Backpack,Absolutely love this backpack! Works amazingly well and quality feels premium.,Positive
+REV2151,Blender,Impressive performance and stylish design. Five stars for this blender! Could be better.,Positive
+REV2152,Headphones,"Wonderful headphones, battery life and build quality are outstanding.",Positive
+REV2153,Kettle,Very disappointed with this kettle. Cheap plastic quality and totally overpriced.,Negative
+REV2154,Blender,"Wonderful blender, battery life and build quality are outstanding.",Positive
+REV2155,Keyboard,"Not bad at all, actually brilliant keyboard for the price! Could be better.",Positive
+REV2156,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too! Worth noting.",Positive
+REV2157,Speaker,"The speaker is okay. Does the basic job, nothing extraordinary.",Neutral
+REV2158,Keyboard,"Not bad at all, actually brilliant keyboard for the price!",Positive
+REV2159,Keyboard,Absolutely love this keyboard! Works amazingly well and quality feels premium. Definitely surprising.,Positive
+REV2160,Smartwatch,Impressive performance and stylish design. Five stars for this smartwatch! Worth noting.,Positive
+REV2161,Charger,Very happy with my purchase. Customer support was helpful and charger arrived spotless. Definitely surprising.,Positive
+REV2162,Headphones,"I love the look of this headphones, however performance is frustrating.",Positive
+REV2163,Smartwatch,Worst purchase ever! The smartwatch arrived damaged and defective.,Negative
+REV2164,Headphones,Very happy with my purchase. Customer support was helpful and headphones arrived spotless.,Positive
+REV2165,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too! Overall fine.",Positive
+REV2166,Lamp,Mixed feelings about this lamp. Design looks good but performance is just average. Overall fine.,Neutral
+REV2167,Lamp,Absolutely love this lamp! Works amazingly well and quality feels premium.,Positive
+REV2168,Speaker,Absolutely love this speaker! Works amazingly well and quality feels premium. Could be better.,Positive
+REV2169,Keyboard,Best keyboard I have bought this year. Highly recommend to everyone.,Positive
+REV2170,Lamp,Average lamp for the price. Packaging was standard and delivery took five days. Overall fine.,Neutral
+REV2171,Smartwatch,Do not buy this smartwatch. Complete waste of money and poor durability.,Negative
+REV2172,Blender,Worst purchase ever! The blender arrived damaged and defective.,Negative
+REV2173,Charger,Best charger I have bought this year. Highly recommend to everyone. Overall fine.,Positive
+REV2174,Kettle,"Not bad, not amazing. Good packaging, slightly disappointing kettle.",Positive
+REV2175,Kettle,Very disappointed with this kettle. Cheap plastic quality and totally overpriced.,Negative
+REV2176,Keyboard,"Neither great nor terrible. The keyboard works as advertised, decent enough. Worth noting.",Neutral
+REV2177,Speaker,Horrible build quality. Broke almost immediately after unboxing the speaker. Definitely surprising.,Negative
+REV2178,Charger,"Really frustrated with the charger, noisy, unreliable, and hard to return. Definitely surprising.",Negative
+REV2179,Kettle,Terrible kettle. Stopped working after two days and customer service ignored me. Definitely surprising.,Negative
+REV2180,Keyboard,"The keyboard is okay. Does the basic job, nothing extraordinary. Could be better.",Neutral
+REV2181,Backpack,"Average backpack overall — definitely overpriced for what you get, still works.",Positive
+REV2182,Mouse,"Standard mouse. Setup was straightforward, features are fairly basic. Definitely surprising.",Neutral
+REV2183,Blender,Absolutely love this blender! Works amazingly well and quality feels premium. Could be better.,Positive
+REV2184,Smartwatch,"Decent smartwatch, though a few features could be slightly improved. Overall fine.",Neutral
+REV2185,Lamp,Average lamp for the price. Packaging was standard and delivery took five days.,Neutral
+REV2186,Smartwatch,"Standard smartwatch. Setup was straightforward, features are fairly basic. Overall fine.",Neutral
+REV2187,Charger,Do not buy this charger. Complete waste of money and poor durability. Definitely surprising.,Negative
+REV2188,Smartwatch,"Wonderful smartwatch, battery life and build quality are outstanding. Could be better.",Positive
+REV2189,Speaker,Reasonable quality speaker. Meets basic expectations without major issues.,Neutral
+REV2190,Speaker,Do not buy this speaker. Complete waste of money and poor durability.,Negative
+REV2191,Headphones,"Great value for money! The headphones is durable, sleek, and super easy to use. Definitely surprising.",Positive
+REV2192,Charger,"Great value for money! The charger is durable, sleek, and super easy to use.",Positive
+REV2193,Blender,Do not buy this blender. Complete waste of money and poor durability. Overall fine.,Negative
+REV2194,Blender,"It arrived on time. The blender feels fine so far, will update after a month.",Neutral
+REV2195,Headphones,"Average headphones overall — definitely overpriced for what you get, still works.",Positive
+REV2196,Mouse,Average mouse for the price. Packaging was standard and delivery took five days.,Neutral
+REV2197,Blender,Very happy with my purchase. Customer support was helpful and blender arrived spotless.,Positive
+REV2198,Speaker,"It arrived on time. The speaker feels fine so far, will update after a month. Definitely surprising.",Neutral
+REV2199,Lamp,Worst purchase ever! The lamp arrived damaged and defective. Definitely surprising.,Negative
+REV2200,Headphones,Awful experience. Shipping was delayed and the headphones does not match the description. Worth noting.,Negative
+REV2201,Keyboard,Worst purchase ever! The keyboard arrived damaged and defective. Worth noting.,Negative
+REV2202,Mouse,Worst purchase ever! The mouse arrived damaged and defective.,Negative
+REV2203,Keyboard,"Really frustrated with the keyboard, noisy, unreliable, and hard to return. Overall fine.",Negative
+REV2204,Lamp,"It arrived on time. The lamp feels fine so far, will update after a month. Worth noting.",Neutral
+REV2205,Lamp,"Not bad at all, actually brilliant lamp for the price!",Positive
+REV2206,Backpack,Awful experience. Shipping was delayed and the backpack does not match the description. Worth noting.,Negative
+REV2207,Mouse,Horrible build quality. Broke almost immediately after unboxing the mouse.,Negative
+REV2208,Backpack,"Great backpack on paper, though it broke down sooner than expected.",Negative
+REV2209,Backpack,Average backpack for the price. Packaging was standard and delivery took five days. Could be better.,Neutral
+REV2210,Headphones,"I love the look of this headphones, however performance is frustrating.",Positive
+REV2211,Backpack,"Great value for money! The backpack is durable, sleek, and super easy to use.",Positive
+REV2212,Headphones,Terrible headphones. Stopped working after two days and customer service ignored me.,Negative
+REV2213,Lamp,Very happy with my purchase. Customer support was helpful and lamp arrived spotless. Overall fine.,Positive
+REV2214,Lamp,"Not bad, not amazing. Good packaging, slightly disappointing lamp.",Negative
+REV2215,Charger,"Fantastic charger, exceeded my expectations in every way. Fast delivery too!",Positive
+REV2216,Speaker,Worst purchase ever! The speaker arrived damaged and defective.,Negative
+REV2217,Keyboard,Horrible build quality. Broke almost immediately after unboxing the keyboard.,Negative
+REV2218,Keyboard,Very happy with my purchase. Customer support was helpful and keyboard arrived spotless. Worth noting.,Positive
+REV2219,Charger,Worst purchase ever! The charger arrived damaged and defective.,Negative
+REV2220,Smartwatch,"It arrived on time. The smartwatch feels fine so far, will update after a month. Overall fine.",Neutral
+REV2221,Charger,Very disappointed with this charger. Cheap plastic quality and totally overpriced. Could be better.,Negative
+REV2222,Kettle,Impressive performance and stylish design. Five stars for this kettle! Overall fine.,Positive
+REV2223,Charger,"Works fine for a basic charger, exceeded expectations on delivery only.",Neutral
+REV2224,Smartwatch,"Fantastic smartwatch, exceeded my expectations in every way. Fast delivery too!",Positive
+REV2225,Charger,Awful experience. Shipping was delayed and the charger does not match the description. Worth noting.,Negative
+REV2226,Blender,"Great blender on paper, though it broke down sooner than expected.",Negative
+REV2227,Kettle,"Average kettle overall — definitely overpriced for what you get, still works.",Positive
+REV2228,Blender,"Great blender on paper, though it broke down sooner than expected.",Neutral
+REV2229,Speaker,Very disappointed with this speaker. Cheap plastic quality and totally overpriced.,Negative
+REV2230,Backpack,"Great value for money! The backpack is durable, sleek, and super easy to use. Could be better.",Positive
+REV2231,Speaker,Best speaker I have bought this year. Highly recommend to everyone.,Positive
+REV2232,Headphones,Very disappointed with this headphones. Cheap plastic quality and totally overpriced.,Negative
+REV2233,Headphones,"Standard headphones. Setup was straightforward, features are fairly basic.",Neutral
+REV2234,Mouse,Best mouse I have bought this year. Highly recommend to everyone. Could be better.,Positive
+REV2235,Blender,Mixed feelings about this blender. Design looks good but performance is just average.,Neutral
+REV2236,Lamp,Worst purchase ever! The lamp arrived damaged and defective. Definitely surprising.,Negative
+REV2237,Headphones,Horrible build quality. Broke almost immediately after unboxing the headphones.,Negative
+REV2238,Lamp,"Great value for money! The lamp is durable, sleek, and super easy to use. Overall fine.",Positive
+REV2239,Backpack,"Expected good quality, but this backpack is sadly a total letdown. Could be better.",Negative
+REV2240,Lamp,Awful experience. Shipping was delayed and the lamp does not match the description.,Negative
+REV2241,Blender,"Works fine for a basic blender, exceeded expectations on delivery only.",Neutral
+REV2242,Smartwatch,"Neither great nor terrible. The smartwatch works as advertised, decent enough.",Neutral
+REV2243,Lamp,Very happy with my purchase. Customer support was helpful and lamp arrived spotless. Definitely surprising.,Positive
+REV2244,Headphones,Very happy with my purchase. Customer support was helpful and headphones arrived spotless. Worth noting.,Positive
+REV2245,Backpack,"Not bad at all, actually brilliant backpack for the price! Overall fine.",Positive
+REV2246,Blender,"Decent blender, though a few features could be slightly improved. Overall fine.",Neutral
+REV2247,Lamp,"Wonderful lamp, battery life and build quality are outstanding.",Positive
+REV2248,Mouse,Average mouse for the price. Packaging was standard and delivery took five days. Could be better.,Neutral
+REV2249,Headphones,"Honestly thought the headphones would be terrible, but it is just okay.",Neutral
+REV2250,Charger,"Wonderful charger, battery life and build quality are outstanding. Definitely surprising.",Positive
+REV2251,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too! Definitely surprising.",Positive
+REV2252,Headphones,"Not bad at all, actually brilliant headphones for the price! Worth noting.",Positive
+REV2253,Charger,"Not bad at all, actually brilliant charger for the price! Definitely surprising.",Positive
+REV2254,Blender,"Great blender on paper, though it broke down sooner than expected.",Positive
+REV2255,Backpack,"Really frustrated with the backpack, noisy, unreliable, and hard to return.",Negative
+REV2256,Lamp,Worst purchase ever! The lamp arrived damaged and defective. Definitely surprising.,Negative
+REV2257,Blender,Horrible build quality. Broke almost immediately after unboxing the blender.,Negative
+REV2258,Keyboard,"Not bad, not amazing. Good packaging, slightly disappointing keyboard.",Positive
+REV2259,Backpack,Absolutely love this backpack! Works amazingly well and quality feels premium. Definitely surprising.,Positive
+REV2260,Kettle,"Really frustrated with the kettle, noisy, unreliable, and hard to return. Could be better.",Negative
+REV2261,Kettle,"Great value for money! The kettle is durable, sleek, and super easy to use. Worth noting.",Positive
+REV2262,Headphones,Reasonable quality headphones. Meets basic expectations without major issues. Definitely surprising.,Neutral
+REV2263,Kettle,Horrible build quality. Broke almost immediately after unboxing the kettle.,Negative
+REV2264,Kettle,"I love the look of this kettle, however performance is frustrating.",Positive
+REV2265,Keyboard,"Really frustrated with the keyboard, noisy, unreliable, and hard to return. Worth noting.",Negative
+REV2266,Smartwatch,"Works fine for a basic smartwatch, exceeded expectations on delivery only.",Neutral
+REV2267,Lamp,"Honestly thought the lamp would be terrible, but it is just okay.",Neutral
+REV2268,Headphones,Very happy with my purchase. Customer support was helpful and headphones arrived spotless. Could be better.,Positive
+REV2269,Headphones,Absolutely love this headphones! Works amazingly well and quality feels premium.,Positive
+REV2270,Blender,"Expected good quality, but this blender is sadly a total letdown. Could be better.",Negative
+REV2271,Mouse,"It arrived on time. The mouse feels fine so far, will update after a month. Overall fine.",Neutral
+REV2272,Smartwatch,Very happy with my purchase. Customer support was helpful and smartwatch arrived spotless.,Positive
+REV2273,Blender,"Decent blender, though a few features could be slightly improved. Overall fine.",Neutral
+REV2274,Keyboard,Horrible build quality. Broke almost immediately after unboxing the keyboard.,Negative
+REV2275,Charger,Horrible build quality. Broke almost immediately after unboxing the charger. Worth noting.,Negative
+REV2276,Mouse,"Wonderful mouse, battery life and build quality are outstanding. Definitely surprising.",Positive
+REV2277,Mouse,"Great value for money! The mouse is durable, sleek, and super easy to use. Worth noting.",Positive
+REV2278,Smartwatch,"Expected good quality, but this smartwatch is sadly a total letdown. Definitely surprising.",Negative
+REV2279,Lamp,Impressive performance and stylish design. Five stars for this lamp! Could be better.,Positive
+REV2280,Kettle,"Wonderful kettle, battery life and build quality are outstanding.",Positive
+REV2281,Blender,"Great value for money! The blender is durable, sleek, and super easy to use. Overall fine.",Positive
+REV2282,Charger,"Wonderful charger, battery life and build quality are outstanding. Could be better.",Positive
+REV2283,Backpack,Very disappointed with this backpack. Cheap plastic quality and totally overpriced.,Negative
+REV2284,Backpack,Awful experience. Shipping was delayed and the backpack does not match the description. Overall fine.,Negative
+REV2285,Lamp,"Wonderful lamp, battery life and build quality are outstanding. Could be better.",Positive
+REV2286,Mouse,"It arrived on time. The mouse feels fine so far, will update after a month.",Neutral
+REV2287,Mouse,"Great value for money! The mouse is durable, sleek, and super easy to use. Overall fine.",Positive
+REV2288,Charger,"Wonderful charger, battery life and build quality are outstanding.",Positive
+REV2289,Speaker,Absolutely love this speaker! Works amazingly well and quality feels premium.,Positive
+REV2290,Smartwatch,"Not bad at all, actually brilliant smartwatch for the price! Overall fine.",Positive
+REV2291,Blender,Absolutely love this blender! Works amazingly well and quality feels premium.,Positive
+REV2292,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too!",Positive
+REV2293,Blender,Do not buy this blender. Complete waste of money and poor durability. Overall fine.,Negative
+REV2294,Smartwatch,"Works fine for a basic smartwatch, exceeded expectations on delivery only.",Positive
+REV2295,Keyboard,"The keyboard is okay. Does the basic job, nothing extraordinary.",Neutral
+REV2296,Headphones,Awful experience. Shipping was delayed and the headphones does not match the description.,Negative
+REV2297,Blender,"Great value for money! The blender is durable, sleek, and super easy to use.",Positive
+REV2298,Smartwatch,"Not bad at all, actually brilliant smartwatch for the price! Overall fine.",Positive
+REV2299,Smartwatch,"Great value for money! The smartwatch is durable, sleek, and super easy to use. Overall fine.",Positive
+REV2300,Mouse,Terrible mouse. Stopped working after two days and customer service ignored me. Overall fine.,Negative
+REV2301,Charger,Worst purchase ever! The charger arrived damaged and defective. Overall fine.,Negative
+REV2302,Speaker,"Fantastic speaker, exceeded my expectations in every way. Fast delivery too!",Positive
+REV2303,Headphones,"Decent headphones, though a few features could be slightly improved.",Neutral
+REV2304,Blender,"Not bad at all, actually brilliant blender for the price! Worth noting.",Positive
+REV2305,Smartwatch,"Not bad at all, actually brilliant smartwatch for the price! Worth noting.",Positive
+REV2306,Headphones,"Not bad at all, actually brilliant headphones for the price!",Positive
+REV2307,Speaker,Absolutely love this speaker! Works amazingly well and quality feels premium. Definitely surprising.,Positive
+REV2308,Kettle,Very disappointed with this kettle. Cheap plastic quality and totally overpriced.,Negative
+REV2309,Charger,"Wonderful charger, battery life and build quality are outstanding. Could be better.",Positive
+REV2310,Keyboard,"Wonderful keyboard, battery life and build quality are outstanding.",Positive
+REV2311,Mouse,"Wonderful mouse, battery life and build quality are outstanding. Overall fine.",Positive
+REV2312,Kettle,"Really frustrated with the kettle, noisy, unreliable, and hard to return. Could be better.",Negative
+REV2313,Smartwatch,"Not bad at all, actually brilliant smartwatch for the price! Overall fine.",Positive
+REV2314,Blender,"Really frustrated with the blender, noisy, unreliable, and hard to return. Overall fine.",Negative
+REV2315,Headphones,"Wonderful headphones, battery life and build quality are outstanding. Overall fine.",Positive
+REV2316,Lamp,"Great value for money! The lamp is durable, sleek, and super easy to use. Worth noting.",Positive
+REV2317,Smartwatch,"Really frustrated with the smartwatch, noisy, unreliable, and hard to return. Definitely surprising.",Negative
+REV2318,Kettle,"Works fine for a basic kettle, exceeded expectations on delivery only.",Negative
+REV2319,Blender,Best blender I have bought this year. Highly recommend to everyone. Worth noting.,Positive
+REV2320,Blender,"Decent blender, though a few features could be slightly improved.",Neutral
+REV2321,Charger,"Wonderful charger, battery life and build quality are outstanding.",Positive
+REV2322,Mouse,"Expected good quality, but this mouse is sadly a total letdown. Definitely surprising.",Negative
+REV2323,Charger,Very happy with my purchase. Customer support was helpful and charger arrived spotless. Definitely surprising.,Positive
+REV2324,Keyboard,Awful experience. Shipping was delayed and the keyboard does not match the description. Overall fine.,Negative
+REV2325,Headphones,Impressive performance and stylish design. Five stars for this headphones! Definitely surprising.,Positive
+REV2326,Smartwatch,"Honestly thought the smartwatch would be terrible, but it is just okay.",Positive
+REV2327,Headphones,Average headphones for the price. Packaging was standard and delivery took five days.,Neutral
+REV2328,Mouse,"Not bad at all, actually brilliant mouse for the price!",Positive
+REV2329,Mouse,"Not bad, not amazing. Good packaging, slightly disappointing mouse.",Positive
+REV2330,Speaker,Best speaker I have bought this year. Highly recommend to everyone.,Positive
+REV2331,Kettle,"Really frustrated with the kettle, noisy, unreliable, and hard to return.",Negative
+REV2332,Headphones,"Expected good quality, but this headphones is sadly a total letdown.",Negative
+REV2333,Kettle,"Wonderful kettle, battery life and build quality are outstanding. Overall fine.",Positive
+REV2334,Speaker,"I love the look of this speaker, however performance is frustrating.",Negative
+REV2335,Backpack,Terrible backpack. Stopped working after two days and customer service ignored me. Worth noting.,Negative
+REV2336,Mouse,Best mouse I have bought this year. Highly recommend to everyone. Could be better.,Positive
+REV2337,Smartwatch,"Works fine for a basic smartwatch, exceeded expectations on delivery only.",Neutral
+REV2338,Lamp,Impressive performance and stylish design. Five stars for this lamp! Could be better.,Positive
+REV2339,Mouse,Mixed feelings about this mouse. Design looks good but performance is just average. Overall fine.,Neutral
+REV2340,Mouse,Terrible mouse. Stopped working after two days and customer service ignored me. Definitely surprising.,Negative
+REV2341,Kettle,Average kettle for the price. Packaging was standard and delivery took five days. Worth noting.,Neutral
+REV2342,Mouse,"Fantastic mouse, exceeded my expectations in every way. Fast delivery too! Worth noting.",Positive
+REV2343,Blender,"Fantastic blender, exceeded my expectations in every way. Fast delivery too!",Positive
+REV2344,Keyboard,Horrible build quality. Broke almost immediately after unboxing the keyboard. Worth noting.,Negative
+REV2345,Keyboard,Horrible build quality. Broke almost immediately after unboxing the keyboard. Worth noting.,Negative
+REV2346,Kettle,"Great kettle on paper, though it broke down sooner than expected.",Positive
+REV2347,Charger,"The charger is okay. Does the basic job, nothing extraordinary. Definitely surprising.",Neutral
+REV2348,Kettle,Worst purchase ever! The kettle arrived damaged and defective. Definitely surprising.,Negative
+REV2349,Smartwatch,Horrible build quality. Broke almost immediately after unboxing the smartwatch. Overall fine.,Negative
+REV2350,Speaker,"Not bad at all, actually brilliant speaker for the price! Worth noting.",Positive
+REV2351,Kettle,Best kettle I have bought this year. Highly recommend to everyone. Could be better.,Positive
+REV2352,Lamp,"Fantastic lamp, exceeded my expectations in every way. Fast delivery too!",Positive
+REV2353,Blender,Very happy with my purchase. Customer support was helpful and blender arrived spotless.,Positive
+REV2354,Charger,Terrible charger. Stopped working after two days and customer service ignored me.,Negative
+REV2355,Speaker,Very happy with my purchase. Customer support was helpful and speaker arrived spotless.,Positive
+REV2356,Headphones,"Not bad, not amazing. Good packaging, slightly disappointing headphones.",Positive
+REV2357,Backpack,"Not bad at all, actually brilliant backpack for the price!",Positive
+REV2358,Blender,"Fantastic blender, exceeded my expectations in every way. Fast delivery too! Could be better.",Positive
+REV2359,Lamp,"Great lamp on paper, though it broke down sooner than expected.",Neutral
+REV2360,Mouse,"Wonderful mouse, battery life and build quality are outstanding.",Positive
+REV2361,Smartwatch,Worst purchase ever! The smartwatch arrived damaged and defective. Definitely surprising.,Negative
+REV2362,Lamp,"Not bad, not amazing. Good packaging, slightly disappointing lamp.",Neutral
+REV2363,Smartwatch,Do not buy this smartwatch. Complete waste of money and poor durability. Worth noting.,Negative
+REV2364,Keyboard,"Decent keyboard, though a few features could be slightly improved.",Neutral
+REV2365,Charger,Absolutely love this charger! Works amazingly well and quality feels premium.,Positive
+REV2366,Speaker,"Not bad, not amazing. Good packaging, slightly disappointing speaker.",Positive
+REV2367,Smartwatch,Impressive performance and stylish design. Five stars for this smartwatch! Worth noting.,Positive
+REV2368,Keyboard,"Wonderful keyboard, battery life and build quality are outstanding. Could be better.",Positive
+REV2369,Charger,Best charger I have bought this year. Highly recommend to everyone. Overall fine.,Positive
+REV2370,Mouse,"Decent mouse, though a few features could be slightly improved. Could be better.",Neutral
+REV2371,Blender,Do not buy this blender. Complete waste of money and poor durability.,Negative
+REV2372,Lamp,Do not buy this lamp. Complete waste of money and poor durability.,Negative
+REV2373,Backpack,Mixed feelings about this backpack. Design looks good but performance is just average. Overall fine.,Neutral
+REV2374,Kettle,"Not bad, not amazing. Good packaging, slightly disappointing kettle.",Positive
+REV2375,Kettle,Absolutely love this kettle! Works amazingly well and quality feels premium. Overall fine.,Positive
+REV2376,Smartwatch,"Great value for money! The smartwatch is durable, sleek, and super easy to use.",Positive
+REV2377,Lamp,"Expected good quality, but this lamp is sadly a total letdown.",Negative
+REV2378,Smartwatch,Absolutely love this smartwatch! Works amazingly well and quality feels premium. Overall fine.,Positive
+REV2379,Lamp,"Great value for money! The lamp is durable, sleek, and super easy to use. Could be better.",Positive
+REV2380,Blender,"Average blender overall — definitely overpriced for what you get, still works.",Negative
+REV2381,Keyboard,"The keyboard is okay. Does the basic job, nothing extraordinary. Definitely surprising.",Neutral
+REV2382,Smartwatch,Best smartwatch I have bought this year. Highly recommend to everyone.,Positive
+REV2383,Keyboard,"Great value for money! The keyboard is durable, sleek, and super easy to use. Could be better.",Positive
+REV2384,Smartwatch,"Great smartwatch on paper, though it broke down sooner than expected.",Negative
+REV2385,Backpack,Very disappointed with this backpack. Cheap plastic quality and totally overpriced. Overall fine.,Negative
+REV2386,Mouse,"Honestly thought the mouse would be terrible, but it is just okay.",Positive
+REV2387,Headphones,"Great value for money! The headphones is durable, sleek, and super easy to use. Worth noting.",Positive
+REV2388,Charger,"Fantastic charger, exceeded my expectations in every way. Fast delivery too!",Positive
+REV2389,Keyboard,Very disappointed with this keyboard. Cheap plastic quality and totally overpriced. Overall fine.,Negative
+REV2390,Speaker,"Works fine for a basic speaker, exceeded expectations on delivery only.",Positive
+REV2391,Keyboard,"It arrived on time. The keyboard feels fine so far, will update after a month. Overall fine.",Neutral
+REV2392,Charger,Horrible build quality. Broke almost immediately after unboxing the charger.,Negative
+REV2393,Headphones,Awful experience. Shipping was delayed and the headphones does not match the description. Overall fine.,Negative
+REV2394,Mouse,Horrible build quality. Broke almost immediately after unboxing the mouse.,Negative
+REV2395,Charger,"Great charger on paper, though it broke down sooner than expected.",Positive
+REV2396,Lamp,Absolutely love this lamp! Works amazingly well and quality feels premium. Could be better.,Positive
+REV2397,Speaker,"Not bad at all, actually brilliant speaker for the price! Worth noting.",Positive
+REV2398,Keyboard,"Expected good quality, but this keyboard is sadly a total letdown.",Negative
+REV2399,Keyboard,"Great keyboard on paper, though it broke down sooner than expected.",Negative
+REV2400,Speaker,"Average speaker overall — definitely overpriced for what you get, still works.",Negative
+REV2401,Blender,Average blender for the price. Packaging was standard and delivery took five days.,Neutral
+REV2402,Lamp,"Great value for money! The lamp is durable, sleek, and super easy to use. Overall fine.",Positive
+REV2403,Mouse,"Great value for money! The mouse is durable, sleek, and super easy to use.",Positive
+REV2404,Lamp,"Really frustrated with the lamp, noisy, unreliable, and hard to return.",Negative
+REV2405,Lamp,Do not buy this lamp. Complete waste of money and poor durability. Definitely surprising.,Negative
+REV2406,Blender,Horrible build quality. Broke almost immediately after unboxing the blender.,Negative
+REV2407,Charger,"Honestly thought the charger would be terrible, but it is just okay.",Positive
+REV2408,Blender,"Expected good quality, but this blender is sadly a total letdown. Overall fine.",Negative
+REV2409,Lamp,Worst purchase ever! The lamp arrived damaged and defective.,Negative
+REV2410,Mouse,"Wonderful mouse, battery life and build quality are outstanding.",Positive
+REV2411,Kettle,"Wonderful kettle, battery life and build quality are outstanding.",Positive
+REV2412,Backpack,Very happy with my purchase. Customer support was helpful and backpack arrived spotless. Could be better.,Positive
+REV2413,Speaker,"Average speaker overall — definitely overpriced for what you get, still works.",Positive
+REV2414,Kettle,Absolutely love this kettle! Works amazingly well and quality feels premium.,Positive
+REV2415,Kettle,Impressive performance and stylish design. Five stars for this kettle! Overall fine.,Positive
+REV2416,Headphones,"Honestly thought the headphones would be terrible, but it is just okay.",Positive
+REV2417,Lamp,Very disappointed with this lamp. Cheap plastic quality and totally overpriced.,Negative
+REV2418,Blender,Worst purchase ever! The blender arrived damaged and defective.,Negative
+REV2419,Smartwatch,"Not bad at all, actually brilliant smartwatch for the price! Definitely surprising.",Positive
+REV2420,Speaker,"Wonderful speaker, battery life and build quality are outstanding. Overall fine.",Positive
+REV2421,Blender,"Neither great nor terrible. The blender works as advertised, decent enough. Worth noting.",Neutral
+REV2422,Speaker,"Great value for money! The speaker is durable, sleek, and super easy to use.",Positive
+REV2423,Charger,Impressive performance and stylish design. Five stars for this charger! Overall fine.,Positive
+REV2424,Blender,Horrible build quality. Broke almost immediately after unboxing the blender. Overall fine.,Negative
+REV2425,Mouse,Very disappointed with this mouse. Cheap plastic quality and totally overpriced.,Negative
+REV2426,Keyboard,"Not bad at all, actually brilliant keyboard for the price! Definitely surprising.",Positive
+REV2427,Keyboard,Worst purchase ever! The keyboard arrived damaged and defective.,Negative
+REV2428,Kettle,"Wonderful kettle, battery life and build quality are outstanding.",Positive
+REV2429,Keyboard,Average keyboard for the price. Packaging was standard and delivery took five days. Overall fine.,Neutral
+REV2430,Lamp,"Fantastic lamp, exceeded my expectations in every way. Fast delivery too! Overall fine.",Positive
+REV2431,Charger,Very happy with my purchase. Customer support was helpful and charger arrived spotless. Definitely surprising.,Positive
+REV2432,Mouse,"Expected good quality, but this mouse is sadly a total letdown.",Negative
+REV2433,Smartwatch,"Decent smartwatch, though a few features could be slightly improved.",Neutral
+REV2434,Kettle,"Great value for money! The kettle is durable, sleek, and super easy to use.",Positive
+REV2435,Blender,"Great value for money! The blender is durable, sleek, and super easy to use. Worth noting.",Positive
+REV2436,Charger,Best charger I have bought this year. Highly recommend to everyone. Could be better.,Positive
+REV2437,Backpack,"Expected good quality, but this backpack is sadly a total letdown. Worth noting.",Negative
+REV2438,Keyboard,Very happy with my purchase. Customer support was helpful and keyboard arrived spotless. Worth noting.,Positive
+REV2439,Smartwatch,Worst purchase ever! The smartwatch arrived damaged and defective. Definitely surprising.,Negative
+REV2440,Lamp,Awful experience. Shipping was delayed and the lamp does not match the description. Could be better.,Negative
+REV2441,Speaker,"Really frustrated with the speaker, noisy, unreliable, and hard to return. Overall fine.",Negative
+REV2442,Speaker,"Not bad at all, actually brilliant speaker for the price! Could be better.",Positive
+REV2443,Backpack,Very disappointed with this backpack. Cheap plastic quality and totally overpriced.,Negative
+REV2444,Headphones,"Expected good quality, but this headphones is sadly a total letdown. Overall fine.",Negative
+REV2445,Headphones,"It arrived on time. The headphones feels fine so far, will update after a month. Could be better.",Neutral
+REV2446,Speaker,Worst purchase ever! The speaker arrived damaged and defective. Could be better.,Negative
+REV2447,Kettle,"Not bad at all, actually brilliant kettle for the price! Worth noting.",Positive
+REV2448,Blender,"The blender is okay. Does the basic job, nothing extraordinary.",Neutral
+REV2449,Blender,Very disappointed with this blender. Cheap plastic quality and totally overpriced.,Negative
+REV2450,Lamp,Best lamp I have bought this year. Highly recommend to everyone.,Positive
+REV2451,Headphones,"Honestly thought the headphones would be terrible, but it is just okay.",Positive
+REV2452,Backpack,"I love the look of this backpack, however performance is frustrating.",Negative
+REV2453,Speaker,"Wonderful speaker, battery life and build quality are outstanding.",Positive
+REV2454,Lamp,"Really frustrated with the lamp, noisy, unreliable, and hard to return. Could be better.",Negative
+REV2455,Smartwatch,Mixed feelings about this smartwatch. Design looks good but performance is just average. Definitely surprising.,Neutral
+REV2456,Keyboard,"Fantastic keyboard, exceeded my expectations in every way. Fast delivery too!",Positive
+REV2457,Backpack,Very disappointed with this backpack. Cheap plastic quality and totally overpriced.,Negative
+REV2458,Smartwatch,Best smartwatch I have bought this year. Highly recommend to everyone. Definitely surprising.,Positive
+REV2459,Speaker,Very happy with my purchase. Customer support was helpful and speaker arrived spotless. Worth noting.,Positive
+REV2460,Smartwatch,Awful experience. Shipping was delayed and the smartwatch does not match the description. Definitely surprising.,Negative
+REV2461,Backpack,Impressive performance and stylish design. Five stars for this backpack! Definitely surprising.,Positive
+REV2462,Smartwatch,Impressive performance and stylish design. Five stars for this smartwatch! Could be better.,Positive
+REV2463,Kettle,Horrible build quality. Broke almost immediately after unboxing the kettle.,Negative
+REV2464,Blender,"Expected good quality, but this blender is sadly a total letdown. Could be better.",Negative
+REV2465,Headphones,Best headphones I have bought this year. Highly recommend to everyone. Could be better.,Positive
+REV2466,Lamp,Awful experience. Shipping was delayed and the lamp does not match the description. Worth noting.,Negative
+REV2467,Backpack,Mixed feelings about this backpack. Design looks good but performance is just average.,Neutral
+REV2468,Speaker,Do not buy this speaker. Complete waste of money and poor durability.,Negative
+REV2469,Backpack,"Great backpack on paper, though it broke down sooner than expected.",Negative
+REV2470,Headphones,"The headphones is okay. Does the basic job, nothing extraordinary.",Neutral
+REV2471,Speaker,"Wonderful speaker, battery life and build quality are outstanding.",Positive
+REV2472,Charger,Reasonable quality charger. Meets basic expectations without major issues.,Neutral
+REV2473,Smartwatch,"Great value for money! The smartwatch is durable, sleek, and super easy to use.",Positive
+REV2474,Backpack,Average backpack for the price. Packaging was standard and delivery took five days. Worth noting.,Neutral
+REV2475,Smartwatch,Mixed feelings about this smartwatch. Design looks good but performance is just average.,Neutral
+REV2476,Mouse,Terrible mouse. Stopped working after two days and customer service ignored me. Overall fine.,Negative
+REV2477,Blender,"Expected good quality, but this blender is sadly a total letdown. Definitely surprising.",Negative
+REV2478,Backpack,"Fantastic backpack, exceeded my expectations in every way. Fast delivery too! Worth noting.",Positive
+REV2479,Keyboard,Best keyboard I have bought this year. Highly recommend to everyone. Overall fine.,Positive
+REV2480,Headphones,Worst purchase ever! The headphones arrived damaged and defective.,Negative
+REV2481,Backpack,"Fantastic backpack, exceeded my expectations in every way. Fast delivery too! Overall fine.",Positive
+REV2482,Backpack,"Expected good quality, but this backpack is sadly a total letdown.",Negative
+REV2483,Lamp,"Not bad at all, actually brilliant lamp for the price! Could be better.",Positive
+REV2484,Lamp,Very happy with my purchase. Customer support was helpful and lamp arrived spotless.,Positive
+REV2485,Headphones,"It arrived on time. The headphones feels fine so far, will update after a month. Could be better.",Neutral
+REV2486,Mouse,"Not bad at all, actually brilliant mouse for the price! Could be better.",Positive
+REV2487,Lamp,Do not buy this lamp. Complete waste of money and poor durability.,Negative
+REV2488,Headphones,"It arrived on time. The headphones feels fine so far, will update after a month. Worth noting.",Neutral
+REV2489,Speaker,Average speaker for the price. Packaging was standard and delivery took five days. Overall fine.,Neutral
+REV2490,Speaker,Absolutely love this speaker! Works amazingly well and quality feels premium. Could be better.,Positive
+REV2491,Kettle,"Wonderful kettle, battery life and build quality are outstanding.",Positive
+REV2492,Speaker,"Really frustrated with the speaker, noisy, unreliable, and hard to return.",Negative
+REV2493,Speaker,Terrible speaker. Stopped working after two days and customer service ignored me.,Negative
+REV2494,Smartwatch,"It arrived on time. The smartwatch feels fine so far, will update after a month. Worth noting.",Neutral
+REV2495,Headphones,Awful experience. Shipping was delayed and the headphones does not match the description.,Negative
+REV2496,Blender,Very happy with my purchase. Customer support was helpful and blender arrived spotless. Definitely surprising.,Positive
+REV2497,Headphones,"Wonderful headphones, battery life and build quality are outstanding. Worth noting.",Positive
+REV2498,Smartwatch,"Neither great nor terrible. The smartwatch works as advertised, decent enough. Definitely surprising.",Neutral
+REV2499,Blender,"Expected good quality, but this blender is sadly a total letdown. Overall fine.",Negative
+REV2500,Blender,Absolutely love this blender! Works amazingly well and quality feels premium.,Positive
